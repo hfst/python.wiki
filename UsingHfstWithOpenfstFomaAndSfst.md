@@ -104,7 +104,9 @@ For more information on HFST transducer formats and conversions, see our
 [Kitwiki pages](https://kitwiki.csc.fi/twiki/bin/view/KitWiki/HfstTransducerFormats).
 
 
-## An issue with foma
+---
+
+### An issue with foma
 
 Foma writes its binary transducers in gzipped format using the gz tools.
 However, we experienced problems when trying to write to standard output or

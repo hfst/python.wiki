@@ -1,4 +1,4 @@
-# class HfstBasicTransducer
+## class HfstBasicTransducer
 
 A simple transducer class with tropical weights.
 
@@ -51,14 +51,18 @@ when printing them in AT&T format to standard output:
 
 
 
-## longest_path_size(self)
+---
+
+### longest_path_size(self)
 
 The length of the longest path in transducer.
 
 Length of a path means number of arcs on that path.
 
 
-## is_infinitely_ambiguous(self)
+---
+
+### is_infinitely_ambiguous(self)
 
 Whether the transducer is infinitely ambiguous.
 
@@ -66,7 +70,9 @@ A transducer is infinitely ambiguous if there exists an input that will yield in
 i.e. there are input epsilon loops that are traversed with that input.
 
 
-## is_lookup_infinitely_ambiguous(self, str)
+---
+
+### is_lookup_infinitely_ambiguous(self, str)
 
 Whether the transducer is infinitely ambiguous with input `str`.
 
@@ -76,7 +82,9 @@ A transducer is infinitely ambiguous with a given input if the input yields infi
 input epsilon loops that are traversed with the input.
 
 
-## lookup(self, input, **kwargs)
+---
+
+### lookup(self, input, **kwargs)
 
   * `str` A list/tuple of strings to look up.
   * `kwargs` max_epsilon_loops=-1, max_weight=None, obey_flags=False
@@ -85,13 +93,17 @@ input epsilon loops that are traversed with the input.
   * `obey_flags` Whether flag diacritic constraints are obeyed. Defaults to False.
 
 
-## add_state(self)
+---
+
+### add_state(self)
 
 Add a new state to this transducer and return its number.
   Return: The next (smallest) free state number.
 
 
-## add_state(self, state)
+---
+
+### add_state(self, state)
 
 Add a state `s` to this graph.
 
@@ -104,7 +116,9 @@ Return: `state
  added to the transducer if they did not exist before.
 
 
-## states(self)
+---
+
+### states(self)
 
 The states of the transducer
 Return: A tuple of state numbers.
@@ -123,7 +137,9 @@ An example:
 </nowiki>
 
 
-## states_and_transitions(self)
+---
+
+### states_and_transitions(self)
 
 The states and transitions of the transducer.
 
@@ -132,7 +148,9 @@ Return: A tuple of tuples of HfstBasicTransitions.
 See also: hfst.HfstBasicTransducer.__enumerate__
 
 
-## add_symbol_to_alphabet(self, symbol)
+---
+
+### add_symbol_to_alphabet(self, symbol)
 
 Explicitly add `symbol` to the alphabet of the graph.
 
@@ -141,7 +159,9 @@ Note: Usually the user does not have to take care of the alphabet of a graph. Th
   * `symbol` The string to be added.
 
 
-## add_symbols_to_alphabet(self, symbols)
+---
+
+### add_symbols_to_alphabet(self, symbols)
 
 Explicitly add `symbols` to the alphabet of the graph.
 
@@ -150,7 +170,9 @@ Note: Usually the user does not have to take care of the alphabet of a graph. Th
   * `symbols` A tuple of strings to be added.
 
 
-## add_transition(self, state, transition, add_symbols_to_alphabet=True)
+---
+
+### add_transition(self, state, transition, add_symbols_to_alphabet=True)
 
 Add a transition `transition` to state `state,` `add_symbols_to_alphabet` defines whether the transition symbols are added to the alphabet.
 
@@ -163,7 +185,9 @@ Note: Adding transitions during iteration (e.g. with #transitions) will invalida
 See also: #remove_transition
 
 
-## add_transition(self, source, target, input, output, weight=0)
+---
+
+### add_transition(self, source, target, input, output, weight=0)
 
 Add a transition from state `source` to state `target` with input symbol `input,` output symbol `output` and weight `weight`.
 
@@ -178,7 +202,9 @@ Note: Adding transitions during iteration (e.g. with #transitions) will invalida
 See also: #remove_transition
 
 
-## remove_transition(self, s, transition, remove_symbols_from_alphabet=False)
+---
+
+### remove_transition(self, s, transition, remove_symbols_from_alphabet=False)
 
 Remove all transitions equivalent to `transition` from state `s`.
 
@@ -237,7 +263,9 @@ Result:
 </nowiki>
 
 
-## disjunct(self, stringpairpath, weight)
+---
+
+### disjunct(self, stringpairpath, weight)
 
 Disjunct this transducer with a one-path transducer defined by consecutive string pairs in `spv` that has weight `weight`.
 
@@ -258,7 +286,9 @@ Precondition: This graph must be a trie where all weights are in final states, i
 </nowiki>
 
 
-## get_alphabet(self)
+---
+
+### get_alphabet(self)
 
 The symbols in the alphabet of the transducer.
 
@@ -268,7 +298,9 @@ The symbols do not necessarily occur in any transitions of the transducer.
 Return: A tuple of strings.
 
 
-## get_final_weight(self, state)
+---
+
+### get_final_weight(self, state)
 
 Get the final weight of state `state` in this transducer.
 
@@ -277,14 +309,18 @@ Get the final weight of state `state` in this transducer.
 Throws: hfst.exceptions.StateIsNotFinalException.
 
 
-## get_max_state(self)
+---
+
+### get_max_state(self)
 
 Get the biggest state number in use.
 
 Return: The biggest state number in use.
 
 
-## harmonize(self, another)
+---
+
+### harmonize(self, another)
 
 Harmonize this transducer and `another`.
 
@@ -317,7 +353,9 @@ when harmonized.
 Note: This function is always called for all transducer arguments of functions that take two or more graphs as their arguments, unless otherwise said.
 
 
-## __init__(self)
+---
+
+### __init__(self)
 
 Create a transducer with one initial state that has state number zero and is not a final state, i.e. create an empty transducer.
 
@@ -328,7 +366,9 @@ Create a transducer with one initial state that has state number zero and is not
 </nowiki>
 
 
-## __init__(self, transducer)
+---
+
+### __init__(self, transducer)
 
 Create a transducer equivalent to `transducer`.
 
@@ -343,7 +383,9 @@ Create a transducer equivalent to `transducer`.
 </nowiki>
 
 
-## read_prolog(f, linecount)
+---
+
+### read_prolog(f, linecount)
 
 Read a transducer from prolog file `f`. `linecount` is incremented as lines are read (is it in python?).
 
@@ -352,48 +394,64 @@ Return: A transducer constructed by reading from file `file`.
 This function is a static one.
 
 
-## write_prolog(self, f, name, write_weights=True)
+---
+
+### write_prolog(self, f, name, write_weights=True)
 
 Write the transducer in prolog format to file `f.` Name the transducer `name`.
 
 
-## write_xfst(self, f, write_weights=True)
+---
+
+### write_xfst(self, f, write_weights=True)
 
 Write the transducer in xfst format to file `f`.
 
 
-## read_att(f, epsilon_symbol, linecount)
+---
+
+### read_att(f, epsilon_symbol, linecount)
 
 Read a transducer in AT&T format from file `f.` `epsilon_symbol` defines the symbol used for epsilon, `linecount` is incremented as lines are read.
 Return: A transducer constructed by reading from file `file`.
 This function is a static one.
 
 
-## write_att(self, f, bool write_weights=True)
+---
+
+### write_att(self, f, bool write_weights=True)
 
 Write this transducer in AT&T format to file `f,` `write_weights` defines whether weights are written.
 
 
-## insert_freely(self, symbol_pair, weight)
+---
+
+### insert_freely(self, symbol_pair, weight)
 
 Insert freely any number of `symbol_pair` in the transducer with weight `weight`.
   * `symbol_pair` A string pair to be inserted.
   * `weight` The weight of the inserted symbol pair.
 
 
-## insert_freely(self, transducer)
+---
+
+### insert_freely(self, transducer)
 
 Insert freely any number of `transducer` in this transducer.
  param transducer An HfstBasicTransducer to be inserted.
 
 
-## is_final_state(self, state)
+---
+
+### is_final_state(self, state)
 
 Whether state `state` is final.
   * `state` The state whose finality is returned.
 
 
-## transitions(self, state)
+---
+
+### transitions(self, state)
 
 Get the transitions of state `state` in this transducer.
  If the state does not exist, a hfst.exceptions.StateIndexOutOfBoundsException is thrown.
@@ -411,54 +469,72 @@ Return: A tuple of HfstBasicTransitions.
 </nowiki>
 
 
-## prune_alphabet(self)
+---
+
+### prune_alphabet(self)
 
 Remove all symbols that do not occur in transitions of the transducer from its alphabet.
   Epsilon, unknown and identity symbols are always included in the alphabet.
 
 
-## symbols_used(self)
+---
+
+### symbols_used(self)
 
 Get a list of all symbols used in the transitions of this transducer.
 
 
-## get_transition_pairs(self)
+---
+
+### get_transition_pairs(self)
 
 Get a list of all input/output symbol pairs used in the transitions of this transducer.
 
 
-## remove_symbol_from_alphabet(self, symbol)
+---
+
+### remove_symbol_from_alphabet(self, symbol)
 
 Remove symbol `symbol` from the alphabet of the graph.
   Note: Use with care, removing symbols that occur in the transitions of the graph can have unexpected results.
   * `symbol` The string to be removed.
 
 
-## remove_symbols_from_alphabet(self, symbols)
+---
+
+### remove_symbols_from_alphabet(self, symbols)
 
 Remove symbols `symbols` from the alphabet of the graph.
   Note: Use with care, removing symbols that occur in the transitions of the graph can have unexpected results.
   * `symbols` A tuple of strings to be removed.
 
 
-## set_final_weight(self, state, weight)
+---
+
+### set_final_weight(self, state, weight)
 
 Set the final weight of state `state` in this transducer to `weight`.
  If the state does not exist, it is created.
 
 
-## remove_final_weight(self, state)
+---
+
+### remove_final_weight(self, state)
 
 Remove final weight from state `state,` i.e. make it a non-final state.
 
 
-## sort_arcs(self)
+---
+
+### sort_arcs(self)
 
 Sort the arcs of this transducer according to input and output symbols.
 Return: This transducer.
 
 
-## substitute(self, s, S=None, **kwargs)
+---
+
+### substitute(self, s, S=None, **kwargs)
 
 Substitute symbols or transitions in the transducer.
 
@@ -501,7 +577,9 @@ Examples:
 
 
 
-## __enumerate__(self)
+---
+
+### __enumerate__(self)
 
 Return an enumeration of the states and transitions of the transducer.
 
@@ -517,7 +595,9 @@ Return an enumeration of the states and transitions of the transducer.
 </nowiki>
 
 
-## __str__(self)
+---
+
+### __str__(self)
 
 Return a string representation of the transducer.
 

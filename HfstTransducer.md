@@ -1,8 +1,10 @@
-# class HfstTransducer
+## class HfstTransducer
 
 A synchronous finite-state transducer.
 
-## Argument handling
+---
+
+### Argument handling
 
  Transducer functions modify their calling object and return
  a reference to the calling object after modification,
@@ -20,7 +22,9 @@ A synchronous finite-state transducer.
     
 </nowiki>
 
-## Implementation types
+---
+
+### Implementation types
 
  Currently, an HfstTransducer has three implementation types that are well supported.
  When an HfstTransducer is created, its type is defined with an argument.
@@ -37,7 +41,9 @@ A synchronous finite-state transducer.
     
 </nowiki>
 
-## Creating transducers
+---
+
+### Creating transducers
 
 With HfstTransducer constructors it is possible to create empty,
  epsilon, one-transition and single-path transducers.
@@ -50,6 +56,8 @@ Whether HFST is linked to the transducer library needed by implementation type `
 is_implementation_type_available(type):
 
 
+---
+
 ### __init__ (self)
 
 Create an empty transducer.
@@ -61,6 +69,8 @@ Create an empty transducer.
         
 </nowiki>
 
+
+---
 
 ### __init__ (self, another)
 
@@ -79,6 +89,8 @@ An example:
 </nowiki>
 
 
+---
+
 ### __init__ (self, t, type)
 
 Create an HFST transducer equivalent to HfstBasicTransducer `t.` The type of the created transducer is defined by `type`.
@@ -89,6 +101,8 @@ Create an HFST transducer equivalent to HfstBasicTransducer `t.` The type of the
  If you want to use the default type, you can just call
  hfst.HfstTransducer(fsm)
 
+
+---
 
 ### copy (self)
 
@@ -103,6 +117,8 @@ Return a deep copy of the transducer.
 </nowiki>
 
 
+---
+
 ### set_name (self, name)
 
 Rename the transducer `name`.
@@ -112,12 +128,16 @@ Rename the transducer `name`.
 See also: #get_name
 
 
+---
+
 ### get_name (self)
 
 Get the name of the transducer.
 
 See also: #set_name
 
+
+---
 
 ### __str__ (self)
 
@@ -137,12 +157,16 @@ An AT&T representation of the transducer.
 Todo: Works only for small transducers.
 
 
+---
+
 ### prune (self)
 
 Make transducer coaccessible.
 
  A transducer is coaccessible iff there is a path from every state to a final state.
 
+
+---
 
 ### set_property (self, property, value)
 
@@ -158,6 +182,8 @@ Note:  While this function is capable of creating endless amounts of arbitrary m
  transducer in future releases.
 
 
+---
+
 ### get_property (self, property)
 
 Get arbitrary string propert @a property.
@@ -167,12 +193,16 @@ Get arbitrary string propert @a property.
  get_property('name') works like get_name().
 
 
+---
+
 ### get_properties (self)
 
 Get all properties from the transducer.
 
 Return: A dictionary whose keys are properties and whose values are the values of those properties.
 
+
+---
 
 ### get_alphabet (self)
 
@@ -183,6 +213,8 @@ Get the alphabet of the transducer.
 Return: A tuple of strings.
 
 
+---
+
 ### insert_to_alphabet (self, symbol)
 
 Explicitly insert `symbol` to the alphabet of the transducer.
@@ -192,6 +224,8 @@ Explicitly insert `symbol` to the alphabet of the transducer.
 Note: Usually this function is not needed since new symbols are
  added to the alphabet by default.
 
+
+---
 
 ### remove_from_alphabet (self, symbol)
 
@@ -205,6 +239,8 @@ Note: Use with care, removing a symbol that occurs in a transition
  of the transducer can have unexpected results.
 
 
+---
+
 ### eliminate_flag (self, symbol)
 
 Eliminate flag diacritic `symbol` from the transducer.
@@ -214,6 +250,8 @@ Eliminate flag diacritic `symbol` from the transducer.
  An equivalent transducer with no flags `symbol`.
 
 
+---
+
 ### eliminate_flags (self, symbols)
 
 Eliminate flag diacritics listed in `symbols` from the transducer.
@@ -222,6 +260,8 @@ Eliminate flag diacritics listed in `symbols` from the transducer.
  An equivalent transducer with no flags listed in `symbols`.
 
 
+---
+
 ### is_automaton (self)
 
 Whether each transition in the transducer has equivalent input and output symbols.
@@ -229,16 +269,22 @@ Note: Transition with hfst.UNKNOWN on both sides IS NOT a transition with equiva
 Note: Transition with hfst.IDENTITY on both sides IS a transition with equivalent input and output symbols.
 
 
+---
+
 ### is_cyclic (self)
 
 Whether the transducer is cyclic.
 
+
+---
 
 ### get_type (self)
 
 The implementation type of the transducer.
 Return: hfst.ImplementationType
 
+
+---
 
 ### compare (self, another)
 
@@ -252,10 +298,14 @@ Note: For weighted transducers, the function often returns false negatives
        due to weight precision issues.
 
 
+---
+
 ### remove_epsilons (self)
 
 Remove all <i>epsilon:epsilon</i> transitions from the transducer so that the resulting transducer is equivalent to the original one.
 
+
+---
 
 ### determinize (self)
 
@@ -266,21 +316,29 @@ Determinize the transducer.
  pairs are the same.
 
 
+---
+
 ### number_of_states (self)
 
 The number of states in the transducer.
 
+
+---
 
 ### number_of_arcs (self)
 
 The number of transitions in the transducer.
 
 
+---
+
 ### write (self, ostr)
 
 Write the transducer in binary format to `ostr`.
   * `ostr` A hfst.HfstOutputStream where the transducer is written.
 
+
+---
 
 ### write_att (self, f, write_weights=True)
 
@@ -289,6 +347,8 @@ Write the transducer in AT&T format to file `f,` `write_weights` defined whether
   * `write_weights` Whether weights are written.
 
 
+---
+
 ### write_prolog (self, f, name, write_weights=True)
 
 Write the transducer in prolog format with name `name` to file `f,` `write_weights` defined whether weights are written.
@@ -296,6 +356,8 @@ Write the transducer in prolog format with name `name` to file `f,` `write_weigh
   * `name` The name of the transducer that must be given in a prolog file.
   * `write_weights` Whether weights are written.
 
+
+---
 
 ### minimize (self)
 
@@ -306,6 +368,8 @@ Minimize the transducer.
 
 Known bugs: OpenFst's minimization algorithm seems to add epsilon transitions to weighted transducers?
 
+
+---
 
 ### n_best (self, n)
 
@@ -325,45 +389,63 @@ This function is not implemented for #hfst.ImplementationType.FOMA_TYPE or #hfst
  #hfst.exceptions.ImplementationTypeNotAvailableException is thrown.
 
 
+---
+
 ### repeat_star (self)
 
 A concatenation of N transducers where N is any number from zero to infinity.
 
+
+---
 
 ### repeat_plus (self)
 
 A concatenation of N transducers where N is any number from one to infinity.
 
 
+---
+
 ### repeat_n (self, n)
 
 A concatenation of `n` transducers.
 
+
+---
 
 ### repeat_n_minus (self, n)
 
 A concatenation of N transducers where N is any number from zero to `n,` inclusive.
 
 
+---
+
 ### repeat_n_plus (self, n)
 
 A concatenation of N transducers where N is any number from `n` to infinity, inclusive.
 
+
+---
 
 ### repeat_n_to_k (self, n, k)
 
 A concatenation of N transducers where N is any number from `n` to `k,` inclusive.
 
 
+---
+
 ### optionalize (self)
 
 Disjunct the transducer with an epsilon transducer.
 
 
+---
+
 ### invert (self)
 
 Swap the input and output symbols of each transition in the transducer.
 
+
+---
 
 ### reverse (self)
     
@@ -374,6 +456,8 @@ Reverse the transducer.
  transducer accepts the string 'n(N) n(N-1) ... n(0)'
 
 
+---
+
 ### input_project (self)
 
 Extract the input language of the transducer.
@@ -381,6 +465,8 @@ Extract the input language of the transducer.
  All transition symbol pairs <i>isymbol:osymbol</i> are changed
  to <i>isymbol:isymbol</i>.
 
+
+---
 
 ### output_project (self)
     
@@ -390,17 +476,23 @@ Extract the output language of the transducer.
  to <i>osymbol:osymbol</i>.
 
 
+---
+
 ### compose (self, another)
 
 Compose this transducer with `another`.
   * `another` The second argument in the composition. Not modified.
 
 
+---
+
 ### lenient_composition (self, another)
 
 Perform a lenient composition on this transducer and `another`.
  TODO: explain more.
 
+
+---
 
 ### compose_intersect (self, v, invert=False)
 
@@ -417,25 +509,35 @@ Precondition: The transducers in `v` are deterministic and epsilon-free.
   * `invert` Whether the intersection of the transducers in `v` is composed with this transducer.
 
 
+---
+
 ### concatenate (self, another)
 
 Concatenate this transducer with `another`.
 
+
+---
 
 ### disjunct (self, another)
 
 Disjunct this transducer with `another`.
 
 
+---
+
 ### intersect (self, another)
 
 Intersect this transducer with `another`.
 
 
+---
+
 ### subtract (self, another)
 
 Subtract transducer `another` from this transducer.
 
+
+---
 
 ### minus (self, another)
 
@@ -443,11 +545,15 @@ Alias for subtract.
 See also: hfst.HfstTransducer.subtract
 
 
+---
+
 ### conjunct (self, another)
 
 Alias for intersect.
 See also: hfst.HfstTransducer.intersect
 
+
+---
 
 ### convert (self, type, options='')
 
@@ -465,6 +571,8 @@ Convert the transducer into an equivalent transducer in format `type`.
 Note: For conversion between HfstBasicTransducer and HfstTransducer,
  see #hfst.HfstTransducer.__init__ and #hfst.HfstBasicTransducer.__init__
 
+
+---
 
 ### write_att (self, ofile, write_weights=True)
 
@@ -520,6 +628,8 @@ See also: #hfst.HfstOutputStream.write
 See also: #hfst.HfstTransducer.__init__
 
 
+---
+
 ### write_att (self, filename, write_weights=True)
 
 Write the transducer in AT&T format to file named `filename.` `write_weights` defines whether weights are written.
@@ -527,6 +637,8 @@ Write the transducer in AT&T format to file named `filename.` `write_weights` de
  If the file exists, it is overwritten. If the file does not exist, it is created.
 
 
+
+---
 
 ### priority_union (self, another)
 
@@ -559,12 +671,16 @@ For more information, read <a href="http://www.fsmbook.com/">fsmbook</a>.
 
 
 
+---
+
 ### cross_product (self, another)
 
 Make cross product of this transducer with `another.` It pairs every string of this with every string of `another`.
  If strings are not the same length, epsilon padding will be added in the end of the shorter string.
 Precondition: Both transducers must be automata, i.e. map strings onto themselves.
 
+
+---
 
 ### shuffle (self, another)
 
@@ -576,6 +692,8 @@ Shuffle this transducer with transducer `another`.
 
 Precondition: Both transducers must be automata, i.e. map strings onto themselves.
 
+
+---
 
 ### insert_freely (self, ins)
 
@@ -597,11 +715,15 @@ Freely insert a transition or a transducer into the transducer.
  epsilon transitions leading to state S.
 
 
+---
+
 ### set_final_weights (self, weight)
 
 Set the weights of all final states to `weight`.
  If the HfstTransducer is of unweighted type (#hfst.ImplementationType.SFST_TYPE or #hfst.ImplementationType.FOMA_TYPE), nothing is done.
 
+
+---
 
 ### push_weights_to_start (self)
 
@@ -627,6 +749,8 @@ An example:
 See also: hfst.HfstTransducer.push_weights_to_end
 
 
+
+---
 
 ### push_weights_to_end (self)
 
@@ -654,6 +778,8 @@ See also: hfst.HfstTransducer.push_weights_to_start
 
 
 
+---
+
 ### substitute (self, s, S=None, **kwargs)
 
 Substitute symbols or transitions in the transducer.
@@ -670,6 +796,8 @@ Substitute symbols or transitions in the transducer.
 
 See also: hfst.HfstBasicTransducer.substitute
 
+
+---
 
 ### lookup_optimize (self)
 
@@ -691,11 +819,15 @@ Optimize the transducer for lookup.
  This effectively converts the transducer into #hfst.ImplementationType.HFST_OL_TYPE.
 
 
+---
+
 ### remove_optimization (self)
 
 Remove lookup optimization.
  This effectively converts transducer (back) into default fst type.
 
+
+---
 
 ### extract_paths (self, **kwargs)
 
@@ -754,11 +886,15 @@ Note: <a href="Symbols.html">Special symbols</a> are printed as such.
 Todo: a link to flag diacritics
 
 
+---
+
 ### extract_shortest_paths (self)
 
 Extract shortest paths of the transducer.
 Return: A dictionary.
 
+
+---
 
 ### extract_longest_paths (self, **kwargs)
 
@@ -766,10 +902,14 @@ Extract longest paths of the transducer.
 Return: A dictionary.
 
 
+---
+
 ### longest_path_size (self, **kwargs)
 
 Get length of longest path of the transducer.
 
+
+---
 
 ### lookup(input, limit=-1)
 
@@ -795,6 +935,8 @@ Return: HfstOneLevelPaths pointer
 Return: HfstOneLevelPaths pointer
 
 
+---
+
 ### lookup(tok, input, limit=-1)
  
  Lookup or apply a single string `input` and return a maximum of `limit` results. `tok` defined how `s` is tokenized.
@@ -804,6 +946,8 @@ Return: HfstOneLevelPaths pointer
 
 
     
+---
+
 ### lookup_fd(tok_input, limit = -1)
  
 Lookup or apply a single string `tok_input` minding flag diacritics properly and return a maximum of `limit` results.
@@ -829,6 +973,8 @@ Return: HfstOneLevelPaths pointer
 Todo: Do not ignore argument `limit`.
 
 
+---
+
 ### lookup_fd(input, limit = -1)
 
  Lookup or apply a single string `s` minding flag diacritics properly and return a maximum of `limit` results.
@@ -838,6 +984,8 @@ Return: HfstOneLevelPaths pointer
 
 
     
+---
+
 ### lookup_fd(tok, input, limit = -1)
 
  Lookup or apply a single string `input` minding flag diacritics properly and return a maximum of `limit` results. `tok` defines how s is tokenized.
@@ -845,6 +993,8 @@ Return: HfstOneLevelPaths pointer
  This is an overloaded lookup function that leaves tokenizing to `tok`.
 Return: HfstOneLevelPaths pointer
 
+
+---
 
 ### is_lookup_infinitely_ambiguous (self, tok_input)
 
@@ -857,6 +1007,8 @@ Whether lookup of path `input` will have infinite results.
 Todo: Do not ignore the argument `input
 `
 
+---
+
 ### is_infinitely_ambiguous (self)
 
 Whether the transducer is infinitely ambiguous.
@@ -864,6 +1016,8 @@ Whether the transducer is infinitely ambiguous.
  A transducer is infinitely ambiguous if there exists an input that will yield infinitely many results,
  i.e. there are input epsilon loops that are traversed with that input.
 
+
+---
 
 ### has_flag_diacritics (self)
 

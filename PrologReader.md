@@ -1,4 +1,6 @@
-## class PrologReader
+---
+
+### class PrologReader
 
 A class for reading input in prolog text format and converting it into transducer(s).
 
@@ -19,12 +21,16 @@ invalid line in prolog input is printed and reading is stopped.
 </nowiki>
 
 
+---
+
 ### __init__(self, f)
 
 Create a PrologReader that reads input from file `f`.
 
   * `f` A python file.
 
+
+---
 
 ### read(self)
 
@@ -34,6 +40,8 @@ Read next transducer description in prolog format and return a corresponding tra
 
 Throws: hfst.exceptions.NotValidPrologFormatException, hfst.exceptions.EndOfStreamException
 
+
+---
 
 ### __iter__(self)
 
@@ -48,6 +56,8 @@ Needed for 'for ... in' statement.
         
 </nowiki>
 
+
+---
 
 ### next(self)
 
@@ -64,6 +74,8 @@ Needed for 'for ... in' statement.
 
 Throws: StopIteration
 
+
+---
 
 ### __next__(self)
 

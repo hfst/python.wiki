@@ -1,4 +1,4 @@
-# class HfstOutputStream
+## class HfstOutputStream
 
 A stream for writing binary transducers.
 
@@ -16,7 +16,9 @@ A stream for writing binary transducers.
 
  For more information on HFST transducer structure, see <a href="HeaderFormatAndConversions.html">this page</a>.
 
-## __init__(self, **kwargs)
+---
+
+### __init__(self, **kwargs)
 
 Open a stream for writing binary transducers.
   * `kwargs` Arguments recognized are filename, hfst_format, type.
@@ -48,12 +50,16 @@ Open a stream for writing binary transducers.
 </nowiki>
 
 
-## flush(self)
+---
+
+### flush(self)
 
 Flush the stream.
 
 
-## write(self, transducer)
+---
+
+### write(self, transducer)
 
  Write the transducer `transducer` in binary format to the stream.
 
@@ -62,7 +68,9 @@ Flush the stream.
 Throws: hfst.exceptions.TransducerTypeMismatchException
 
 
-## close(self)
+---
+
+### close(self)
 
  Close the stream.
  If the stream points to standard output, nothing is done.

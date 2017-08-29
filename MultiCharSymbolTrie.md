@@ -1,4 +1,4 @@
-# class MultiCharSymbolTrie
+## class MultiCharSymbolTrie
 
  <nowiki>
     

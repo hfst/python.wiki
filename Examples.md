@@ -1,6 +1,8 @@
 # Examples of using HFST package
 
-## Simple start
+---
+
+### Simple start
 
 After installing HFST on your computer, start python and execute `import hfst`.
 
@@ -26,7 +28,9 @@ should print to standard output the following text when run:
     
 </nowiki>
 
-## Creating and testing transducers
+---
+
+### Creating and testing transducers
 
 An example of creating a simple transducer from scratch and converting between transducer formats and testing
 transducer properties and handling exceptions:
@@ -62,7 +66,9 @@ transducer properties and handling exceptions:
 </nowiki>
 
 
-## Applying rules and printing strings
+---
+
+### Applying rules and printing strings
 
 An example of creating transducers from strings, applying rules to them and printing the string pairs recognized by the resulting transducer.
 

@@ -1,6 +1,10 @@
-## Pages
+---
+
+### Pages
 
 [[Home|Home]]
+
+---
 
 ### Package [[hfst|PackageHfst]]
 
@@ -18,14 +22,22 @@
   * [[PmatchContainer|PmatchContainer]]
   * [[ImplementationType|ImplementationType]]
 
+---
+
 ### Package [[hfst.exceptions|PackageHfstExceptions]]
 
+---
+
 ### Package [[hfst.sfst_rules|PackageHfstSfstRules]]
+
+---
 
 ### Package [[hfst.xerox_rules|PackageHfstXeroxRules]]
 
   * [[ReplaceType|ReplaceType]]
   * [[Rule|Rule]]
+
+---
 
 ### General information
 
