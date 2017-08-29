@@ -2,7 +2,7 @@
 
 [[Home|Home]]
 
-## [[Package hfst|PackageHfst]]
+## Package [[hfst|PackageHfst]]
 
   * [[AttReader|AttReader]]
   * [[PrologReader|PrologReader]]
