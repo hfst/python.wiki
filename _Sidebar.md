@@ -2,7 +2,7 @@
 
 [[Home|Home]]
 
-## Package hfst
+## [[Package hfst|PackageHfst]]
 
   * [[AttReader|AttReader]]
   * [[PrologReader|PrologReader]]
@@ -16,12 +16,13 @@
   * [[LexcCompiler|LexcCompiler]]
   * [[XreCompiler|XreCompiler]]
   * [[PmatchContainer|PmatchContainer]]
-  * [[ImplementationType|IplementationType]]
-  * [[other content|PackageHfst]]
+  * [[ImplementationType|ImplementationType]]
 
-## Package hfst.exceptions
+## Package [[hfst.exceptions|PackageHfstExceptions]]
 
-## Package hfst.sfst_rules
+## Package [[hfst.sfst_rules|PackageHfstSfstRules]]
 
-## Package hfst.xerox_rules
+## Package [[hfst.xerox_rules|PackageHfstXeroxRules]]
 
+  * [[ReplaceType|ReplaceType]]
+  * [[Rule|Rule]]
