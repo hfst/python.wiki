@@ -1,0 +1,504 @@
+# class HfstBasicTransducer
+
+A simple transducer class with tropical weights.
+
+An example of creating an HfstBasicTransducer `[foo:bar baz:baz]`
+with weight 0.4 from scratch:
+
+ <nowiki>
+    
+     # Create an empty transducer
+     # The transducer has initially one start state (number zero)
+     # that is not final
+     fsm = hfst.HfstBasicTransducer()
+     # Add two states to the transducer
+     fsm.add_state(1)
+     fsm.add_state(2)
+     # Create a transition [foo:bar] leading to state 1 with weight 0.1
+     tr = hfst.HfstBasicTransition(1, 'foo', 'bar', 0.1)
+     # and add it to state zero
+     fsm.add_transition(0, tr)
+     # Add a transition [baz:baz] with weight 0 from state 1 to state 2
+     fsm.add_transition(1, hfst.HfstBasicTransition(2, 'baz', 'baz', 0.0))
+     # Set state 2 as final with weight 0.3
+     fsm.set_final_weight(2, 0.3)
+    
+</nowiki>
+
+An example of iterating through the states and transitions of the above transducer
+when printing them in AT&T format to standard output:
+
+ <nowiki>
+    
+     # Go through all states
+     for state, arcs in enumerate(fsm):
+       for arc in arcs:
+         print('%i ' % (state), end='')
+         print(arc)
+       if fsm.is_final_state(state):
+         print('%i %f' % (state, fsm.get_final_weight(state)) )
+    
+</nowiki>
+
+[comment] #    TODO?:
+[comment] #    static HfstBasicTransducer intersect(HfstBasicTransducer & graph1, HfstBasicTransducer & graph2);
+[comment] #    HfstBasicTransducer &complete();
+[comment] #    std::vector<std::set<HfstState> > topsort(SortDistance dist) const;
+[comment] #    std::vector<unsigned int> path_sizes();
+[comment] #    bool is_lookup_infinitely_ambiguous(const HfstOneLevelPath & s);
+[comment] #    bool is_lookup_infinitely_ambiguous(const StringVector & s);
+[comment] #    void insert_transducer(HfstState state1, HfstState state2, const HfstBasicTransducer & graph);
+
+
+
+## longest_path_size(self)
+
+The length of the longest path in transducer.
+
+Length of a path means number of arcs on that path.
+
+
+## is_infinitely_ambiguous(self)
+
+Whether the transducer is infinitely ambiguous.
+
+A transducer is infinitely ambiguous if there exists an input that will yield infinitely many results,
+i.e. there are input epsilon loops that are traversed with that input.
+
+
+## is_lookup_infinitely_ambiguous(self, str)
+
+Whether the transducer is infinitely ambiguous with input \a str.
+
+@param str The input.
+
+A transducer is infinitely ambiguous with a given input if the input yields infinitely many results, i.e. there are
+input epsilon loops that are traversed with the input.
+
+
+## lookup(self, input, **kwargs)
+
+@param str A list/tuple of strings to look up.
+@param kwargs max_epsilon_loops=-1, max_weight=None, obey_flags=False
+@param max_epsilon_loops How many times epsilon input loops are followed. Defaults to -1, i.e. infinitely.
+@param max_weight What is the maximum weight of a result allowed. Defaults to None, i.e. infinity.
+@param obey_flags Whether flag diacritic constraints are obeyed. Defaults to False.
+
+
+## add_state(self)
+
+Add a new state to this transducer and return its number.
+  @return The next (smallest) free state number.
+
+
+## add_state(self, state)
+
+Add a state \a s to this graph.
+@param state The number of the state to be added.
+@return \a state
+
+ If the state already exists, it is not added again.
+ All states with state number smaller than \a s are also
+ added to the transducer if they did not exist before.
+
+
+## states(self)
+
+The states of the transducer
+@return A tuple of state numbers.
+
+An example:
+ <nowiki>
+    
+    for state in fsm.states():
+    for arc in fsm.transitions(state):
+        print('%i ' % (state), end='')
+        print(arc)
+    if fsm.is_final_state(state):
+       print('%i %f' % (state, fsm.get_final_weight(state)) )
+        
+</nowiki>
+
+
+## states_and_transitions(self)
+
+The states and transitions of the transducer.
+@return A tuple of tuples of HfstBasicTransitions.
+@see hfst.HfstBasicTransducer.__enumerate__
+
+
+## add_symbol_to_alphabet(self, symbol)
+
+Explicitly add \a symbol to the alphabet of the graph.
+@note Usually the user does not have to take care of the alphabet
+       of a graph. This function can be useful in some special cases.
+@ param symbol The string to be added.
+
+
+## add_symbols_to_alphabet(self, symbols)
+
+Explicitly add \a symbols to the alphabet of the graph.
+@note Usually the user does not have to take care of the alphabet of a graph. This function can be useful in some special cases.
+@param symbols A tuple of strings to be added.
+
+
+## add_transition(self, state, transition, add_symbols_to_alphabet=True)
+
+Add a transition \a transition to state \a state, \a add_symbols_to_alphabet defines whether the transition symbols are added to the alphabet.
+@param state The number of the state where the transition is added. If it does not exist, it is created.
+@param transition A hfst.HfstBasicTransition that is added to \a state.
+@param add_symbols_to_alphabet Whether the transition symbols are added to the alphabet of the transducer. (In special cases this is not wanted.)
+@note Adding transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
+@see #remove_transition
+
+
+## add_transition(self, source, target, input, output, weight=0)
+
+Add a transition from state \a source to state \a target with input symbol \a input, output symbol \a output and weight \a weight.
+@param source The number of the state where the transition is added. If it does not exist, it is created.
+@param target The number of the state where the transition leads. If it does not exist, it is created. (?)
+@param input The input symbol of the transition.
+@param output The output symbol of the transition.
+@param weight The weight of the transition.
+@note Adding transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
+@see #remove_transition
+
+
+## remove_transition(self, s, transition, remove_symbols_from_alphabet=False)
+
+Remove all transitions equivalent to \a transition from state \a s.
+@param s The state which \a transition belongs to.
+@param transition A transition which is compared with all transitions of state \a state, ignoring the weights. It a transition is equivalent to \a transition, it is removed from the transducer.
+@param remove_symbols_from_alphabet Remove such symbols from transducer alphabet that no longer occur in its transitions (as a result of transition removal).
+@note Removing transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
+@see #add_transition
+
+An example of allowing transition input and output symbols to be swapped with weight 0.5 and stay as they are with weight 0.3:
+
+ <nowiki>
+    
+    X = hfst.regex("a:A | b:B c:C")
+    B = hfst.HfstBasicTransducer(X)
+    print(B)
+    
+    for state in B.states():
+        arcs_to_be_removed=[]
+        arcs_to_be_added=[]
+        for arc in B.transitions(state):
+            tostate = arc.get_target_state()
+            insym = arc.get_input_symbol()
+            outsym = arc.get_output_symbol()
+            arcs_to_be_removed.append(arc)
+            arcs_to_be_added.append(hfst.HfstBasicTransition(tostate, insym, outsym, 0.3))
+            arcs_to_be_added.append(hfst.HfstBasicTransition(tostate, outsym, insym, 0.5))
+        for arc in arcs_to_be_removed:
+            B.remove_transition(state, arc)
+        for arc in arcs_to_be_added:
+            B.add_transition(state, arc)
+    
+    print(B)
+        
+</nowiki>
+
+Result:
+
+ <nowiki>
+    
+    0       1       b       B       0
+    0       2       a       A       0
+    1       2       c       C       0
+    2       0
+    
+    0       1       b       B       0.3
+    0       1       B       b       0.5
+    0       2       a       A       0.3
+    0       2       A       a       0.5
+    1       2       c       C       0.3
+    1       2       C       c       0.5
+    2       0
+        
+</nowiki>
+
+
+## disjunct(self, stringpairpath, weight)
+
+Disjunct this transducer with a one-path transducer defined by consecutive string pairs in \a spv that has weight \a weight.
+
+@pre This graph must be a trie where all weights are in final states,
+      i.e. all transitions have a zero weight.
+
+ There is no way to test whether a graph is a trie, so the use
+ of this function is probably limited to fast construction of a lexicon.
+ Here is an example:
+
+ <nowiki>
+    
+    lexicon = hfst.HfstBasicTransducer()
+    tok = hfst.HfstTokenizer()
+    lexicon.disjunct(tok.tokenize('dog'), 0.3)
+    lexicon.disjunct(tok.tokenize('cat'), 0.5)
+    lexicon.disjunct(tok.tokenize('elephant'), 1.6)
+        
+</nowiki>
+
+
+## get_alphabet(self)
+
+The symbols in the alphabet of the transducer.
+ The symbols do not necessarily occur in any transitions of the transducer.
+ Epsilon, unknown and identity symbols are always included in the alphabet.
+@return A tuple of strings.
+
+
+## get_final_weight(self, state)
+
+Get the final weight of state \a state in this transducer.
+@param state The number of the state. If it does not exist, a StateIsNotFinalException is thrown.
+@throws hfst.exceptions.StateIsNotFinalException.
+
+
+## get_max_state(self)
+
+Get the biggest state number in use.
+@return The biggest state number in use.
+
+
+## harmonize(self, another)
+
+Harmonize this transducer and \a another.
+
+ In harmonization the unknown and identity symbols in transitions of both graphs
+ are expanded according to the symbols that are previously unknown to the graph.
+
+ For example the graphs
+ <nowiki>
+    
+    [a:b ?:?]
+    [c:d ? ?:c]
+        
+</nowiki>
+are expanded to
+ <nowiki>
+    
+    [ a:b [?:? | ?:c | ?:d | c:d | d:c | c:? | d:?] ]
+    [ c:d [? | a | b] [?:c| a:c | b:?] ]
+        
+</nowiki>
+when harmonized.
+
+ The symbol '?' means hfst.UNKNOWN in either or both sides of a transition
+ (transitions of type [?:x], [x:?] and [?:?]). The transition [?] means hfst.IDENTITY.
+
+@note This function is always called for all transducer arguments of functions
+       that take two or more graphs as their arguments, unless otherwise said.
+
+
+## __init__(self)
+
+Create a transducer with one initial state that has state number zero and is not a final state, i.e. create an empty transducer.
+
+ <nowiki>
+    
+    tr = hfst.HfstBasicTransducer()
+        
+</nowiki>
+
+
+## __init__(self, transducer)
+
+Create a transducer equivalent to \a transducer.
+@param transducer The transducer to be copied, #hfst.HfstBasicTransducer or #hfst.HfstTransducer.
+
+ <nowiki>
+    
+    tr = hfst.regex('foo') # creates an HfstTransducer
+    TR = hfst.HfstBasicTransducer(tr)
+    TR2 = hfst.HfstBasicTransducer(TR)
+        
+</nowiki>
+
+
+## read_prolog(f, linecount)
+
+Read a transducer from prolog file \a f. \a linecount is incremented as lines are read (is it in python?).
+@return A transducer constructed by reading from file \a file.
+This function is a static one.
+
+
+## write_prolog(self, f, name, write_weights=True)
+
+Write the transducer in prolog format to file \a f. Name the transducer \a name.
+
+
+## write_xfst(self, f, write_weights=True)
+
+Write the transducer in xfst format to file \a f.
+
+
+## read_att(f, epsilon_symbol, linecount)
+
+Read a transducer in AT&T format from file \a f. \a epsilon_symbol defines the symbol used for epsilon, \a linecount is incremented as lines are read.
+@return A transducer constructed by reading from file \a file.
+This function is a static one.
+
+
+## write_att(self, f, bool write_weights=True)
+
+Write this transducer in AT&T format to file \a f, \a write_weights defines whether weights are written.
+
+
+## insert_freely(self, symbol_pair, weight)
+
+Insert freely any number of \a symbol_pair in the transducer with weight \a weight.
+@param symbol_pair A string pair to be inserted.
+@param weight The weight of the inserted symbol pair.
+
+
+## insert_freely(self, transducer)
+
+Insert freely any number of \a transducer in this transducer.
+ param transducer An HfstBasicTransducer to be inserted.
+
+
+## is_final_state(self, state)
+
+Whether state \a state is final.
+@param state The state whose finality is returned.
+
+
+## transitions(self, state)
+
+Get the transitions of state \a state in this transducer.
+ If the state does not exist, a @a StateIndexOutOfBoundsException is thrown.
+@return A tuple of HfstBasicTransitions.
+
+ <nowiki>
+    
+    for state in fsm.states():
+    for arc in fsm.transitions(state):
+        print('%i ' % (state), end='')
+        print(arc)
+    if fsm.is_final_state(state):
+       print('%i %f' % (state, fsm.get_final_weight(state)) )
+        
+</nowiki>
+
+
+## prune_alphabet(self)
+
+Remove all symbols that do not occur in transitions of the transducer from its alphabet.
+  Epsilon, unknown and identity symbols are always included in the alphabet.
+
+
+## symbols_used(self)
+
+Get a list of all symbols used in the transitions of this transducer.
+
+
+## get_transition_pairs(self)
+
+Get a list of all input/output symbol pairs used in the transitions of this transducer.
+
+
+## remove_symbol_from_alphabet(self, symbol)
+
+Remove symbol \a symbol from the alphabet of the graph.
+  @note Use with care, removing symbols that occur in the transitions of the graph can have unexpected results.
+@param symbol The string to be removed.
+
+
+## remove_symbols_from_alphabet(self, symbols)
+
+Remove symbols \a symbols from the alphabet of the graph.
+  @note Use with care, removing symbols that occur in the transitions of the graph can have unexpected results.
+@param symbols A tuple of strings to be removed.
+
+
+## set_final_weight(self, state, weight)
+
+Set the final weight of state \a state in this transducer to \a weight.
+ If the state does not exist, it is created.
+
+
+## remove_final_weight(self, state)
+
+Remove final weight from state \a state, i.e. make it a non-final state.
+
+
+## sort_arcs(self)
+
+Sort the arcs of this transducer according to input and output symbols.
+@return This transducer.
+
+
+## substitute(self, s, S=None, **kwargs)
+
+Substitute symbols or transitions in the transducer.
+
+@param s The symbol or transition to be substituted. Can also be a dictionary of substitutions, if S == None.
+@param S The symbol, transition, a tuple of transitions or a transducer (hfst.HfstBasicTransducer) that substitutes \a s.
+@param kwargs Arguments recognized are 'input' and 'output', their values can be False or True, True being the default.
+               These arguments are valid only if \a s and \a S are strings, else they are ignored.
+@param input Whether substitution is performed on input side, defaults to True. Valid only if \a s and \a S are strings.
+@param output Whether substitution is performed on output side, defaults to True. Valid only if \a s and \a S are strings.
+
+ Possible combinations of arguments and their types are:
+
+ <nowiki>
+    
+    (1) substitute(str, str, input=bool, output=bool): substitute symbol with symbol on input, output or both sides of each transition in the transducer.
+    (2) substitute(strpair, strpair): substitute transition with transition
+    (3) substitute(strpair, strpairtuple): substitute transition with several transitions
+    (4) substitute(strpair, transducer): substitute transition with a transducer
+    (5) substitute(dict): perform several symbol-to-symbol substitutions
+    (6) substitute(dict): perform several transition-to-transition substitutions
+    
+</nowiki>
+
+Examples:
+
+ <nowiki>
+    
+    (1) tr.substitute('a', 'A', input=True, output=False): substitute lowercase a:s with uppercase ones
+    (2) tr.substitute(('a','b'),('A','B')): substitute transitions that map lowercase a into lowercase b with transitions that map uppercase a into uppercase b
+    (3) tr.substitute(('a','b'), (('A','B'),('a','B'),('A','b'))): change either or both sides of a transition [a:b] to uppercase
+    (4) tr.substitute(('a','b'), hfst.regex('[a:b]+')) change [a:b] transition into one or more consecutive [a:b] transitions
+    (5) tr.substitute({'a':'A', 'b':'B', 'c':'C'}) change lowercase a, b and c into their uppercase variants
+    (6) tr.substitute( {('a','a'):('A','A'), ('b','b'):('B','B'), ('c','c'):('C','C')} ): change lowercase a, b and c into their uppercase variants
+    
+</nowiki>
+
+ In case (4), epsilon transitions are used to attach copies of transducer \a S between the SOURCE and TARGET state of each transition that is substituted.
+ The transition itself is deleted, but its weight is copied to the epsilon transition leading from SOURCE to the initial state of \a S.
+ Each final state of \a S is made non-final and an epsilon transition leading to TARGET is attached to it. The final weight is copied to the epsilon transition.
+
+
+
+## __enumerate__(self)
+
+Return an enumeration of the states and transitions of the transducer.
+
+ <nowiki>
+    
+    for state, arcs in enumerate(fsm):
+      for arc in arcs:
+        print('%i ' % (state), end='')
+        print(arc)
+      if fsm.is_final_state(state):
+        print('%i %f' % (state, fsm.get_final_weight(state)) )
+        
+</nowiki>
+
+
+## __str__(self)
+
+Return a string representation of the transducer.
+
+ <nowiki>
+    
+    print(fsm)
+        
+</nowiki>
+
+
+
