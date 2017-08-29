@@ -13,36 +13,35 @@
 | class HfstTransducer | A synchronous finite-state transducer. |
 | class HfstInputStream | A stream for reading HFST binary transducers. |
 | class HfstOutputStream | A stream for writing HFST binary transducers. |
-| class MultiCharSymbolTrie | ???
+| class MultiCharSymbolTrie | ??? |
 | class HfstTokenizer | A tokenizer for creating transducers from UTF-8 strings. |
 | class LexcCompiler | A compiler holding information contained in lexc style lexicons. |
 | class XreCompiler | A regular expression compiler. |
 | class PmatchContainer | A class for performing pattern matching. |
 | class ImplementationType | Back-end implementations. |
-| set_default_fst_type(impl) | Set default transducer implementation type. |
-| get_default_fst_type() | Get default transducer implementation type. |
-| fst_type_to_string(type) | Get a string representation of transducer implementation type \a type. |
-| EPSILON='@_EPSILON_SYMBOL_@' | The string for epsilon symbol. |
-| UNKNOWN='@_UNKNOWN_SYMBOL_@' | The string for unknown symbol. |
-| IDENTITY='@_IDENTITY_SYMBOL_@' | The string for identity symbol. |
-| fst(arg) | Get a transducer that recognizes one or more paths. |
-| fst_to_fsa(fst, separator='') | Get a transducer (automaton) where each transition symbol pair isymbol:osymbol of \a fst is replaced with a transition isymbolosymbol:isymbolosymbol, adding \a separat\
-or between isymbol and osymbol. |
-| fsa_to_fst(fsa, separator='') | Get a transducer where each transition isymbolSosymbol:isymbolSosymbol of \a fsa is replaced a transition isymbol:osymbol, if \a separator is S. |
-| tokenized_fst(arg, weight=0) | Get a transducer that recognizes the concatenation of symbols or symbol pairs in \a arg. |
-| empty_fst() | Get an empty transducer. |
-| epsilon_fst(weight=0) | Get an epsilon transducer. |
-| regex(regexp, **kwargs) | Get a transducer as defined by regular expression \a regexp. |
-| compile_sfst_file(filename, **kwargs) | Compile sfst file \a filename into a transducer. |
-| compile_lexc_file(filename, **kwargs) | Compile lexc file \a filename into a transducer. |
-| compile_xfst_file(filename, **kwargs) | Compile (is 'run' a better term?) xfst file \a filename.
-| compile_pmatch_file(filename) | Compile pmatch expressions as defined in \a filename and return a tuple of transducers. |
-| compile_twolc_file(inputfilename, outputfilename, **kwargs) | Compile twolc file \a inputfilename and store the result to file \a outputfilename. |
-| compile_pmatch_expression(expr) | Compile a pmatch expression into a tuple of transducers. |
-| start_xfst(**kwargs) | Start interactive xfst compiler. |
-| read_att_input() | Read AT&T input from the user and return a transducer. |
-| read_att_string(att) | Read a multiline string \a att and return a transducer. |
-| read_att_transducer(f, epsilonstr=hfst.EPSILON) | Read next transducer from AT&T file pointed by \a f. \a epsilonstr defines the symbol used for epsilon in the file. |
+| set_default_fst_type | Set default transducer implementation type. |
+| get_default_fst_type | Get default transducer implementation type. |
+| fst_type_to_string | Get a string representation of transducer implementation type. |
+| EPSILON | The string for epsilon symbol. |
+| UNKNOWN | The string for unknown symbol. |
+| IDENTITY | The string for identity symbol. |
+| fst | Get a transducer that recognizes one or more paths. |
+| fst_to_fsa | Get an automaton representation of a tranducer. | 
+| fsa_to_fst | Get a transducer representation of an automaton. |
+| tokenized_fst | Get a transducer that recognizes the concatenation of symbols or symbol pairs. |
+| empty_fst | Get an empty transducer. |
+| epsilon_fst | Get an epsilon transducer. |
+| regex | Get a transducer as defined by regular expression. |
+| compile_lexc_file | Compile lexc file into a transducer. |
+| compile_sfst_file | Compile sfst file into a transducer. |
+| compile_xfst_file | Compile (is 'run' a better term?) xfst file. |
+| compile_pmatch_file | Compile pmatch expressions as defined in \a file and return a tuple of transducers. |
+| compile_twolc_file | Compile twolc file and store the result to file. |
+| compile_pmatch_expression | Compile a pmatch expression into a tuple of transducers. |
+| start_xfst | Start interactive xfst compiler. |
+| read_att_input | Read AT&T input from the user and return a transducer. |
+| read_att_string | Read a multiline AT&T string and return a transducer. |
+| read_att_transducer | Read next transducer from AT&T. |
 
 
 ### set_default_fst_type(impl)
