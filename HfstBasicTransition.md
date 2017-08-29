@@ -5,11 +5,11 @@ A transition class that consists of a target state, input and output symbols and
 ## __init__(self, state, input, output, weight)
 
 Create an HfstBasicTransition leading to target state \a state with input symbol \a input, output symbol \a output and weight \a weight.
-@param state Number of the target state.
-@param input The input string.
-@param output The output string.
-@param weight The weight.
-@throws EmptyStringException
+  * `state` Number of the target state.
+  * `input` The input string.
+  * `output` The output string.
+  * `weight` The weight.
+Throws: EmptyStringException
 
  <nowiki>
     
@@ -41,12 +41,12 @@ Get the weight of the transition.
 ## set_weight(self, weight)
 
 Set the weight of the transition to \a weight.
-@param weight The weight.
+  * `weight` The weight.
 
 
 ## __str__(self)
 
 A string representation of the transition.
 
-@return "target_state input_symbol output_symbol, weight"
+Return: "target_state input_symbol output_symbol, weight"
 

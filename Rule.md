@@ -10,23 +10,23 @@ __init__(self, mapping)
 
 Rule that performs mappings defined in \a mapping in every context.
 
-@param mapping HfstTransducerPairVector
+  * `mapping` HfstTransducerPairVector
 
 
 __init__(self, mapping, context, type)
 
 Rule that performs mappings defined in \a mapping in contexts \a context. \a type defines how contexts are matched.
 
-@param mapping HfstTransducerPairVector
-@param context HfstTransducerPairVector
-@param type ReplType
+  * `mapping` HfstTransducerPairVector
+  * `context` HfstTransducerPairVector
+  * `type` ReplType
 
 
 __init__(self, rule)
 
 Copy Rule.
 
-@param rule Rule
+  * `rule` Rule
 
 
 __init__(self)
@@ -38,21 +38,21 @@ get_mapping(self)
 
 Get mappings defined in Rule.
 
-@return HfstTransducerPairVector 
+Return: HfstTransducerPairVector 
 
 
 get_context()
 
 Get contexts defined in Rule.
 
-@return HfstTransducerPairVector
+Return: HfstTransducerPairVector
 
 
 get_replType()
 
 Get replace type defined in Rule.
 
-@return ReplaceType
+Return: ReplaceType
 
 
 encodeFlags()

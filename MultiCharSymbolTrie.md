@@ -8,12 +8,12 @@
     __init__(self):
     
     TODO: documentation
-    @param string const char *
+      * `string` const char *
     add(string):
     
     TODO: documentation
-    @param string const char *
-    @return const char *
+      * `string` const char *
+    Return: const char *
     find(string)
     
 </nowiki>

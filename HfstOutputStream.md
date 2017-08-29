@@ -19,10 +19,10 @@ A stream for writing binary transducers.
 ## __init__(self, **kwargs)
 
 Open a stream for writing binary transducers.
-@param kwargs Arguments recognized are filename, hfst_format, type.
-@param filename The name of the file where transducers are written. If the file exists, it is overwritten. If \a filename is not given, transducers are written to standard output.
-@param hfst_format Whether transducers are written in hfst format (default is True) or as such in their backend format.
-@param type The type of the transducers that will be written to the stream. Default is #hfst.get_default_fst_type().
+  * `kwargs` Arguments recognized are filename, hfst_format, type.
+  * `filename` The name of the file where transducers are written. If the file exists, it is overwritten. If \a filename is not given, transducers are written to standard output.
+  * `hfst_format` Whether transducers are written in hfst format (default is True) or as such in their backend format.
+  * `type` The type of the transducers that will be written to the stream. Default is #hfst.get_default_fst_type().
 
  <nowiki>
     
@@ -59,7 +59,7 @@ Flush the stream.
 
  All transducers must have the same type as the stream, else a TransducerTypeMismatchException is thrown.
 
-@throws hfst.exceptions.TransducerTypeMismatchException
+Throws: hfst.exceptions.TransducerTypeMismatchException
 
 
 ## close(self)

@@ -21,7 +21,7 @@ A tokenizer for creating transducers from UTF-8 strings.
 
  Strings are tokenized from left to right using longest match tokenization.
 
-@note The tokenizer only tokenizes utf-8 strings.
+Note: The tokenizer only tokenizes utf-8 strings.
  Special symbols are not included in the tokenizer
  unless added to it. TODO: should they ???
 
@@ -109,8 +109,8 @@ Tokenize the string \a input_string.
         
 </nowiki>
 
-@see #tokenize_one_level
-@return A tuple of string pairs.
+See also: #tokenize_one_level
+Return: A tuple of string pairs.
 
 
 ## tokenize_one_level(self, input_string)
@@ -126,8 +126,8 @@ Tokenize the string \a input_string.
         
 </nowiki>
 
-@see #tokenize
-@return A tuple of strings.
+See also: #tokenize
+Return: A tuple of strings.
 
 
 ## tokenize(self, input_string, output_string)
@@ -148,7 +148,7 @@ Tokenize the string pair \a input_string : \a output_string.
         
 </nowiki>
 
-@return A tuple of string pairs.
+Return: A tuple of string pairs.
 
 
 
@@ -175,7 +175,7 @@ Tokenize \a str and skip all spaces.
  Note that skip symbols and multicharacter symbols defined with #add_skip_symbol and #add_multichar_symbol
  have no effect when #tokenize_space_separated is called.
 
-@return A tuple of strings.
+Return: A tuple of strings.
 
 
 ## check_utf8_correctness(input_string)

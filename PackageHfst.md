@@ -57,7 +57,7 @@ Set the implementation type (SFST_TYPE, TROPICAL_OPENFST_TYPE, FOMA_TYPE) that i
 used by default by all operations that create transducers. The default value is
 TROPICAL_OPENFST_TYPE
 
-@param impl An hfst.ImplementationType.
+  * `impl` An hfst.ImplementationType.
 
 
 #get_default_fst_type()
@@ -71,7 +71,7 @@ If the default type is not set, it defaults to hfst.ImplementationType.TROPICAL_
 
 Get a string representation of transducer implementation type \a type.
 
-@param type An hfst.ImplementationType.
+  * `type` An hfst.ImplementationType.
 
 
 #`EPSILON='@_EPSILON_SYMBOL_@'`
@@ -91,8 +91,8 @@ An example:
     
 </nowiki>
 
-@note In regular expressions, "0" is used for the epsilon.
-@see <a href="Symbols.html">Symbols</a>
+Note: In regular expressions, "0" is used for the epsilon.
+See also: <a href="Symbols.html">Symbols</a>
 
 
 #`UNKNOWN='@_UNKNOWN_SYMBOL_@'`
@@ -113,8 +113,8 @@ An example:
     
 </nowiki>
 
-@note In regular expressions, "?" on either or both sides of a transition is used for the unknown symbol.
-@see <a href="Symbols.html">Symbols</a>
+Note: In regular expressions, "?" on either or both sides of a transition is used for the unknown symbol.
+See also: <a href="Symbols.html">Symbols</a>
 
 ---
 
@@ -135,15 +135,15 @@ An example:
     
 </nowiki>
 
-@note In regular expressions, a single "?" is used for the identity symbol.
-@see <a href="Symbols.html">Symbols</a>
+Note: In regular expressions, a single "?" is used for the identity symbol.
+See also: <a href="Symbols.html">Symbols</a>
 
 
 #fst(arg)
 
 Get a transducer that recognizes one or more paths.
 
-@param arg See example below
+  * `arg` See example below
 
 Possible inputs:
 
@@ -170,8 +170,8 @@ Possible inputs:
 
 Get a transducer (automaton) where each transition symbol pair isymbol:osymbol of \a fst is replaced with a transition isymbolosymbol:isymbolosymbol, adding \a separator between isymbol and osymbol.
 
-@param fst The transducer.
-@param separator The separator symbol inserted between input and output symbols.
+  * `fst` The transducer.
+  * `separator` The separator symbol inserted between input and output symbols.
 
 Examples
  <nowiki>
@@ -194,15 +194,15 @@ will create the transducer [fb:fb oa:oa or:or] and
 </nowiki>
 the transducer [f^b:f^b o^a:o^a o^r:o^r].
 
-@see hfst.fsa_to_fst
+See also: hfst.fsa_to_fst
 
 
 #fsa_to_fst(fsa, separator='')
 
 Get a transducer where each transition isymbolSosymbol:isymbolSosymbol of \a fsa is replaced a transition isymbol:osymbol, if \a separator is S.
 
-@param fsa The transducer. Must be an automaton, i.e. for each transition, the input and output symbols must be the same. Else, a TransducerIsNotAutomatonException is thrown.
-@param separator The symbol separating input and output symbol parts in \a fsa. If it is the empty string, length of each symbol in \a fsa (excluding special symbols of form "@...@") must be exactly 2. Else, a RuntimeError is thrown.
+  * `fsa` The transducer. Must be an automaton, i.e. for each transition, the input and output symbols must be the same. Else, a TransducerIsNotAutomatonException is thrown.
+  * `separator` The symbol separating input and output symbol parts in \a fsa. If it is the empty string, length of each symbol in \a fsa (excluding special symbols of form "@...@") must be exactly 2. Else, a RuntimeError is thrown.
 
 Examples:
  <nowiki>
@@ -219,14 +219,14 @@ creates the transducer [f^b:f^b o^a:o^a o^r:o^r]. Then calling
     
 </nowiki>
 will create again the original transducer [f:b o:a o:r].
-@see hfst.fst_to_fsa
+See also: hfst.fst_to_fsa
 
 
 #tokenized_fst(arg, weight=0)
 
 Get a transducer that recognizes the concatenation of symbols or symbol pairs in \a arg.
 
-@param arg The symbols or symbol pairs that form the path to be recognized.
+  * `arg` The symbols or symbol pairs that form the path to be recognized.
 
 Example
  <nowiki>
@@ -253,16 +253,16 @@ Get an epsilon transducer.
 
 Epsilon transducer has one state that is final (with final weight \a weight), i.e. it recognizes the empty string.
 
-@param weight The weight of the final state.
+  * `weight` The weight of the final state.
 
 
 #regex(regexp, **kwargs)
 
 Get a transducer as defined by regular expression \a regexp.
 
-@param regexp The regular expression defined with <a href="http://www.fsmbook.com/">Xerox transducer notation</a>.
-@param kwargs Arguments recognized are: error.
-@param error Where warnings and errors are printed. Possible values are sys.stdout, sys.stderr (the default), a StringIO or None, indicating a quiet mode.
+  * `regexp` The regular expression defined with <a href="http://www.fsmbook.com/">Xerox transducer notation</a>.
+  * `kwargs` Arguments recognized are: error.
+  * `error` Where warnings and errors are printed. Possible values are sys.stdout, sys.stderr (the default), a StringIO or None, indicating a quiet mode.
 
 Regular expression operators:
 
@@ -377,35 +377,35 @@ Regular expression operators:
 
 Compile sfst file \a filename into a transducer.
 
-@param filename The name of the sfst file.
-@param kwargs Arguments recognized are: verbose, output.
-@param verbose Whether sfst file is processed in verbose mode, defaults to False.
-@param output TODO: Where output is printed. Possible values are sys.stdout, sys.stderr, a StringI0, sys.stderr being the default.
-@return On success the resulting transducer, else None.
+  * `filename` The name of the sfst file.
+  * `kwargs` Arguments recognized are: verbose, output.
+  * `verbose` Whether sfst file is processed in verbose mode, defaults to False.
+  * `output` TODO: Where output is printed. Possible values are sys.stdout, sys.stderr, a StringI0, sys.stderr being the default.
+Return: On success the resulting transducer, else None.
 
 #compile_lexc_file(filename, **kwargs)
 
 Compile lexc file \a filename into a transducer.
 
-@param filename The name of the lexc file.
-@param kwargs Arguments recognized are: verbosity, with_flags, output.
-@param verbosity The verbosity of the compiler, defaults to 0 (silent). Possible values are: 0, 1, 2.
-@param with_flags Whether lexc flags are used when compiling, defaults to False.
-@param output Where output is printed. Possible values are sys.stdout, sys.stderr, a StringIO, sys.stderr being the default?
-@return On success the resulting transducer, else None.
+  * `filename` The name of the lexc file.
+  * `kwargs` Arguments recognized are: verbosity, with_flags, output.
+  * `verbosity` The verbosity of the compiler, defaults to 0 (silent). Possible values are: 0, 1, 2.
+  * `with_flags` Whether lexc flags are used when compiling, defaults to False.
+  * `output` Where output is printed. Possible values are sys.stdout, sys.stderr, a StringIO, sys.stderr being the default?
+Return: On success the resulting transducer, else None.
 
 
 #compile_xfst_file(filename, **kwargs)
 
 Compile (is 'run' a better term?) xfst file \a filename.
 
-@param filename The name of the xfst file.
-@param kwargs Arguments recognized are: verbosity, quit_on_fail, output, type.
-@param verbosity The verbosity of the compiler, defaults to 0 (silent). Possible values are: 0, 1, 2.
-@param quit_on_fail Whether the script is exited on any error, defaults to True.
-@param output Where output is printed. Possible values are sys.stdout, sys.stderr, a StringIO, sys.stderr being the default?
-@param type Implementation type of the compiler, defaults to hfst.get_default_fst_type().
-@return On success 0, else an integer greater than 0.
+  * `filename` The name of the xfst file.
+  * `kwargs` Arguments recognized are: verbosity, quit_on_fail, output, type.
+  * `verbosity` The verbosity of the compiler, defaults to 0 (silent). Possible values are: 0, 1, 2.
+  * `quit_on_fail` Whether the script is exited on any error, defaults to True.
+  * `output` Where output is printed. Possible values are sys.stdout, sys.stderr, a StringIO, sys.stderr being the default?
+  * `type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
+Return: On success 0, else an integer greater than 0.
 
 
 #compile_pmatch_file(filename)
@@ -441,15 +441,15 @@ we can run:
 
 Compile twolc file \a inputfilename and store the result to file \a outputfilename.
 
-@param inputfilename The name of the twolc input file.
-@param outputfilename The name of the transducer output file.
-@param kvargs Arguments recognized are: silent, verbose, resolve_right_conflicts, resolve_left_conflicts, type.
-@param silent Whether compilation is performed in silent mode, defaults to False.
-@param verbose Whether compilation is performed in verbose mode, defaults to False.
-@param resolve_right_conflicts Whether right arrow conflicts are resolved, defaults to True.
-@param resolve_left_conflicts Whether left arrow conflicts are resolved, defaults to False.
-@param type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
-@return On success zero, else an integer other than zero.
+  * `inputfilename` The name of the twolc input file.
+  * `outputfilename` The name of the transducer output file.
+  * `kvargs` Arguments recognized are: silent, verbose, resolve_right_conflicts, resolve_left_conflicts, type.
+  * `silent` Whether compilation is performed in silent mode, defaults to False.
+  * `verbose` Whether compilation is performed in verbose mode, defaults to False.
+  * `resolve_right_conflicts` Whether right arrow conflicts are resolved, defaults to True.
+  * `resolve_left_conflicts` Whether left arrow conflicts are resolved, defaults to False.
+  * `type`` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
+Return: On success zero, else an integer other than zero.
 
 
 
@@ -457,24 +457,24 @@ Compile twolc file \a inputfilename and store the result to file \a outputfilena
 
 Compile a pmatch expression into a tuple of transducers.
 
-@param expr A string defining how pmatch is done.
-@see hfst.compile_pmatch_file
+  * `expr` A string defining how pmatch is done.
+See also: hfst.compile_pmatch_file
 
 
 #start_xfst(**kwargs)
 
 Start interactive xfst compiler.
 
-@param kwargs Arguments recognized are: type, quit_on_fail.
-@param quit_on_fail Whether the compiler exits on any error, defaults to False.
-@param type Implementation type of the compiler, defaults to hfst.get_default_fst_type().
+  * `kwargs` Arguments recognized are: type, quit_on_fail.
+  * `quit_on_fail` Whether the compiler exits on any error, defaults to False.
+  * `type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
 
 
 #read_att_input()
 
 Read AT&T input from the user and return a transducer.
 
-@return An HfstTransducer whose type is hfst.get_default_fst_type().
+Return: An HfstTransducer whose type is hfst.get_default_fst_type().
 
 Read one AT&T line at a time from standard input and finally return an equivalent transducer.
 An empty line signals the end of input.
@@ -484,8 +484,8 @@ An empty line signals the end of input.
 
 Read a multiline string \a att and return a transducer.
 
-@param att A string in AT&& format that defines the transducer.
-@return An HfstTransducer whose type is hfst.get_default_fst_type().
+  * `att` A string in AT&& format that defines the transducer.
+Return: An HfstTransducer whose type is hfst.get_default_fst_type().
 
 Read \a att and create a transducer as defined in it.
 
@@ -494,8 +494,8 @@ Read \a att and create a transducer as defined in it.
 
 Read next transducer from AT&T file pointed by \a f. \a epsilonstr defines the symbol used for epsilon in the file.
 
-@param f A python file
-@param epsilonstr How epsilon is represented in the file. By default, "@_EPSILON_SYMBOL_@" and "@0@" are both recognized.
+  * `f` A python file
+  * `epsilonstr` How epsilon is represented in the file. By default, "@_EPSILON_SYMBOL_@" and "@0@" are both recognized.
 
 If the file contains several transducers, they must be separated by "--" lines.
 In AT&T format, the transition lines are of the form:
@@ -571,50 +571,50 @@ Epsilon will be represented as hfst.EPSILON in the resulting transducer.
 The argument \a epsilon_symbol only denotes how epsilons are represented
 in \a ifile.
 
-@bug Empty transducers are in theory represented as empty strings in AT&T format.
+Known bugs: Empty transducers are in theory represented as empty strings in AT&T format.
       However, this sometimes results in them getting interpreted as end-of-file.
       To avoid this, use an empty line instead, i.e. a single newline character.
 
-@throws NotValidAttFormatException
-@throws StreamNotReadableException
-@throws StreamIsClosedException
-@throws EndOfStreamException
-@see #write_att
+Throws: NotValidAttFormatException
+Throws: StreamNotReadableException
+Throws: StreamIsClosedException
+Throws: EndOfStreamException
+See also: #write_att
 
 
 #concatenate(transducers)
 
 Return a concatenation of *transducers*.
 
-@param transducers An iterable object of transducers.
+  * `transducers` An iterable object of transducers.
 
 
 #disjunct(transducers)
 
 Return a union of *transducers*.
 
-@param transducers An iterable object of transducers.
+  * `transducers` An iterable object of transducers.
 
 
 #intersect(transducers)
 
 Return an intersection of *transducers*.
 
-@param transducers An iterable object of transducers.
+  * `transducers` An iterable object of transducers.
 
 
 #compose(transducers)
 
 Return a composition of *transducers*.
 
-@param transducers An iterable object of transducers.
+  * `transducers` An iterable object of transducers.
 
 
 #cross_product(transducers)
 
 Return a cross product of *transducers*.
 
-@param transducers An iterable object of transducers.
+  * `transducers` An iterable object of transducers.
 
 
 #is_diacritic(symbol)

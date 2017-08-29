@@ -22,12 +22,12 @@ class HfstInputStream:
 ## __init__(self, filename=None)
 
  Create a stream for reading binary transducers.
-@param filename The name of the transducer file. If not given, standard input is used.
+  * `filename` The name of the transducer file. If not given, standard input is used.
 
-@throws StreamNotReadableException
-@throws NotTransducerStreamException
-@throws EndOfStreamException
-@throws TransducerHeaderException
+Throws: StreamNotReadableException
+Throws: NotTransducerStreamException
+Throws: EndOfStreamException
+Throws: TransducerHeaderException
 
  <nowiki>
     
@@ -72,4 +72,4 @@ The type of the first transducer in the stream.
 
 Return next transducer.
 
-@throws EndOfStreamException
+Throws: EndOfStreamException

@@ -194,7 +194,7 @@ Thrown by hfst.HfstBasicTransducer get_final_weight.
 
 ## class ContextTransducersAreNotAutomataException(HfstException)
 Transducers given as rule context are not automata.
-@see hfst.HfstTransducer.is_automaton()
+See also: hfst.HfstTransducer.is_automaton()
 
 
 
@@ -307,7 +307,7 @@ Transducer has wrong type.
     initialized, probably due to a bug in the HFST library. Alternatively
     the default constructor of HfstTransducer has been called at some point.
 
-    @see hfst.HfstTransducer.__init__
+    See also: hfst.HfstTransducer.__init__
 
 
 

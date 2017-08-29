@@ -12,7 +12,7 @@ Initialize a PmatchContainer. Is this needed?
 
 Create a PmatchContainer based on definitions \a defs.
 @arg defs A tuple of transducers in hfst.HFST_OLW_FORMAT defining how pmatch is done.
-@see hfst.compile_pmatch_file
+See also: hfst.compile_pmatch_file
 
 
 ## match(self, input, time_cutoff = 0)

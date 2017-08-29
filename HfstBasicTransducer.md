@@ -70,7 +70,7 @@ i.e. there are input epsilon loops that are traversed with that input.
 
 Whether the transducer is infinitely ambiguous with input \a str.
 
-@param str The input.
+  * `str` The input.
 
 A transducer is infinitely ambiguous with a given input if the input yields infinitely many results, i.e. there are
 input epsilon loops that are traversed with the input.
@@ -78,24 +78,26 @@ input epsilon loops that are traversed with the input.
 
 ## lookup(self, input, **kwargs)
 
-@param str A list/tuple of strings to look up.
-@param kwargs max_epsilon_loops=-1, max_weight=None, obey_flags=False
-@param max_epsilon_loops How many times epsilon input loops are followed. Defaults to -1, i.e. infinitely.
-@param max_weight What is the maximum weight of a result allowed. Defaults to None, i.e. infinity.
-@param obey_flags Whether flag diacritic constraints are obeyed. Defaults to False.
+  * `str` A list/tuple of strings to look up.
+  * `kwargs` max_epsilon_loops=-1, max_weight=None, obey_flags=False
+  * `max_epsilon_loops` How many times epsilon input loops are followed. Defaults to -1, i.e. infinitely.
+  * `max_weight` What is the maximum weight of a result allowed. Defaults to None, i.e. infinity.
+  * `obey_flags` Whether flag diacritic constraints are obeyed. Defaults to False.
 
 
 ## add_state(self)
 
 Add a new state to this transducer and return its number.
-  @return The next (smallest) free state number.
+  Return: The next (smallest) free state number.
 
 
 ## add_state(self, state)
 
 Add a state \a s to this graph.
-@param state The number of the state to be added.
-@return \a state
+
+  * `state` The number of the state to be added.
+
+Return: \a state
 
  If the state already exists, it is not added again.
  All states with state number smaller than \a s are also
@@ -105,9 +107,10 @@ Add a state \a s to this graph.
 ## states(self)
 
 The states of the transducer
-@return A tuple of state numbers.
+Return: A tuple of state numbers.
 
 An example:
+
  <nowiki>
     
     for state in fsm.states():
@@ -123,55 +126,69 @@ An example:
 ## states_and_transitions(self)
 
 The states and transitions of the transducer.
-@return A tuple of tuples of HfstBasicTransitions.
-@see hfst.HfstBasicTransducer.__enumerate__
+
+Return: A tuple of tuples of HfstBasicTransitions.
+
+See also: hfst.HfstBasicTransducer.__enumerate__
 
 
 ## add_symbol_to_alphabet(self, symbol)
 
 Explicitly add \a symbol to the alphabet of the graph.
-@note Usually the user does not have to take care of the alphabet
-       of a graph. This function can be useful in some special cases.
-@ param symbol The string to be added.
+
+Note: Usually the user does not have to take care of the alphabet of a graph. This function can be useful in some special cases.
+
+  * `symbol` The string to be added.
 
 
 ## add_symbols_to_alphabet(self, symbols)
 
 Explicitly add \a symbols to the alphabet of the graph.
-@note Usually the user does not have to take care of the alphabet of a graph. This function can be useful in some special cases.
-@param symbols A tuple of strings to be added.
+
+Note: Usually the user does not have to take care of the alphabet of a graph. This function can be useful in some special cases.
+
+  * `symbols` A tuple of strings to be added.
 
 
 ## add_transition(self, state, transition, add_symbols_to_alphabet=True)
 
 Add a transition \a transition to state \a state, \a add_symbols_to_alphabet defines whether the transition symbols are added to the alphabet.
-@param state The number of the state where the transition is added. If it does not exist, it is created.
-@param transition A hfst.HfstBasicTransition that is added to \a state.
-@param add_symbols_to_alphabet Whether the transition symbols are added to the alphabet of the transducer. (In special cases this is not wanted.)
-@note Adding transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
-@see #remove_transition
+
+  * `state` The number of the state where the transition is added. If it does not exist, it is created.
+  * `transition` A hfst.HfstBasicTransition that is added to \a state.
+  * `add_symbols_to_alphabet` Whether the transition symbols are added to the alphabet of the transducer. (In special cases this is not wanted.)
+
+Note: Adding transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
+
+See also: #remove_transition
 
 
 ## add_transition(self, source, target, input, output, weight=0)
 
 Add a transition from state \a source to state \a target with input symbol \a input, output symbol \a output and weight \a weight.
-@param source The number of the state where the transition is added. If it does not exist, it is created.
-@param target The number of the state where the transition leads. If it does not exist, it is created. (?)
-@param input The input symbol of the transition.
-@param output The output symbol of the transition.
-@param weight The weight of the transition.
-@note Adding transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
-@see #remove_transition
+
+  * `source` The number of the state where the transition is added. If it does not exist, it is created.
+  * `target` The number of the state where the transition leads. If it does not exist, it is created. (?)
+  * `input` The input symbol of the transition.
+  * `output` The output symbol of the transition.
+  * `weight` The weight of the transition.
+
+Note: Adding transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
+
+See also: #remove_transition
 
 
 ## remove_transition(self, s, transition, remove_symbols_from_alphabet=False)
 
 Remove all transitions equivalent to \a transition from state \a s.
-@param s The state which \a transition belongs to.
-@param transition A transition which is compared with all transitions of state \a state, ignoring the weights. It a transition is equivalent to \a transition, it is removed from the transducer.
-@param remove_symbols_from_alphabet Remove such symbols from transducer alphabet that no longer occur in its transitions (as a result of transition removal).
-@note Removing transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
-@see #add_transition
+
+  * `s` The state which \a transition belongs to.
+  * `transition` A transition which is compared with all transitions of state \a state, ignoring the weights. It a transition is equivalent to \a transition, it is removed from the transducer.
+  * `remove_symbols_from_alphabet` Remove such symbols from transducer alphabet that no longer occur in its transitions (as a result of transition removal).
+
+Note: Removing transitions during iteration (e.g. with #transitions) will invalidate the iteration. Iteration of states (e.g. with #states) is possible.
+
+See also: #add_transition
 
 An example of allowing transition input and output symbols to be swapped with weight 0.5 and stay as they are with weight 0.3:
 
@@ -224,8 +241,7 @@ Result:
 
 Disjunct this transducer with a one-path transducer defined by consecutive string pairs in \a spv that has weight \a weight.
 
-@pre This graph must be a trie where all weights are in final states,
-      i.e. all transitions have a zero weight.
+Precondition: This graph must be a trie where all weights are in final states, i.e. all transitions have a zero weight.
 
  There is no way to test whether a graph is a trie, so the use
  of this function is probably limited to fast construction of a lexicon.
@@ -245,22 +261,27 @@ Disjunct this transducer with a one-path transducer defined by consecutive strin
 ## get_alphabet(self)
 
 The symbols in the alphabet of the transducer.
- The symbols do not necessarily occur in any transitions of the transducer.
+
+The symbols do not necessarily occur in any transitions of the transducer.
  Epsilon, unknown and identity symbols are always included in the alphabet.
-@return A tuple of strings.
+
+Return: A tuple of strings.
 
 
 ## get_final_weight(self, state)
 
 Get the final weight of state \a state in this transducer.
-@param state The number of the state. If it does not exist, a StateIsNotFinalException is thrown.
-@throws hfst.exceptions.StateIsNotFinalException.
+
+  * `state` The number of the state. If it does not exist, a StateIsNotFinalException is thrown.
+
+Throws: hfst.exceptions.StateIsNotFinalException.
 
 
 ## get_max_state(self)
 
 Get the biggest state number in use.
-@return The biggest state number in use.
+
+Return: The biggest state number in use.
 
 
 ## harmonize(self, another)
@@ -271,26 +292,29 @@ Harmonize this transducer and \a another.
  are expanded according to the symbols that are previously unknown to the graph.
 
  For example the graphs
+ 
  <nowiki>
     
     [a:b ?:?]
     [c:d ? ?:c]
         
 </nowiki>
+
 are expanded to
+
  <nowiki>
     
     [ a:b [?:? | ?:c | ?:d | c:d | d:c | c:? | d:?] ]
     [ c:d [? | a | b] [?:c| a:c | b:?] ]
         
 </nowiki>
+
 when harmonized.
 
  The symbol '?' means hfst.UNKNOWN in either or both sides of a transition
  (transitions of type [?:x], [x:?] and [?:?]). The transition [?] means hfst.IDENTITY.
 
-@note This function is always called for all transducer arguments of functions
-       that take two or more graphs as their arguments, unless otherwise said.
+Note: This function is always called for all transducer arguments of functions that take two or more graphs as their arguments, unless otherwise said.
 
 
 ## __init__(self)
@@ -307,7 +331,8 @@ Create a transducer with one initial state that has state number zero and is not
 ## __init__(self, transducer)
 
 Create a transducer equivalent to \a transducer.
-@param transducer The transducer to be copied, #hfst.HfstBasicTransducer or #hfst.HfstTransducer.
+
+  * `transducer` The transducer to be copied, #hfst.HfstBasicTransducer or #hfst.HfstTransducer.
 
  <nowiki>
     
@@ -320,8 +345,10 @@ Create a transducer equivalent to \a transducer.
 
 ## read_prolog(f, linecount)
 
-Read a transducer from prolog file \a f. \a linecount is incremented as lines are read (is it in python?).
-@return A transducer constructed by reading from file \a file.
+Read a transducer from prolog file `f`. `linecount` is incremented as lines are read (is it in python?).
+
+Return: A transducer constructed by reading from file \a file.
+
 This function is a static one.
 
 
@@ -338,7 +365,7 @@ Write the transducer in xfst format to file \a f.
 ## read_att(f, epsilon_symbol, linecount)
 
 Read a transducer in AT&T format from file \a f. \a epsilon_symbol defines the symbol used for epsilon, \a linecount is incremented as lines are read.
-@return A transducer constructed by reading from file \a file.
+Return: A transducer constructed by reading from file \a file.
 This function is a static one.
 
 
@@ -350,8 +377,8 @@ Write this transducer in AT&T format to file \a f, \a write_weights defines whet
 ## insert_freely(self, symbol_pair, weight)
 
 Insert freely any number of \a symbol_pair in the transducer with weight \a weight.
-@param symbol_pair A string pair to be inserted.
-@param weight The weight of the inserted symbol pair.
+  * `symbol_pair` A string pair to be inserted.
+  * `weight` The weight of the inserted symbol pair.
 
 
 ## insert_freely(self, transducer)
@@ -363,14 +390,14 @@ Insert freely any number of \a transducer in this transducer.
 ## is_final_state(self, state)
 
 Whether state \a state is final.
-@param state The state whose finality is returned.
+  * `state` The state whose finality is returned.
 
 
 ## transitions(self, state)
 
 Get the transitions of state \a state in this transducer.
- If the state does not exist, a @a StateIndexOutOfBoundsException is thrown.
-@return A tuple of HfstBasicTransitions.
+ If the state does not exist, a hfst.exceptions.StateIndexOutOfBoundsException is thrown.
+Return: A tuple of HfstBasicTransitions.
 
  <nowiki>
     
@@ -403,15 +430,15 @@ Get a list of all input/output symbol pairs used in the transitions of this tran
 ## remove_symbol_from_alphabet(self, symbol)
 
 Remove symbol \a symbol from the alphabet of the graph.
-  @note Use with care, removing symbols that occur in the transitions of the graph can have unexpected results.
-@param symbol The string to be removed.
+  Note: Use with care, removing symbols that occur in the transitions of the graph can have unexpected results.
+  * `symbol` The string to be removed.
 
 
 ## remove_symbols_from_alphabet(self, symbols)
 
 Remove symbols \a symbols from the alphabet of the graph.
-  @note Use with care, removing symbols that occur in the transitions of the graph can have unexpected results.
-@param symbols A tuple of strings to be removed.
+  Note: Use with care, removing symbols that occur in the transitions of the graph can have unexpected results.
+  * `symbols` A tuple of strings to be removed.
 
 
 ## set_final_weight(self, state, weight)
@@ -428,19 +455,19 @@ Remove final weight from state \a state, i.e. make it a non-final state.
 ## sort_arcs(self)
 
 Sort the arcs of this transducer according to input and output symbols.
-@return This transducer.
+Return: This transducer.
 
 
 ## substitute(self, s, S=None, **kwargs)
 
 Substitute symbols or transitions in the transducer.
 
-@param s The symbol or transition to be substituted. Can also be a dictionary of substitutions, if S == None.
-@param S The symbol, transition, a tuple of transitions or a transducer (hfst.HfstBasicTransducer) that substitutes \a s.
-@param kwargs Arguments recognized are 'input' and 'output', their values can be False or True, True being the default.
+  * `s` The symbol or transition to be substituted. Can also be a dictionary of substitutions, if S == None.
+  * `S` The symbol, transition, a tuple of transitions or a transducer (hfst.HfstBasicTransducer) that substitutes \a s.
+  * `kwargs` Arguments recognized are 'input' and 'output', their values can be False or True, True being the default.
                These arguments are valid only if \a s and \a S are strings, else they are ignored.
-@param input Whether substitution is performed on input side, defaults to True. Valid only if \a s and \a S are strings.
-@param output Whether substitution is performed on output side, defaults to True. Valid only if \a s and \a S are strings.
+  * `input` Whether substitution is performed on input side, defaults to True. Valid only if \a s and \a S are strings.
+  * `output` Whether substitution is performed on output side, defaults to True. Valid only if \a s and \a S are strings.
 
  Possible combinations of arguments and their types are:
 

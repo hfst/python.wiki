@@ -43,7 +43,7 @@ todo
 Compile a transducer defined by @a xre.
  May return a pointer to @e empty transducer on non-fatal error.
  A None pointer is returned on fatal error, if abort is not called.
-@return An HfstTransducer pointer.
+Return: An HfstTransducer pointer.
 
 
 ## is_definition(self, name)

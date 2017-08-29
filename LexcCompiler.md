@@ -104,7 +104,7 @@ Set start lexicon's name to @a lexicon_name.
 ## compileLexical()
 
 Create final usable version of current lexicons and entries.
-@return HfstTransducer pointer.
+Return: HfstTransducer pointer.
 
 
 ## printConnectedness()
