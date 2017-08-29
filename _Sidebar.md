@@ -26,3 +26,9 @@
 
   * [[ReplaceType|ReplaceType]]
   * [[Rule|Rule]]
+
+## General information
+
+  * [[Examples|Examples]]
+  * [[Special symbols|Symbols]]
+  * [[Using HFST with native backend tools|UsingHfstWithOpenfstFomaAndSfst]]
