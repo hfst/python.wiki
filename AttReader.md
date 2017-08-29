@@ -1,4 +1,4 @@
-# class AttReader
+## class AttReader
 
 A class for reading input in AT&T text format and converting it into transducer(s).
 
@@ -20,7 +20,7 @@ invalid line in AT&T input is printed and reading is stopped.
 
 ---
 
-## \_\_init\_\_(self, f, epsilonstr=EPSILON)
+### \_\_init\_\_ (self, f, epsilonstr=EPSILON)
 
 Create an AttReader that reads input from file _f_ where the epsilon is represented as _epsilonstr_.
 
@@ -29,7 +29,7 @@ Create an AttReader that reads input from file _f_ where the epsilon is represen
 
 ---
 
-## read(self)
+### read (self)
 
 Read next transducer.
 
@@ -39,7 +39,7 @@ Throws: hfst.exceptions.NotValidAttFormatException, hfst.exceptions.EndOfStreamE
 
 ---
 
-## next(self)
+### next (self)
 
 An iterator to the reader.
 
@@ -54,7 +54,7 @@ Needed for 'for ... in' statement:
 
 ---
 
-## \_\_iter\_\_(self)
+### \_\_iter\_\_ (self)
 
 Return next element (for python version 2).
 Needed for 'for ... in' statement.
@@ -69,7 +69,7 @@ Throws: StopIteration
 
 ---
 
-## __next__(self)
+### __next__ (self)
 
 Return next element (for python version 3).
 Needed for 'for ... in' statement.
@@ -84,7 +84,7 @@ Throws: StopIteration
 
 ---
 
-## read_prolog_transducer(f)
+### read_prolog_transducer (f)
 
 Read next transducer from prolog file pointed by _f_.
  
