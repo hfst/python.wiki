@@ -1,8 +1,8 @@
-# Pages
+## Pages
 
 [[Home|Home]]
 
-## Package [[hfst|PackageHfst]]
+### Package [[hfst|PackageHfst]]
 
   * [[AttReader|AttReader]]
   * [[PrologReader|PrologReader]]
@@ -18,16 +18,16 @@
   * [[PmatchContainer|PmatchContainer]]
   * [[ImplementationType|ImplementationType]]
 
-## Package [[hfst.exceptions|PackageHfstExceptions]]
+### Package [[hfst.exceptions|PackageHfstExceptions]]
 
-## Package [[hfst.sfst_rules|PackageHfstSfstRules]]
+### Package [[hfst.sfst_rules|PackageHfstSfstRules]]
 
-## Package [[hfst.xerox_rules|PackageHfstXeroxRules]]
+### Package [[hfst.xerox_rules|PackageHfstXeroxRules]]
 
   * [[ReplaceType|ReplaceType]]
   * [[Rule|Rule]]
 
-## General information
+### General information
 
   * [[Examples|Examples]]
   * [[Special symbols|Symbols]]
