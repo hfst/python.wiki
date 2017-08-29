@@ -31,4 +31,5 @@
 
   * [[Examples|Examples]]
   * [[Special symbols|Symbols]]
+  * [Xerox regexp syntax](https://github.com/hfst/hfst/wiki/Regular-Expression-Operators)
   * [[Using HFST with native backend tools|UsingHfstWithOpenfstFomaAndSfst]]
