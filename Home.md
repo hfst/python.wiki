@@ -22,22 +22,22 @@ The Python API is basically a wrapper around the C++ API with some additional co
 The C++ API has developed around the HFST command line tools, but the Python version is intended to be used as such and has been designed to be more user-friendly.
 
 
-For a quick start to the HFST interface with examples, see [[here|QuickStart]]
+For a quick start to the HFST interface with examples, see [[here|Examples]]
 
-The examples given in this documentation use [[Xerox transducer notation|Xerox]]
+The examples given in this documentation use [Xerox transducer notation](https://github.com/hfst/hfst/wiki/Regular-Expression-Operators)
 
 Features
 
-  * Create transducers and apply [[hfst.HfstTransducer operations]] on them
-  * Create transducers [[hfst.HfstBasicTransducer from scratch]]
-  * [[hfst.HfstBasicTransducer.states Iterate]] through a transducer's states and transitions
-  * Create transducers by [[hfst.HfstTokenizer tokenizing]] UTF-8 strings with multicharacter symbols
-  * Apply [[hfst.xerox_rules.replace replace]], [[hfst.sfst_rules.two_level_if two-level]], restriction and coercion rules
+  * Create transducers and apply [[operations|HfstTransducer]] on them
+  * Create transducers [[from scratch|HfstBasicTransducer]]
+  * [[Iterate|HfstBasicTransducer]] through a transducer's states and transitions
+  * Create transducers by [[tokenizing|HfstTokenizer]] UTF-8 strings with multicharacter symbols
+  * Apply two-level, restriction and coercion [[rules|PackageHfstXeroxRules]]
 
 Tutorial
 
-  * A [[quick start|QuickStart]] to the HFST interface with examples
-  * [[Using HFST|HfstWithSFSTOpenFstAndFoma]] with SFST, OpenFst and foma
+  * A [[quick start|Examples]] to the HFST interface with examples
+  * [[Using HFST|UsingHfstWithOpenfstFomaAndSfst]] with SFST, OpenFst and foma
 
 Download
 
@@ -46,4 +46,3 @@ Download
 Links
 
   * Documentation for releases [3.12.2](https://hfst.github.io/python/next_release/index.html) (upcoming)</a>, [3.12.1](https://hfst.github.io/python/3.12.1/index.html), [3.12.0](https://hfst.github.io/python/3.12.0/index.html) and [3.11.0](https://hfst.github.io/python/3.11.0/index.html).
-
