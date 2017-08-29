@@ -18,26 +18,32 @@ invalid line in AT&T input is printed and reading is stopped.
     
 </nowiki>
 
+---
 
-## __init__(self, f, epsilonstr=EPSILON)
+## \_\_init\_\_(self, f, epsilonstr=EPSILON)
 
-Create an AttReader that reads input from file \a f where the epsilon is represented as \a epsilonstr.
+Create an AttReader that reads input from file _f_ where the epsilon is represented as _epsilonstr_.
 
-@param f A python file.
-@param epsilonstr How epsilon is represented in the file. By default, "@_EPSILON_SYMBOL_@" and "@0@" are both recognized.
+  * _f_ A python file.
+  * _epsilonstr_ How epsilon is represented in the file. By default, "@_EPSILON_SYMBOL_@" and "@0@" are both recognized.
 
+---
 
 ## read(self)
 
 Read next transducer.
-Read next transducer description in AT&T format and return a corresponding transducer.
-@throws hfst.exceptions.NotValidAttFormatException
-@throws hfst.exceptions.EndOfStreamException
 
+Read next transducer description in AT&T format and return a corresponding transducer.
+
+Throws: hfst.exceptions.NotValidAttFormatException, hfst.exceptions.EndOfStreamException
+
+---
 
 ## next(self)
 
-An iterator to the reader. Needed for 'for ... in' statement.
+An iterator to the reader.
+
+Needed for 'for ... in' statement:
 
  <nowiki>
     
@@ -45,7 +51,10 @@ An iterator to the reader. Needed for 'for ... in' statement.
         print(transducer)
         
 </nowiki>
-__iter__(self)
+
+---
+
+## \_\_iter\_\_(self)
 
 Return next element (for python version 2).
 Needed for 'for ... in' statement.
@@ -55,8 +64,10 @@ Needed for 'for ... in' statement.
         print(transducer)
         
 </nowiki>
-@throws StopIteration
 
+Throws: StopIteration
+
+---
 
 ## __next__(self)
 
@@ -68,12 +79,15 @@ Needed for 'for ... in' statement.
         print(transducer)
         
 </nowiki>
-@throws StopIteration
 
+Throws: StopIteration
+
+---
 
 ## read_prolog_transducer(f)
 
-Read next transducer from prolog file pointed by \a f.
-@param f A python file.
+Read next transducer from prolog file pointed by _f_.
+ 
+  * _f_ A python file.
 
 If the file contains several transducers, they must be separated by empty lines.
