@@ -42,6 +42,11 @@
 | read_att_input | Read AT&T input from the user and return a transducer. |
 | read_att_string | Read a multiline AT&T string and return a transducer. |
 | read_att_transducer | Read next transducer from AT&T. |
+| concatenate | Return a concatenation of transducers.
+| disjunct | Return a union of transducers.
+| intersect | Return an intersection of transducers.
+| compose | Return a composition of transducers.
+| cross_product | Return a cross product of transducers.
 
 
 ### set_default_fst_type(impl)
@@ -575,3 +580,38 @@ in \a ifile.
 @throws StreamIsClosedException
 @throws EndOfStreamException
 @see #write_att
+
+
+### concatenate(transducers)
+
+Return a concatenation of *transducers*.
+
+@param transducers An iterable object of transducers.
+
+
+### disjunct(transducers)
+
+Return a union of *transducers*.
+
+@param transducers An iterable object of transducers.
+
+
+### intersect(transducers)
+
+Return an intersection of *transducers*.
+
+@param transducers An iterable object of transducers.
+
+
+### compose(transducers)
+
+Return a composition of *transducers*.
+
+@param transducers An iterable object of transducers.
+
+
+### cross_product(transducers)
+
+Return a cross product of *transducers*.
+
+@param transducers An iterable object of transducers.
