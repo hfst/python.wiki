@@ -20,7 +20,7 @@ A stream for writing binary transducers.
 
 Open a stream for writing binary transducers.
   * `kwargs` Arguments recognized are filename, hfst_format, type.
-  * `filename` The name of the file where transducers are written. If the file exists, it is overwritten. If \a filename is not given, transducers are written to standard output.
+  * `filename` The name of the file where transducers are written. If the file exists, it is overwritten. If `filename` is not given, transducers are written to standard output.
   * `hfst_format` Whether transducers are written in hfst format (default is True) or as such in their backend format.
   * `type` The type of the transducers that will be written to the stream. Default is #hfst.get_default_fst_type().
 
@@ -55,7 +55,7 @@ Flush the stream.
 
 ## write(self, transducer)
 
- Write the transducer \a transducer in binary format to the stream.
+ Write the transducer `transducer` in binary format to the stream.
 
  All transducers must have the same type as the stream, else a TransducerTypeMismatchException is thrown.
 

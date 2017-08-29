@@ -35,7 +35,7 @@ List of contents of package hfst
 | compile_lexc_file | Compile lexc file into a transducer. |
 | compile_sfst_file | Compile sfst file into a transducer. |
 | compile_xfst_file | Compile (is 'run' a better term?) xfst file. |
-| compile_pmatch_file | Compile pmatch expressions as defined in \a file and return a tuple of transducers. |
+| compile_pmatch_file | Compile pmatch expressions as defined in `file` and return a tuple of transducers. |
 | compile_twolc_file | Compile twolc file and store the result to file. |
 | compile_pmatch_expression | Compile a pmatch expression into a tuple of transducers. |
 | start_xfst | Start interactive xfst compiler. |
@@ -69,7 +69,7 @@ If the default type is not set, it defaults to hfst.ImplementationType.TROPICAL_
 
 #fst_type_to_string(type)
 
-Get a string representation of transducer implementation type \a type.
+Get a string representation of transducer implementation type `type`.
 
   * `type` An hfst.ImplementationType.
 
@@ -168,7 +168,7 @@ Possible inputs:
 
 #fst_to_fsa(fst, separator='')
 
-Get a transducer (automaton) where each transition symbol pair isymbol:osymbol of \a fst is replaced with a transition isymbolosymbol:isymbolosymbol, adding \a separator between isymbol and osymbol.
+Get a transducer (automaton) where each transition symbol pair isymbol:osymbol of `fst` is replaced with a transition isymbolosymbol:isymbolosymbol, adding `separator` between isymbol and osymbol.
 
   * `fst` The transducer.
   * `separator` The separator symbol inserted between input and output symbols.
@@ -199,10 +199,10 @@ See also: hfst.fsa_to_fst
 
 #fsa_to_fst(fsa, separator='')
 
-Get a transducer where each transition isymbolSosymbol:isymbolSosymbol of \a fsa is replaced a transition isymbol:osymbol, if \a separator is S.
+Get a transducer where each transition isymbolSosymbol:isymbolSosymbol of `fsa` is replaced a transition isymbol:osymbol, if `separator` is S.
 
   * `fsa` The transducer. Must be an automaton, i.e. for each transition, the input and output symbols must be the same. Else, a TransducerIsNotAutomatonException is thrown.
-  * `separator` The symbol separating input and output symbol parts in \a fsa. If it is the empty string, length of each symbol in \a fsa (excluding special symbols of form "@...@") must be exactly 2. Else, a RuntimeError is thrown.
+  * `separator` The symbol separating input and output symbol parts in `fsa.` If it is the empty string, length of each symbol in `fsa` (excluding special symbols of form "@...@") must be exactly 2. Else, a RuntimeError is thrown.
 
 Examples:
  <nowiki>
@@ -224,7 +224,7 @@ See also: hfst.fst_to_fsa
 
 #tokenized_fst(arg, weight=0)
 
-Get a transducer that recognizes the concatenation of symbols or symbol pairs in \a arg.
+Get a transducer that recognizes the concatenation of symbols or symbol pairs in `arg`.
 
   * `arg` The symbols or symbol pairs that form the path to be recognized.
 
@@ -251,14 +251,14 @@ Empty transducer has one state that is not final, i.e. it does not recognize any
 
 Get an epsilon transducer.
 
-Epsilon transducer has one state that is final (with final weight \a weight), i.e. it recognizes the empty string.
+Epsilon transducer has one state that is final (with final weight `weight),` i.e. it recognizes the empty string.
 
   * `weight` The weight of the final state.
 
 
 #regex(regexp, **kwargs)
 
-Get a transducer as defined by regular expression \a regexp.
+Get a transducer as defined by regular expression `regexp`.
 
   * `regexp` The regular expression defined with <a href="http://www.fsmbook.com/">Xerox transducer notation</a>.
   * `kwargs` Arguments recognized are: error.
@@ -375,7 +375,7 @@ Regular expression operators:
 
 #compile_sfst_file(filename, **kwargs)
 
-Compile sfst file \a filename into a transducer.
+Compile sfst file `filename` into a transducer.
 
   * `filename` The name of the sfst file.
   * `kwargs` Arguments recognized are: verbose, output.
@@ -385,7 +385,7 @@ Return: On success the resulting transducer, else None.
 
 #compile_lexc_file(filename, **kwargs)
 
-Compile lexc file \a filename into a transducer.
+Compile lexc file `filename` into a transducer.
 
   * `filename` The name of the lexc file.
   * `kwargs` Arguments recognized are: verbosity, with_flags, output.
@@ -397,7 +397,7 @@ Return: On success the resulting transducer, else None.
 
 #compile_xfst_file(filename, **kwargs)
 
-Compile (is 'run' a better term?) xfst file \a filename.
+Compile (is 'run' a better term?) xfst file `filename`.
 
   * `filename` The name of the xfst file.
   * `kwargs` Arguments recognized are: verbosity, quit_on_fail, output, type.
@@ -410,7 +410,7 @@ Return: On success 0, else an integer greater than 0.
 
 #compile_pmatch_file(filename)
 
-Compile pmatch expressions as defined in \a filename and return a tuple of transducers.
+Compile pmatch expressions as defined in `filename` and return a tuple of transducers.
 
 An example:
 
@@ -439,7 +439,7 @@ we can run:
 
 #compile_twolc_file(inputfilename, outputfilename, **kwargs)
 
-Compile twolc file \a inputfilename and store the result to file \a outputfilename.
+Compile twolc file `inputfilename` and store the result to file `outputfilename`.
 
   * `inputfilename` The name of the twolc input file.
   * `outputfilename` The name of the transducer output file.
@@ -482,17 +482,17 @@ An empty line signals the end of input.
 
 #read_att_string(att)
 
-Read a multiline string \a att and return a transducer.
+Read a multiline string `att` and return a transducer.
 
   * `att` A string in AT&& format that defines the transducer.
 Return: An HfstTransducer whose type is hfst.get_default_fst_type().
 
-Read \a att and create a transducer as defined in it.
+Read `att` and create a transducer as defined in it.
 
 
 #read_att_transducer(f, epsilonstr=hfst.EPSILON)
 
-Read next transducer from AT&T file pointed by \a f. \a epsilonstr defines the symbol used for epsilon in the file.
+Read next transducer from AT&T file pointed by `f.` `epsilonstr` defines the symbol used for epsilon in the file.
 
   * `f` A python file
   * `epsilonstr` How epsilon is represented in the file. By default, "@_EPSILON_SYMBOL_@" and "@0@" are both recognized.
@@ -568,8 +568,8 @@ in all cases. The transducers can be read with the following commands (from a fi
 </nowiki>
 
 Epsilon will be represented as hfst.EPSILON in the resulting transducer.
-The argument \a epsilon_symbol only denotes how epsilons are represented
-in \a ifile.
+The argument `epsilon_symbol` only denotes how epsilons are represented
+in `ifile`.
 
 Known bugs: Empty transducers are in theory represented as empty strings in AT&T format.
       However, this sometimes results in them getting interpreted as end-of-file.
@@ -619,7 +619,7 @@ Return a cross product of *transducers*.
 
 #is_diacritic(symbol)
 
-Whether symbol \a symbol is a flag diacritic.
+Whether symbol `symbol` is a flag diacritic.
 
  Flag diacritics are of the form
   <nowiki>

@@ -79,7 +79,7 @@ Add a symbol to be skipped to this tokenizer.
 
 ## add_multichar_symbol(self, symbol)
 
-Add a multicharacter symbol \a symbol to this tokenizer.
+Add a multicharacter symbol `symbol` to this tokenizer.
 
  Strings are always tokenized from left to right using longest match tokenization.
 
@@ -98,7 +98,7 @@ Add a multicharacter symbol \a symbol to this tokenizer.
 
 ## tokenize(self, input_string)
 
-Tokenize the string \a input_string.
+Tokenize the string `input_string`.
 
  <nowiki>
     
@@ -115,7 +115,7 @@ Return: A tuple of string pairs.
 
 ## tokenize_one_level(self, input_string)
 
-Tokenize the string \a input_string.
+Tokenize the string `input_string`.
 
  <nowiki>
     
@@ -132,7 +132,7 @@ Return: A tuple of strings.
 
 ## tokenize(self, input_string, output_string)
 
-Tokenize the string pair \a input_string : \a output_string.
+Tokenize the string pair `input_string` : `output_string`.
 
  If one string has more tokens than the other, epsilons will be
  inserted to the end of the tokenized string with less tokens
@@ -154,7 +154,7 @@ Return: A tuple of string pairs.
 
 ## tokenize_space_separated(self, str)
 
-Tokenize \a str and skip all spaces.
+Tokenize `str` and skip all spaces.
 
  <nowiki>
     
@@ -180,7 +180,7 @@ Return: A tuple of strings.
 
 ## check_utf8_correctness(input_string)
 
-If \a input_string is not valid utf-8, throw an IncorrectUtf8CodingException.
+If `input_string` is not valid utf-8, throw an IncorrectUtf8CodingException.
 
  A string is non-valid if:
    - It contains one of the unsigned bytes 192, 193, 245, 246 and 247.

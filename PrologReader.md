@@ -21,7 +21,7 @@ invalid line in prolog input is printed and reading is stopped.
 
 ### __init__(self, f)
 
-Create a PrologReader that reads input from file \a f.
+Create a PrologReader that reads input from file `f`.
 
   * `f` A python file.
 

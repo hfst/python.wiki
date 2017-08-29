@@ -8,14 +8,14 @@ context is pair of transducers L and R, and replType is enum REPL_UP.
 
 __init__(self, mapping)
 
-Rule that performs mappings defined in \a mapping in every context.
+Rule that performs mappings defined in `mapping` in every context.
 
   * `mapping` HfstTransducerPairVector
 
 
 __init__(self, mapping, context, type)
 
-Rule that performs mappings defined in \a mapping in contexts \a context. \a type defines how contexts are matched.
+Rule that performs mappings defined in `mapping` in contexts `context.` `type` defines how contexts are matched.
 
   * `mapping` HfstTransducerPairVector
   * `context` HfstTransducerPairVector

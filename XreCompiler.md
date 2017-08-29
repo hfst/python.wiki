@@ -10,17 +10,17 @@ Construct compiler for OpenFst format (the default) transducers.
 
 ## __init__(self, impl)
 
-Create compiler for \a impl format transducers.
+Create compiler for `impl` format transducers.
 
 
 ## define_xre(self, name, xre)
 
-Add a definition macro. Compiler will replace arcs labeled \a name with a transducer defined by regular expression \a xre in later phases of compilation (if set_expand_definitions(True) has been called).
+Add a definition macro. Compiler will replace arcs labeled `name` with a transducer defined by regular expression `xre` in later phases of compilation (if set_expand_definitions(True) has been called).
 
 
 ## define_transducer(self, name, transducer)
 
-Add a definition macro. Compiler will replace arcs labeled \a name with a transducer \a transducer in later phases of compilation (if set_expand_definitions(True) has been called).
+Add a definition macro. Compiler will replace arcs labeled `name` with a transducer `transducer` in later phases of compilation (if set_expand_definitions(True) has been called).
 
 
 ## define_list(self, name, symbol_list)
@@ -48,12 +48,12 @@ Return: An HfstTransducer pointer.
 
 ## is_definition(self, name)
 
-Whether \a name is a definition.
+Whether `name` is a definition.
 
 
 ## is_function_definition(self, name)
 
-Whether \a name is a function definition.
+Whether `name` is a function definition.
 
 
 ## set_verbosity(self, v)

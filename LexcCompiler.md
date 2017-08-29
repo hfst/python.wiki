@@ -12,17 +12,17 @@ Create a lexc compiler for unspecified transducer format.
 
 ## __init__(self, impl)
 
-Create a lexc compiler with \a impl as transducer format.
+Create a lexc compiler with `impl` as transducer format.
 
 
 ## __init__(self, impl, withFlags)
 
-Create a lexc compiler with \a impl as transducer format.
+Create a lexc compiler with `impl` as transducer format.
 
 
 ## parse(infile)
 
-Compile lexc description from \a infile into current compiler.
+Compile lexc description from `infile` into current compiler.
 
 
 ## parse(filename)
@@ -32,7 +32,7 @@ Compile lexc description from file @a filename into current compiler.
 
 ## setVerbosity(verbose)
 
-Set verbosity options. When \a verbose is true, LexcCompiler will output the messages that Xerox lexc compiler does.
+Set verbosity options. When `verbose` is true, LexcCompiler will output the messages that Xerox lexc compiler does.
 
 
 
