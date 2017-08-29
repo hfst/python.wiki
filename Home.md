@@ -1,7 +1,7 @@
 This is a preliminary version of a wiki for documenting HFST python interface.
 Currently the documentation is hosted at our [Github web pages](https://hfst.github.io/python/index.html).
 
-# Package 'hfst'
+# HFST python interface
 
 HFST - The Helsinki Finite-State Transducer technology is intended for creating and manipulating weighted or unweighted synchronic transducers implementing regular relations.
 UTF-8 is chosen as the character encoding used in HFST software. Currently, HFST has been implemented using the
