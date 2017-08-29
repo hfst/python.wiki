@@ -26,7 +26,7 @@ For a quick start to the HFST interface with examples, see [[here|QuickStart]]
 
 The examples given in this documentation use [[Xerox transducer notation|Xerox]]
 
-## Features
+Features
 
   * Create transducers and apply [[hfst.HfstTransducer operations]] on them
   * Create transducers [[hfst.HfstBasicTransducer from scratch]]
@@ -34,16 +34,16 @@ The examples given in this documentation use [[Xerox transducer notation|Xerox]]
   * Create transducers by [[hfst.HfstTokenizer tokenizing]] UTF-8 strings with multicharacter symbols
   * Apply [[hfst.xerox_rules.replace replace]], [[hfst.sfst_rules.two_level_if two-level]], restriction and coercion rules
 
-## Tutorial
+Tutorial
 
   * A [[quick start|QuickStart]] to the HFST interface with examples
   * [[Using HFST|HfstWithSFSTOpenFstAndFoma]] with SFST, OpenFst and foma
 
-## Download
+Download
 
   * [Download and install](https://pypi.python.org/pypi/hfst) HFST Python API
 
-## Links
+Links
 
   * Documentation for releases [3.12.2](https://hfst.github.io/python/next_release/index.html) (upcoming)</a>, [3.12.1](https://hfst.github.io/python/3.12.1/index.html), [3.12.0](https://hfst.github.io/python/3.12.0/index.html) and [3.11.0](https://hfst.github.io/python/3.11.0/index.html).
 

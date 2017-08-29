@@ -2,7 +2,7 @@
 
 Extract paths that are recognized by the transducer.
 
-## Parameters:
+Parameters:
 
   * `kwargs` Arguments recognized are filter_flags, max_cycles, max_number, obey_flags, output, random.
   * `filter_flags` Whether flags diacritics are filtered out from the result (default True).
@@ -12,15 +12,15 @@ Extract paths that are recognized by the transducer.
   * `output` Output format. Values recognized: 'text', 'raw', 'dict' (the default). 'text' returns a string where paths are separated by newlines and each path is represented as input_string + ":" + output_string + "\t" t weight. 'raw' yields a tuple of all paths where each path is a 2-tuple consisting of a weight and a tuple of all transition symbol pairs, each symbol pair being a 2-tuple of an input and an output symbol. 'dict' gives a dictionary that maps each input string into a list of possible outputs, each output being a 2-tuple of an output string and a weight.
   * `random` Whether result strings are fetched randomly (default False).
 
-## Returns
+Returns
 
 The extracted strings. `output` controls how they are represented.
 
-## Preconditions
+Preconditions
 
 The transducer must be acyclic, if both `max_number` and `max_cycles` have unlimited values. Else a hfst.exceptions.TransducerIsCyclicException will be thrown.
 
-## More information
+More information
 
 An example:
 
@@ -58,19 +58,19 @@ An example:
 
 </nowiki>
 
-## Throws
+Throws
 
 TransducerIsCyclicException
 
-## See also
+See also
 
 hfst.HfstTransducer.n_best
 
-## Notes
+Notes
 
 Special symbols are printed as such.
 
-## Todo
+Todo
 
 A link to flag diacritics.
 

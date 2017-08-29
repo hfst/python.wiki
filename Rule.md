@@ -6,14 +6,14 @@ If rule is `A -> B || L _ R` , than mapping is cross product of transducers A an
 context is pair of transducers L and R, and replType is enum REPL_UP.
 
 
-## __init__(self, mapping)
+__init__(self, mapping)
 
 Rule that performs mappings defined in \a mapping in every context.
 
 @param mapping HfstTransducerPairVector
 
 
-## __init__(self, mapping, context, type)
+__init__(self, mapping, context, type)
 
 Rule that performs mappings defined in \a mapping in contexts \a context. \a type defines how contexts are matched.
 
@@ -22,39 +22,39 @@ Rule that performs mappings defined in \a mapping in contexts \a context. \a typ
 @param type ReplType
 
 
-## __init__(self, rule)
+__init__(self, rule)
 
 Copy Rule.
 
 @param rule Rule
 
 
-## __init__(self)
+__init__(self)
 
 Default constructor needed for python.
 
 
-## get_mapping(self)
+get_mapping(self)
 
 Get mappings defined in Rule.
 
 @return HfstTransducerPairVector 
 
 
-## get_context()
+get_context()
 
 Get contexts defined in Rule.
 
 @return HfstTransducerPairVector
 
 
-## get_replType()
+get_replType()
 
 Get replace type defined in Rule.
 
 @return ReplaceType
 
 
-## encodeFlags()
+encodeFlags()
 
 Encode flag diacritics.

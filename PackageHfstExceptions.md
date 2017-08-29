@@ -1,71 +1,71 @@
 # Package hfst.exceptions
 
-  * [[HfstException|Python-API-Documentation-Exceptions#class-hfstexception]]
-    * [[HfstTransducerTypeMismatchException|Python-API-Documentation-Exceptions#class-hfsttransducertypemismatchexceptionhfstexception]]
-    * [[ImplementationTypeNotAvailableException|Python-API-Documentation-Exceptions#class-implementationtypenotavailableexceptionhfstexception]]
-    * [[FunctionNotImplementedException|Python-API-Documentation-Exceptions#class-functionnotimplementedexceptionhfstexception]]
-    * [[FlagDiacriticsAreNotIdentitiesException|Python-API-Documentation-Exceptions#class-flagdiacriticsarenotidentitiesexceptionhfstexception]]
-    * [[NotValidPrologFormatException|Python-API-Documentation-Exceptions#class-notvalidprologformatexceptionhfstexception]]
-    * [[StreamNotReadableException|Python-API-Documentation-Exceptions#class-streamnotreadableexceptionhfstexception]]
-    * [[StreamCannotBeWrittenException|Python-API-Documentation-Exceptions#class-streamcannotbewrittenexceptionhfstexception]]
-    * [[StreamIsClosedException|Python-API-Documentation-Exceptions#class-streamisclosedexceptionhfstexception]]
-    * [[EndOfStreamException|Python-API-Documentation-Exceptions#class-endofstreamexceptionhfstexception]]
-    * [[TransducerIsCyclicException|Python-API-Documentation-Exceptions#class-transduceriscyclicexceptionhfstexception]]
-    * [[NotTransducerStreamException|Python-API-Documentation-Exceptions#class-nottransducerstreamexceptionhfstexception]]
-    * [[NotValidAttFormatException|Python-API-Documentation-Exceptions#class-notvalidattformatexceptionhfstexception]]
-    * [[NotValidLexcFormatException|Python-API-Documentation-Exceptions#class-notvalidlexcformatexceptionhfstexception]]
-    * [[StateIsNotFinalException|Python-API-Documentation-Exceptions#class-stateisnotfinalexceptionhfstexception]]
-    * [[ContextTransducersAreNotAutomataException|Python-API-Documentation-Exceptions#class-contexttransducersarenotautomataexceptionhfstexception]]
-    * [[TransducersAreNotAutomataException|Python-API-Documentation-Exceptions#class-transducersarenotautomataexceptionhfstexception]]
-    * [[StateIndexOutOfBoundsException|Python-API-Documentation-Exceptions#class-stateindexoutofboundsexceptionhfstexception]]
-    * [[TransducerHeaderException|Python-API-Documentation-Exceptions#class-transducerheaderexceptionhfstexception]]
-    * [[MissingOpenFstInputSymbolTableException|Python-API-Documentation-Exceptions#class-missingopenfstinputsymboltableexceptionhfstexception]]
-    * [[TransducerTypeMismatchException|Python-API-Documentation-Exceptions#class-transducertypemismatchexceptionhfstexception]]
-    * [[EmptySetOfContextsException|Python-API-Documentation-Exceptions#class-emptysetofcontextsexceptionhfstexception]]
-    * [[SpecifiedTypeRequiredException|Python-API-Documentation-Exceptions#class-specifiedtyperequiredexceptionhfstexception]]
-    * [[HfstFatalException|Python-API-Documentation-Exceptions#class-hfstfatalexceptionhfstexception]]
-    * [[TransducerHasWrongTypeException|Python-API-Documentation-Exceptions#class-transducerhaswrongtypeexceptionhfstexception]]
-    * [[IncorrectUtf8CodingException|Python-API-Documentation-Exceptions#class-incorrectutf8codingexceptionhfstexception]]
-    * [[EmptyStringException|Python-API-Documentation-Exceptions#class-emptystringexceptionhfstexception]]
-    * [[SymbolNotFoundException|Python-API-Documentation-Exceptions#class-symbolnotfoundexceptionhfstexception]]
-    * [[MetadataException|Python-API-Documentation-Exceptions#class-metadataexceptionhfstexception]]
+  * [[HfstException|PackageHfstExceptions#class-hfstexception]]
+    * [[HfstTransducerTypeMismatchException|PackageHfstExceptions#class-hfsttransducertypemismatchexceptionhfstexception]]
+    * [[ImplementationTypeNotAvailableException|PackageHfstExceptions#class-implementationtypenotavailableexceptionhfstexception]]
+    * [[FunctionNotImplementedException|PackageHfstExceptions#class-functionnotimplementedexceptionhfstexception]]
+    * [[FlagDiacriticsAreNotIdentitiesException|PackageHfstExceptions#class-flagdiacriticsarenotidentitiesexceptionhfstexception]]
+    * [[NotValidPrologFormatException|PackageHfstExceptions#class-notvalidprologformatexceptionhfstexception]]
+    * [[StreamNotReadableException|PackageHfstExceptions#class-streamnotreadableexceptionhfstexception]]
+    * [[StreamCannotBeWrittenException|PackageHfstExceptions#class-streamcannotbewrittenexceptionhfstexception]]
+    * [[StreamIsClosedException|PackageHfstExceptions#class-streamisclosedexceptionhfstexception]]
+    * [[EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
+    * [[TransducerIsCyclicException|PackageHfstExceptions#class-transduceriscyclicexceptionhfstexception]]
+    * [[NotTransducerStreamException|PackageHfstExceptions#class-nottransducerstreamexceptionhfstexception]]
+    * [[NotValidAttFormatException|PackageHfstExceptions#class-notvalidattformatexceptionhfstexception]]
+    * [[NotValidLexcFormatException|PackageHfstExceptions#class-notvalidlexcformatexceptionhfstexception]]
+    * [[StateIsNotFinalException|PackageHfstExceptions#class-stateisnotfinalexceptionhfstexception]]
+    * [[ContextTransducersAreNotAutomataException|PackageHfstExceptions#class-contexttransducersarenotautomataexceptionhfstexception]]
+    * [[TransducersAreNotAutomataException|PackageHfstExceptions#class-transducersarenotautomataexceptionhfstexception]]
+    * [[StateIndexOutOfBoundsException|PackageHfstExceptions#class-stateindexoutofboundsexceptionhfstexception]]
+    * [[TransducerHeaderException|PackageHfstExceptions#class-transducerheaderexceptionhfstexception]]
+    * [[MissingOpenFstInputSymbolTableException|PackageHfstExceptions#class-missingopenfstinputsymboltableexceptionhfstexception]]
+    * [[TransducerTypeMismatchException|PackageHfstExceptions#class-transducertypemismatchexceptionhfstexception]]
+    * [[EmptySetOfContextsException|PackageHfstExceptions#class-emptysetofcontextsexceptionhfstexception]]
+    * [[SpecifiedTypeRequiredException|PackageHfstExceptions#class-specifiedtyperequiredexceptionhfstexception]]
+    * [[HfstFatalException|PackageHfstExceptions#class-hfstfatalexceptionhfstexception]]
+    * [[TransducerHasWrongTypeException|PackageHfstExceptions#class-transducerhaswrongtypeexceptionhfstexception]]
+    * [[IncorrectUtf8CodingException|PackageHfstExceptions#class-incorrectutf8codingexceptionhfstexception]]
+    * [[EmptyStringException|PackageHfstExceptions#class-emptystringexceptionhfstexception]]
+    * [[SymbolNotFoundException|PackageHfstExceptions#class-symbolnotfoundexceptionhfstexception]]
+    * [[MetadataException|PackageHfstExceptions#class-metadataexceptionhfstexception]]
 
-## class HfstException
+class HfstException
 
 Base class for HfstExceptions. Holds its own name and the file and line number where it was thrown.
 
   * `what()`: A message describing the error in more detail.
 
-## class HfstTransducerTypeMismatchException(HfstException)
+class HfstTransducerTypeMismatchException(HfstException)
 
 Two or more HfstTransducers are not of the same type. Same as HfstTransducerTypeMismatchException ???
 
-## class ImplementationTypeNotAvailableException(HfstException)
+class ImplementationTypeNotAvailableException(HfstException)
 
 The library required by the implementation type requested is not linked to HFST.
 
-## class FunctionNotImplementedException(HfstException)
+class FunctionNotImplementedException(HfstException)
 
 Function has not been implemented (yet).
 
-## class FlagDiacriticsAreNotIdentitiesException(HfstException)
+class FlagDiacriticsAreNotIdentitiesException(HfstException)
 
 Flag diacritics encountered on one but not the other side of a transition.
 
-## class NotValidPrologFormatException(HfstException)
+class NotValidPrologFormatException(HfstException)
 
 The input is not in valid prolog format.
 
-## class StreamNotReadableException(HfstException)
+class StreamNotReadableException(HfstException)
 
 Stream cannot be read.
 
-## class StreamCannotBeWrittenException(HfstException)
+class StreamCannotBeWrittenException(HfstException)
 
 Stream cannot be written.
 Thrown by #hfst.HfstOutputStream.write and hfst.HfstTransducer.write_att
 
-## class StreamIsClosedException(HfstException)
+class StreamIsClosedException(HfstException)
 
 Stream is closed. Thrown by #hfst.HfstTransducer.write_att and hfst.HfstOutputStream.write
 
@@ -85,7 +85,7 @@ An example:
 
 
 
-## class EndOfStreamException(HfstException)
+class EndOfStreamException(HfstException)
 The stream is at end.
 
     Thrown by
@@ -94,7 +94,7 @@ The stream is at end.
 
 
 
-## class TransducerIsCyclicException(HfstException)
+class TransducerIsCyclicException(HfstException)
 Transducer is cyclic.
 
     Thrown by hfst.HfstTransducer.extract_paths. An example
@@ -114,7 +114,7 @@ Transducer is cyclic.
 
 
 
-## class NotTransducerStreamException(HfstException)
+class NotTransducerStreamException(HfstException)
 The stream does not contain transducers.
 
     Thrown by
@@ -139,7 +139,7 @@ The stream does not contain transducers.
 
 
 
-## class NotValidAttFormatException(HfstException)
+class NotValidAttFormatException(HfstException)
 The stream is not in valid AT&T format.
 
     An example:
@@ -164,11 +164,11 @@ The stream is not in valid AT&T format.
 
 
 
-## class NotValidLexcFormatException(HfstException)
+class NotValidLexcFormatException(HfstException)
 The input is not in valid LexC format.
 
 
-## class StateIsNotFinalException(HfstException)
+class StateIsNotFinalException(HfstException)
 State is not final (and cannot have a final weight).
 
     An example :
@@ -192,13 +192,13 @@ Thrown by hfst.HfstBasicTransducer get_final_weight.
 
 
 
-## class ContextTransducersAreNotAutomataException(HfstException)
+class ContextTransducersAreNotAutomataException(HfstException)
 Transducers given as rule context are not automata.
 @see hfst.HfstTransducer.is_automaton()
 
 
 
-## class TransducersAreNotAutomataException(HfstException)
+class TransducersAreNotAutomataException(HfstException)
 Transducers are not automata.
 
 Example:
@@ -219,7 +219,7 @@ Example:
 
 
 
-## class StateIndexOutOfBoundsException(HfstException)
+class StateIndexOutOfBoundsException(HfstException)
 The state number argument is not valid.
 
     An example :
@@ -237,14 +237,14 @@ The state number argument is not valid.
 
 
 
-## class TransducerHeaderException(HfstException)
+class TransducerHeaderException(HfstException)
 Transducer has a malformed HFST header.
 
 Thrown by hfst.HfstTransducer.__init__ hfst.HfstInputStream
 
 
 
-## class MissingOpenFstInputSymbolTableException(HfstException)
+class MissingOpenFstInputSymbolTableException(HfstException)
 An OpenFst transducer does not have an input symbol table.
 
     When converting from OpenFst to tropical or log HFST, the OpenFst transducer
@@ -255,7 +255,7 @@ An OpenFst transducer does not have an input symbol table.
 
 
 
-## class TransducerTypeMismatchException(HfstException)
+class TransducerTypeMismatchException(HfstException)
 Two or more transducers do not have the same type.
 
     This can happen if (1) the calling and called transducer in a binary
@@ -280,14 +280,14 @@ An example:
 
 
 
-## class EmptySetOfContextsException(HfstException)
+class EmptySetOfContextsException(HfstException)
 The set of transducer pairs is empty.
 
     Thrown by rule functions.
 
 
 
-## class SpecifiedTypeRequiredException(HfstException)
+class SpecifiedTypeRequiredException(HfstException)
 The type of a transducer is not specified.
 
    This exception is thrown when an implementation type argument
@@ -296,11 +296,11 @@ The type of a transducer is not specified.
 
 
 
-## class HfstFatalException(HfstException)
+class HfstFatalException(HfstException)
 An error happened probably due to a bug in the HFST code.
 
 
-## class TransducerHasWrongTypeException(HfstException)
+class TransducerHasWrongTypeException(HfstException)
 Transducer has wrong type.
 
     This exception suggests that an HfstTransducer has not been properly
@@ -311,7 +311,7 @@ Transducer has wrong type.
 
 
 
-## class IncorrectUtf8CodingException(HfstException)
+class IncorrectUtf8CodingException(HfstException)
 String is not valid utf-8.
 
     This exception suggests that an input string is not valid utf8.
@@ -319,17 +319,17 @@ String is not valid utf-8.
 
 
 
-## class EmptyStringException(HfstException)
+class EmptyStringException(HfstException)
 An argument string is an empty string.
 A transition symbol cannot be an empty string.
 
 
 
 
-## class SymbolNotFoundException(HfstException)
+class SymbolNotFoundException(HfstException)
 A bug in the HFST code.
 
 
 
-## class MetadataException(HfstException)
+class MetadataException(HfstException)
 A piece of metadata in an HFST header is not supported.
