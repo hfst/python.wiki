@@ -1,6 +1,4 @@
----
-
-### Pages
+## Pages
 
 [[Home|Home]]
 
