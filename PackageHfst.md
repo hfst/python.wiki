@@ -39,7 +39,7 @@ List of contents of package hfst
 | [[compile_twolc_file|PackageHfst#compile_twolc_file-inputfilename-outputfilename-kwargs]] | Compile twolc file and store the result to file. |
 | [[compile_pmatch_expression|PackageHfst#compile_pmatch_expression-expr]] | Compile a pmatch expression into a tuple of transducers. |
 | [[start_xfst|PackageHfst#start_xfst-kwargs]] | Start interactive xfst compiler. |
-| [[read_att_input|PackageHfst#read_att_input]] | Read AT&T input from the user and return a transducer. |
+| [[read_att_input|PackageHfst#read_att_input-]] | Read AT&T input from the user and return a transducer. |
 | [[read_att_string|PackageHfst#read_att_string-att]] | Read a multiline AT&T string and return a transducer. |
 | [[read_att_transducer|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilons]] | Read next transducer from file in AT&T format. |
 | [[read_prolog_transducer|PackageHfst#read_prolog_transducer-f-linecount0]] | Read next transducer from file in prolog format. | 
