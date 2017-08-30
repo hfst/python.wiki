@@ -145,16 +145,6 @@ The command
 
 will create a file 'ab.foma.gz' that can be used by (older) foma tools.
 
-The same with command line tools:
-
- <nowiki>
-    
-       echo 'a:b' | hfst-strings2fst -f foma > ab.hfst
-       hfst-fst2fst --use-backend-format -f foma > ab.foma
-       gzip ab.foma
-    
-</nowiki>
-
 An example of the opposite case follows. Suppose we have a foma transducer
 'transducer.foma' and want to read it inside an HFST program.
 The name of the file must be appended a .gz extension so that the program
@@ -178,12 +168,3 @@ same file. Now the file can be used by HFST:
     
 </nowiki>
 
-The same with command line tools:
-
- <nowiki>
-    
-       mv transducer.foma transducer.foma.gz
-       gunzip transducer.foma.gz
-       hfst-sometool transducer.foma
-    
-</nowiki>
