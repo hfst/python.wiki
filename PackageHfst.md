@@ -20,34 +20,34 @@ List of contents of package hfst
 | [[class PmatchContainer|PmatchContainer]] | A class for performing pattern matching. |
 | [[class ImplementationType|ImplementationType]] | Back-end implementations. |
 | [[set_default_fst_type|PackageHfst#set_default_fst_type-impl]] | Set default transducer implementation type. |
-| get_default_fst_type | Get default transducer implementation type. |
-| fst_type_to_string | Get a string representation of transducer implementation type. |
-| EPSILON | The string for epsilon symbol. |
-| UNKNOWN | The string for unknown symbol. |
-| IDENTITY | The string for identity symbol. |
-| fst | Get a transducer that recognizes one or more paths. |
-| fst_to_fsa | Get an automaton representation of a tranducer. | 
-| fsa_to_fst | Get a transducer representation of an automaton. |
-| tokenized_fst | Get a transducer that recognizes the concatenation of symbols or symbol pairs. |
-| empty_fst | Get an empty transducer. |
-| epsilon_fst | Get an epsilon transducer. |
-| regex | Get a transducer as defined by regular expression. |
-| compile_lexc_file | Compile lexc file into a transducer. |
-| compile_sfst_file | Compile sfst file into a transducer. |
-| compile_xfst_file | Compile (is 'run' a better term?) xfst file. |
-| compile_pmatch_file | Compile pmatch expressions as defined in `file` and return a tuple of transducers. |
-| compile_twolc_file | Compile twolc file and store the result to file. |
-| compile_pmatch_expression | Compile a pmatch expression into a tuple of transducers. |
-| start_xfst | Start interactive xfst compiler. |
-| read_att_input | Read AT&T input from the user and return a transducer. |
-| read_att_string | Read a multiline AT&T string and return a transducer. |
-| read_att_transducer | Read next transducer from AT&T. |
-| concatenate | Return a concatenation of transducers. |
-| disjunct | Return a union of transducers. |
-| intersect | Return an intersection of transducers. |
-| compose | Return a composition of transducers. |
-| cross_product | Return a cross product of transducers. |
-| is_diacritic | Whether a symbol is flag diacritic. |
+| [[get_default_fst_type|PackageHfst#get_default_fst_type]] | Get default transducer implementation type. |
+| [[fst_type_to_string|PackageHfst#fst_type_to_string-type]] | Get a string representation of transducer implementation type. |
+| [[EPSILON|PackageHfst#]] | The string for epsilon symbol. |
+| [[UNKNOWN|PackageHfst#]] | The string for unknown symbol. |
+| [[IDENTITY|PackageHfst#]] | The string for identity symbol. |
+| [[fst|PackageHfst#fst-arg]] | Get a transducer that recognizes one or more paths. |
+| [[fst_to_fsa|PackageHfst#fst_to_fsa-fst-separator]] | Get an automaton representation of a tranducer. | 
+| [[fsa_to_fst|PackageHfst#fst_to_fst-fsa-separator]] | Get a transducer representation of an automaton. |
+| [[tokenized_fst|PackageHfst#tokenized_fst-arg-weight0]] | Get a transducer that recognizes the concatenation of symbols or symbol pairs. |
+| [[empty_fst|PackageHfst#empty_fst]] | Get an empty transducer. |
+| [[epsilon_fst|PackageHfst#epsilon_fst-weight0]] | Get an epsilon transducer. |
+| [[regex|PackageHfst#regex-regexp-kwargs]] | Get a transducer as defined by regular expression. |
+| [[compile_sfst_file|PackageHfst#compile_sfst_file-filename-kwargs]] | Compile sfst file into a transducer. |
+| [[compile_lexc_file|PackageHfst#compile_lexc_file-filename-kwargs]] | Compile lexc file into a transducer. |
+| [[compile_xfst_file|PackageHfst#compile_xfst_file-filename-kwargs]] | Compile (is 'run' a better term?) xfst file. |
+| [[compile_pmatch_file|PackageHfst#compile_pmatch_file-filename]] | Compile pmatch expressions as defined in `file` and return a tuple of transducers. |
+| [[compile_twolc_file|PackageHfst#compile_twolc_file-inputfilename-outputfilename-kwargs]] | Compile twolc file and store the result to file. |
+| [[compile_pmatch_expression|PackageHfst#compile_pmatch_expression-expr]] | Compile a pmatch expression into a tuple of transducers. |
+| [[start_xfst|PackageHfst#start_xfst-kwargs]] | Start interactive xfst compiler. |
+| [[read_att_input|PackageHfst#read_att_input]] | Read AT&T input from the user and return a transducer. |
+| [[read_att_string|PackageHfst#read_att_string-att]] | Read a multiline AT&T string and return a transducer. |
+| [[read_att_transducer|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilons]] | Read next transducer from AT&T. |
+| [[concatenate|PackageHfst#concatenate-transducers]] | Return a concatenation of transducers. |
+| [[disjunct|PackageHfst#disjunct-transducers]] | Return a union of transducers. |
+| [[intersect|PackageHfst#intersect-transducers]] | Return an intersection of transducers. |
+| [[compose|PackageHfst#compose-transducers]] | Return a composition of transducers. |
+| [[cross_product|PackageHfst#cross_product-transducers]] | Return a cross product of transducers. |
+| [[is_diacritic|PackageHfst#is_diacritic-symbol]] | Whether a symbol is flag diacritic. |
 
 ---
 
