@@ -2,7 +2,7 @@
 
 ### Simple start
 
-After [[installing|TODO]] HFST on your computer, start python. For example, the following simple program
+After [installing](https://pypi.python.org/pypi/hfst) HFST on your computer, start python. For example, the following simple program
 
  <nowiki>
     
