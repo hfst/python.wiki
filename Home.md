@@ -25,6 +25,7 @@ The C++ API has developed around the HFST command line tools, but the Python ver
 For a quick start to the HFST interface with examples, see [[here|Examples]]
 
 The examples given in this documentation use [Xerox transducer notation](https://github.com/hfst/hfst/wiki/Regular-Expression-Operators)
+with the added support for [[weights|Weights]].
 
 Features
 
