@@ -6,19 +6,19 @@ List of contents of package hfst
 
 | Item | Description |
 | ------------- | ----------- |
-| class AttReader | A class for reading input in AT&T text format and converting it into transducer(s). |
-| class PrologReader | A class for reading input in prolog text format and converting it into transducer(s). |
-| class HfstBasicTransducer | A simple transducer class with tropical weights. |
-| class HfstBasicTransition | A transition class that consists of a target state, input and output symbols and a a tropical weight. |
-| class HfstTransducer | A synchronous finite-state transducer. |
-| class HfstInputStream | A stream for reading HFST binary transducers. |
-| class HfstOutputStream | A stream for writing HFST binary transducers. |
-| class MultiCharSymbolTrie | ??? |
-| class HfstTokenizer | A tokenizer for creating transducers from UTF-8 strings. |
-| class LexcCompiler | A compiler holding information contained in lexc style lexicons. |
-| class XreCompiler | A regular expression compiler. |
-| class PmatchContainer | A class for performing pattern matching. |
-| class ImplementationType | Back-end implementations. |
+| [[class AttReader|AttReader]] | A class for reading input in AT&T text format and converting it into transducer(s). |
+| [[class PrologReader|Prologreader]] | A class for reading input in prolog text format and converting it into transducer(s). |
+| [[class HfstBasicTransducer|HfstBasicTransducer]] | A simple transducer class with tropical weights. |
+| [[class HfstBasicTransition|HfstBasicTransition]] | A transition class that consists of a target state, input and output symbols and a a tropical weight. |
+| [[class HfstTransducer|HfstTransducer]] | A synchronous finite-state transducer. |
+| [[class HfstInputStream|HfstInputStream]] | A stream for reading HFST binary transducers. |
+| [[class HfstOutputStream|HfstOutputStream]] | A stream for writing HFST binary transducers. |
+| [[class MultiCharSymbolTrie|MultiCharSymboltrie]] | ??? |
+| [[class HfstTokenizer|HfstTokenizer]] | A tokenizer for creating transducers from UTF-8 strings. |
+| [[class LexcCompiler|LexcCompiler]] | A compiler holding information contained in lexc style lexicons. |
+| [[class XreCompiler|XreCompiler]] | A regular expression compiler. |
+| [[class PmatchContainer|PmatchContainer]] | A class for performing pattern matching. |
+| [[class ImplementationType|ImplementationType]] | Back-end implementations. |
 | set_default_fst_type | Set default transducer implementation type. |
 | get_default_fst_type | Get default transducer implementation type. |
 | fst_type_to_string | Get a string representation of transducer implementation type. |
