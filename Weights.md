@@ -11,7 +11,7 @@ For weights, we use the tropical semiring. When there are several paths or trans
 
 ## Using weights in regular expressions
 
-Weights can be specified in regular expressions when using functions `hfst.regex` and `hfst.start_xfst`.
+Weights can be specified in regular expressions when using functions [[hfst.regex|PackageHfst#regex-regexp-kwargs]] and [[hfst.start_xfst|PackageHfst#start_xfst-kwargs]].
 The mechanism for adding weights is the `::` operator which can be used for assigning weights to individual transitions or to any regular expression in brackets, i.e.
 
 `a::weight`<br />
@@ -36,10 +36,11 @@ Note that using weights is possible only when using the implementation openfst-t
 
 | *Tool* | *Usage* |
 | ------ | ------- |
-| hfst.compile_lexc | Weights can be defined for individual entries and they can also used in regular expressions. |
-| hfst.compile_twolc | It may become possible to add weights to rules, which determine the relative importance of a rule in a conflict-situation. At this time it is only possible to compile weighted rules with zero weights. |
-| hfst.fst | The weight of a string can be given after the string separated by a tabulator. |
-| hfst.read_att, hfst.AttReader, hfst.read_prolog, hfst.PrologReader | In AT&T format, weights for transitions and final states can be given after the transition or final state line separated by a tabulator. In prolog format, weights can be given as last argument of compounds arc and final. |
+| [[hfst.compile_lexc_file|PackageHfst#compile_lexc_file-filename-kwargs]] | Weights can be defined for individual entries and they can also used in regular expressions. |
+| [[hfst.compile_twolc_file|PackageHfst#compile_twolc_file-filename-kwargs]] | It may become possible to add weights to rules, which determine the relative importance of a rule in a conflict-situation. At this time it is only possible to compile weighted rules with zero weights. |
+| [[hfst.fst|PackageHfst#fst-arg]] | The weight of a string can be given after the string separated by a tabulator. |
+| [[read_att_input|PackageHfst#read_att_input]], [[read_att_string|PackageHfst#read_att_string-att]], [[read_att_transducer|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilons]], [[class AttReader|AttReader]] | In AT&T format, weights for transitions and final states can be given after the transition or final state line separated by a tabulator. |
+| [[class PrologReader|Prologreader]] | In prolog format, weights can be given as last argument of compounds arc and final. |
 
 ## Shortcomings and caveats
 
