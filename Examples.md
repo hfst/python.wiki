@@ -23,6 +23,7 @@ should print to standard output the following text when run:
     
 </nowiki>
 
+---
 
 ### Download and compile a lexicon
 
