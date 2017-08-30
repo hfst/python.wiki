@@ -51,7 +51,7 @@ List of contents of package hfst
 
 ---
 
-### set_default_fst_type(impl)
+### set_default_fst_type (impl)
 
 Set default transducer implementation type.
 
@@ -63,7 +63,7 @@ TROPICAL_OPENFST_TYPE
 
 ---
 
-### get_default_fst_type()
+### get_default_fst_type ()
 
 Get default transducer implementation type.
 
@@ -71,7 +71,7 @@ If the default type is not set, it defaults to hfst.ImplementationType.TROPICAL_
 
 ---
 
-### fst_type_to_string(type)
+### fst_type_to_string (type)
 
 Get a string representation of transducer implementation type `type`.
 
@@ -124,7 +124,7 @@ See also: <a href="Symbols.html">Symbols</a>
 
 ---
 
-`IDENTITY='@_IDENTITY_SYMBOL_@'`
+### `IDENTITY='@_IDENTITY_SYMBOL_@'`
 
 The string for identity symbol.
 
@@ -146,7 +146,7 @@ See also: <a href="Symbols.html">Symbols</a>
 
 ---
 
-### fst(arg)
+### fst (arg)
 
 Get a transducer that recognizes one or more paths.
 
@@ -174,7 +174,7 @@ Possible inputs:
 
 ---
 
-### fst_to_fsa(fst, separator='')
+### fst_to_fsa (fst, separator='')
 
 Get a transducer (automaton) where each transition symbol pair isymbol:osymbol of `fst` is replaced with a transition isymbolosymbol:isymbolosymbol, adding `separator` between isymbol and osymbol.
 
@@ -206,7 +206,7 @@ See also: hfst.fsa_to_fst
 
 ---
 
-### fsa_to_fst(fsa, separator='')
+### fsa_to_fst (fsa, separator='')
 
 Get a transducer where each transition isymbolSosymbol:isymbolSosymbol of `fsa` is replaced a transition isymbol:osymbol, if `separator` is S.
 
@@ -232,7 +232,7 @@ See also: hfst.fst_to_fsa
 
 ---
 
-### tokenized_fst(arg, weight=0)
+### tokenized_fst (arg, weight=0)
 
 Get a transducer that recognizes the concatenation of symbols or symbol pairs in `arg`.
 
@@ -252,7 +252,7 @@ will create the transducer [foo:foo bar:b 0:a 0:z]
 
 ---
 
-### empty_fst()
+### empty_fst ()
 
 Get an empty transducer.
 
@@ -260,7 +260,7 @@ Empty transducer has one state that is not final, i.e. it does not recognize any
 
 ---
 
-### epsilon_fst(weight=0)
+### epsilon_fst (weight=0)
 
 Get an epsilon transducer.
 
@@ -270,7 +270,7 @@ Epsilon transducer has one state that is final (with final weight `weight),` i.e
 
 ---
 
-### regex(regexp, **kwargs)
+### regex (regexp, **kwargs)
 
 Get a transducer as defined by regular expression `regexp`.
 
@@ -388,7 +388,7 @@ Regular expression operators:
 
 ---
 
-### compile_sfst_file(filename, **kwargs)
+### compile_sfst_file (filename, **kwargs)
 
 Compile sfst file `filename` into a transducer.
 
@@ -400,7 +400,7 @@ Return: On success the resulting transducer, else None.
 
 ---
 
-### compile_lexc_file(filename, **kwargs)
+### compile_lexc_file (filename, **kwargs)
 
 Compile lexc file `filename` into a transducer.
 
@@ -413,7 +413,7 @@ Return: On success the resulting transducer, else None.
 
 ---
 
-### compile_xfst_file(filename, **kwargs)
+### compile_xfst_file (filename, **kwargs)
 
 Compile (is 'run' a better term?) xfst file `filename`.
 
@@ -427,7 +427,7 @@ Return: On success 0, else an integer greater than 0.
 
 ---
 
-### compile_pmatch_file(filename)
+### compile_pmatch_file (filename)
 
 Compile pmatch expressions as defined in `filename` and return a tuple of transducers.
 
@@ -457,7 +457,7 @@ we can run:
 
 ---
 
-### compile_twolc_file(inputfilename, outputfilename, **kwargs)
+### compile_twolc_file (inputfilename, outputfilename, **kwargs)
 
 Compile twolc file `inputfilename` and store the result to file `outputfilename`.
 
@@ -473,7 +473,7 @@ Return: On success zero, else an integer other than zero.
 
 ---
 
-### compile_pmatch_expression(expr)
+### compile_pmatch_expression (expr)
 
 Compile a pmatch expression into a tuple of transducers.
 
@@ -482,7 +482,7 @@ See also: hfst.compile_pmatch_file
 
 ---
 
-### start_xfst(**kwargs)
+### start_xfst (**kwargs)
 
 Start interactive xfst compiler.
 
@@ -492,7 +492,7 @@ Start interactive xfst compiler.
 
 ---
 
-### read_att_input()
+### read_att_input ()
 
 Read AT&T input from the user and return a transducer.
 
@@ -503,7 +503,7 @@ An empty line signals the end of input.
 
 ---
 
-### read_att_string(att)
+### read_att_string (att)
 
 Read a multiline string `att` and return a transducer.
 
@@ -514,7 +514,7 @@ Read `att` and create a transducer as defined in it.
 
 ---
 
-### read_att_transducer(f, epsilonstr=hfst.EPSILON)
+### read_att_transducer (f, epsilonstr=hfst.EPSILON)
 
 Read next transducer from AT&T file pointed by `f.` `epsilonstr` defines the symbol used for epsilon in the file.
 
@@ -607,7 +607,7 @@ See also: #write_att
 
 ---
 
-### concatenate(transducers)
+### concatenate (transducers)
 
 Return a concatenation of *transducers*.
 
@@ -615,7 +615,7 @@ Return a concatenation of *transducers*.
 
 ---
 
-### disjunct(transducers)
+### disjunct (transducers)
 
 Return a union of *transducers*.
 
@@ -623,7 +623,7 @@ Return a union of *transducers*.
 
 ---
 
-### intersect(transducers)
+### intersect (transducers)
 
 Return an intersection of *transducers*.
 
@@ -631,7 +631,7 @@ Return an intersection of *transducers*.
 
 ---
 
-### compose(transducers)
+### compose (transducers)
 
 Return a composition of *transducers*.
 
@@ -639,7 +639,7 @@ Return a composition of *transducers*.
 
 ---
 
-### cross_product(transducers)
+### cross_product (transducers)
 
 Return a cross product of *transducers*.
 
@@ -648,7 +648,7 @@ Return a cross product of *transducers*.
 
 ---
 
-### is_diacritic(symbol)
+### is_diacritic (symbol)
 
 Whether symbol `symbol` is a flag diacritic.
 
