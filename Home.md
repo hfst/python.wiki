@@ -19,7 +19,7 @@ There are some differences related to weights, as only OpenFst supports them.
 
 HFST is written in C++, but there is a Python interface available which is documented on these pages.
 The Python API is basically a wrapper around the C++ API with some additional code and modifications.
-The C++ API has developed around the HFST command line tools, but the Python version is intended to be used as such and has been designed to be more user-friendly.
+The C++ API has developed around the [HFST command line tools](https://github.com/hfst/hfst/wiki) (documented in a separate wiki), but the Python version is intended to be used as such and has been designed to be more user-friendly.
 
 
 For a quick start to the HFST interface with examples, see [[here|Examples]]
@@ -46,4 +46,5 @@ Download
 
 Links
 
-  * Documentation for releases [3.12.2](https://hfst.github.io/python/next_release/index.html) (upcoming)</a>, [3.12.1](https://hfst.github.io/python/3.12.1/index.html), [3.12.0](https://hfst.github.io/python/3.12.0/index.html) and [3.11.0](https://hfst.github.io/python/3.11.0/index.html).
+  * Documentation for releases [3.12.2](https://hfst.github.io/python/next_release/index.html) (upcoming)</a>, [3.12.1](https://hfst.github.io/python/3.12.1/index.html), [3.12.0](https://hfst.github.io/python/3.12.0/index.html) and [3.11.0](https://hfst.github.io/python/3.11.0/index.html)
+  * Documentation for [HFST command line tools](https://github.com/hfst/hfst/wiki)
