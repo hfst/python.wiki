@@ -46,3 +46,7 @@
   * [[Special symbols|Symbols]]
   * [[Xerox regexp syntax|Regular-Expression-Operators]]
   * [[Using HFST with native backend tools|UsingHfstWithOpenfstFomaAndSfst]]
+
+### Links
+
+  * [HFST command line tools](https://github.com/hfst/hfst/wiki)
