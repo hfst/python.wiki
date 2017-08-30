@@ -22,9 +22,9 @@ List of contents of package hfst
 | [[set_default_fst_type|PackageHfst#set_default_fst_type-impl]] | Set default transducer implementation type. |
 | [[get_default_fst_type|PackageHfst#get_default_fst_type]] | Get default transducer implementation type. |
 | [[fst_type_to_string|PackageHfst#fst_type_to_string-type]] | Get a string representation of transducer implementation type. |
-| [[EPSILON|PackageHfst#]] | The string for epsilon symbol. |
-| [[UNKNOWN|PackageHfst#]] | The string for unknown symbol. |
-| [[IDENTITY|PackageHfst#]] | The string for identity symbol. |
+| [[EPSILON|PackageHfst#epsilon_epsilon_symbol_]] | The string for epsilon symbol. |
+| [[UNKNOWN|PackageHfst#unknown_unknown_symbol_]] | The string for unknown symbol. |
+| [[IDENTITY|PackageHfst#identity_identity_symbol_]] | The string for identity symbol. |
 | [[fst|PackageHfst#fst-arg]] | Get a transducer that recognizes one or more paths. |
 | [[fst_to_fsa|PackageHfst#fst_to_fsa-fst-separator]] | Get an automaton representation of a tranducer. | 
 | [[fsa_to_fst|PackageHfst#fst_to_fst-fsa-separator]] | Get a transducer representation of an automaton. |
