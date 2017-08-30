@@ -99,10 +99,9 @@ An example:
 Note: In regular expressions, "0" is used for the epsilon.
 See also: <a href="Symbols.html">Symbols</a>
 
+---
 
 ### `UNKNOWN='@_UNKNOWN_SYMBOL_@'`
-
----
 
 The string for unknown symbol.
 
