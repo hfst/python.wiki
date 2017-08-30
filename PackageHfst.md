@@ -49,6 +49,8 @@ List of contents of package hfst
 | cross_product | Return a cross product of transducers. |
 | is_diacritic | Whether a symbol is flag diacritic. |
 
+---
+
 ### set_default_fst_type(impl)
 
 Set default transducer implementation type.
@@ -59,6 +61,7 @@ TROPICAL_OPENFST_TYPE
 
   * `impl` An hfst.ImplementationType.
 
+---
 
 ### get_default_fst_type()
 
@@ -66,6 +69,7 @@ Get default transducer implementation type.
 
 If the default type is not set, it defaults to hfst.ImplementationType.TROPICAL_OPENFST_TYPE
 
+---
 
 ### fst_type_to_string(type)
 
@@ -73,6 +77,7 @@ Get a string representation of transducer implementation type `type`.
 
   * `type` An hfst.ImplementationType.
 
+---
 
 ### `EPSILON='@_EPSILON_SYMBOL_@'`
 
@@ -96,6 +101,8 @@ See also: <a href="Symbols.html">Symbols</a>
 
 
 ### `UNKNOWN='@_UNKNOWN_SYMBOL_@'`
+
+---
 
 The string for unknown symbol.
 
@@ -138,6 +145,7 @@ An example:
 Note: In regular expressions, a single "?" is used for the identity symbol.
 See also: <a href="Symbols.html">Symbols</a>
 
+---
 
 ### fst(arg)
 
@@ -165,6 +173,7 @@ Possible inputs:
     
 </nowiki>
 
+---
 
 ### fst_to_fsa(fst, separator='')
 
@@ -196,6 +205,7 @@ the transducer [f^b:f^b o^a:o^a o^r:o^r].
 
 See also: hfst.fsa_to_fst
 
+---
 
 ### fsa_to_fst(fsa, separator='')
 
@@ -221,6 +231,7 @@ creates the transducer [f^b:f^b o^a:o^a o^r:o^r]. Then calling
 will create again the original transducer [f:b o:a o:r].
 See also: hfst.fst_to_fsa
 
+---
 
 ### tokenized_fst(arg, weight=0)
 
@@ -240,12 +251,15 @@ Example
 </nowiki>
 will create the transducer [foo:foo bar:b 0:a 0:z]
 
+---
 
 ### empty_fst()
 
 Get an empty transducer.
 
 Empty transducer has one state that is not final, i.e. it does not recognize any string.
+
+---
 
 ### epsilon_fst(weight=0)
 
@@ -255,6 +269,7 @@ Epsilon transducer has one state that is final (with final weight `weight),` i.e
 
   * `weight` The weight of the final state.
 
+---
 
 ### regex(regexp, **kwargs)
 
@@ -372,6 +387,7 @@ Regular expression operators:
     
 </nowiki>
 
+---
 
 ### compile_sfst_file(filename, **kwargs)
 
@@ -382,6 +398,8 @@ Compile sfst file `filename` into a transducer.
   * `verbose` Whether sfst file is processed in verbose mode, defaults to False.
   * `output` TODO: Where output is printed. Possible values are sys.stdout, sys.stderr, a StringI0, sys.stderr being the default.
 Return: On success the resulting transducer, else None.
+
+---
 
 ### compile_lexc_file(filename, **kwargs)
 
@@ -394,6 +412,7 @@ Compile lexc file `filename` into a transducer.
   * `output` Where output is printed. Possible values are sys.stdout, sys.stderr, a StringIO, sys.stderr being the default?
 Return: On success the resulting transducer, else None.
 
+---
 
 ### compile_xfst_file(filename, **kwargs)
 
@@ -407,6 +426,7 @@ Compile (is 'run' a better term?) xfst file `filename`.
   * `type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
 Return: On success 0, else an integer greater than 0.
 
+---
 
 ### compile_pmatch_file(filename)
 
@@ -436,6 +456,7 @@ we can run:
     
 </nowiki>
 
+---
 
 ### compile_twolc_file(inputfilename, outputfilename, **kwargs)
 
@@ -451,7 +472,7 @@ Compile twolc file `inputfilename` and store the result to file `outputfilename`
   * `type`` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
 Return: On success zero, else an integer other than zero.
 
-
+---
 
 ### compile_pmatch_expression(expr)
 
@@ -460,6 +481,7 @@ Compile a pmatch expression into a tuple of transducers.
   * `expr` A string defining how pmatch is done.
 See also: hfst.compile_pmatch_file
 
+---
 
 ### start_xfst(**kwargs)
 
@@ -469,6 +491,7 @@ Start interactive xfst compiler.
   * `quit_on_fail` Whether the compiler exits on any error, defaults to False.
   * `type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
 
+---
 
 ### read_att_input()
 
@@ -479,6 +502,7 @@ Return: An HfstTransducer whose type is hfst.get_default_fst_type().
 Read one AT&T line at a time from standard input and finally return an equivalent transducer.
 An empty line signals the end of input.
 
+---
 
 ### read_att_string(att)
 
@@ -489,6 +513,7 @@ Return: An HfstTransducer whose type is hfst.get_default_fst_type().
 
 Read `att` and create a transducer as defined in it.
 
+---
 
 ### read_att_transducer(f, epsilonstr=hfst.EPSILON)
 
@@ -581,6 +606,7 @@ Throws: StreamIsClosedException
 Throws: EndOfStreamException
 See also: #write_att
 
+---
 
 ### concatenate(transducers)
 
@@ -588,6 +614,7 @@ Return a concatenation of *transducers*.
 
   * `transducers` An iterable object of transducers.
 
+---
 
 ### disjunct(transducers)
 
@@ -595,6 +622,7 @@ Return a union of *transducers*.
 
   * `transducers` An iterable object of transducers.
 
+---
 
 ### intersect(transducers)
 
@@ -602,6 +630,7 @@ Return an intersection of *transducers*.
 
   * `transducers` An iterable object of transducers.
 
+---
 
 ### compose(transducers)
 
@@ -609,6 +638,7 @@ Return a composition of *transducers*.
 
   * `transducers` An iterable object of transducers.
 
+---
 
 ### cross_product(transducers)
 
@@ -616,6 +646,8 @@ Return a cross product of *transducers*.
 
   * `transducers` An iterable object of transducers.
 
+
+---
 
 ### is_diacritic(symbol)
 
