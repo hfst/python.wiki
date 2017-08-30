@@ -42,7 +42,7 @@ List of contents of package hfst
 | [[read_att_input|PackageHfst#read_att_input]] | Read AT&T input from the user and return a transducer. |
 | [[read_att_string|PackageHfst#read_att_string-att]] | Read a multiline AT&T string and return a transducer. |
 | [[read_att_transducer|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilons]] | Read next transducer from file in AT&T format. |
-| [[read_prolog_transducer|PackageHfst#read_prolog_transducer-filename-linecount0]] | Read next transducer from file in prolog format. | 
+| [[read_prolog_transducer|PackageHfst#read_prolog_transducer-f-linecount0]] | Read next transducer from file in prolog format. | 
 | [[concatenate|PackageHfst#concatenate-transducers]] | Return a concatenation of transducers. |
 | [[disjunct|PackageHfst#disjunct-transducers]] | Return a union of transducers. |
 | [[intersect|PackageHfst#intersect-transducers]] | Return an intersection of transducers. |
