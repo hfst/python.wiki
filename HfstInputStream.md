@@ -1,6 +1,6 @@
 
   * [[class HfstInputStream|HfstInputStream#class-hfstinputstream]]
-    * [[init (self, filename=None)|HfstInputStream#init-self-filenamenone]]
+    * [[__init__ (self, filename=None)|HfstInputStream#__init__-self-filenamenone]]
     * [[close (self)|HfstInputStream#close-self]]
     * [[is_eof (self)|HfstInputStream#is_eof-self]]
     * [[is_bad (self)|HfstInputStream#is_bad-self]]
@@ -33,7 +33,7 @@ class HfstInputStream:
 
 ---
 
-### __init__ (self, filename=None)
+### \_\_init\_\_ (self, filename=None)
 
  Create a stream for reading binary transducers.
   * `filename` The name of the transducer file. If not given, standard input is used.

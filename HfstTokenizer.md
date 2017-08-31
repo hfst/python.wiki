@@ -1,6 +1,6 @@
 
   * [[class HfstTokenizer|HfstTokenizer#class-hfsttokenizer]]
-    * [[init (self)|HfstTokenizer#init-self]]
+    * [[__init__ (self)|HfstTokenizer#__init__-self]]
     * [[add_skip_symbol (self, symbol):|HfstTokenizer#add_skip_symbol-self-symbol]]
     * [[add_multichar_symbol (self, symbol)|HfstTokenizer#add_multichar_symbol-self-symbol]]
     * [[tokenize (self, input_string)|HfstTokenizer#tokenize-self-input_string]]
@@ -41,7 +41,7 @@ Note: The tokenizer only tokenizes utf-8 strings.
 
 ---
 
-### __init__ (self)
+### \_\_init\_\_ (self)
 
 Create a tokenizer that recognizes utf-8 symbols.
 

@@ -1,7 +1,7 @@
 
   * [[class PmatchContainer|PmatchContainer#class-pmatchcontainer]]
-    * [[init (self)|PmatchContainer#init-self]]
-    * [[init (self, defs)|PmatchContainer#init-self-defs]]
+    * [[__init__ (self)|PmatchContainer#__init__-self]]
+    * [[__init__ (self, defs)|PmatchContainer#__init__-self-defs]]
     * [[match (self, input, time_cutoff = 0)|PmatchContainer#match-self-input-time_cutoff--0]]
     * [[get_profiling_info (self)|PmatchContainer#get_profiling_info-self]]
     * [[set_verbose (self, b)|PmatchContainer#set_verbose-self-b]]
@@ -17,14 +17,14 @@ A class for performing pattern matching.
 
 ---
 
-### __init__ (self)
+### \_\_init\_\_ (self)
 
 Initialize a PmatchContainer. Is this needed?
 
 
 ---
 
-### __init__ (self, defs)
+### \_\_init\_\_ (self, defs)
 
 Create a PmatchContainer based on definitions `defs`.
 @arg defs A tuple of transducers in hfst.HFST_OLW_FORMAT defining how pmatch is done.

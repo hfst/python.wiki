@@ -1,7 +1,7 @@
 
   * [[class XreCompiler|XreCompiler#class-xrecompiler]]
-    * [[init (self)|XreCompiler#init-self]]
-    * [[init (self, impl)|XreCompiler#init-self-impl]]
+    * [[__init__ (self)|XreCompiler#__init__-self]]
+    * [[__init__ (self, impl)|XreCompiler#__init__-self-impl]]
     * [[define_xre (self, name, xre)|XreCompiler#define_xre-self-name-xre]]
     * [[define_transducer (self, name, transducer)|XreCompiler#define_transducer-self-name-transducer]]
     * [[define_list (self, name, symbol_list)|XreCompiler#define_list-self-name-symbol_list]]
@@ -24,14 +24,14 @@ A regular expression compiler.
 
 ---
 
-### __init__ (self)
+### \_\_init\_\_ (self)
 
 Construct compiler for OpenFst format (the default) transducers.
 
 
 ---
 
-### __init__ (self, impl)
+### \_\_init\_\_ (self, impl)
 
 Create compiler for `impl` format transducers.
 

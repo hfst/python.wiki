@@ -1,6 +1,6 @@
 
-  * [[|HfstOutputStream#class-hfstoutputstream]]
-    * [[init (self, **kwargs)|HfstOutputStream#init-self-kwargs]]
+  * [[class HfstOutputStream|HfstOutputStream#class-hfstoutputstream]]
+    * [[__init__ (self, **kwargs)|HfstOutputStream#__init__-self-kwargs]]
     * [[flush (self)|HfstOutputStream#flush-self]]
     * [[write (self, transducer)|HfstOutputStream#write-self-transducer]]
     * [[close (self)|HfstOutputStream#close-self]]
@@ -27,7 +27,7 @@ A stream for writing binary transducers.
 
 ---
 
-### __init__ (self, **kwargs)
+### \_\_init\_\_ (self, **kwargs)
 
 Open a stream for writing binary transducers.
   * `kwargs` Arguments recognized are filename, hfst_format, type.

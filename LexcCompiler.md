@@ -1,8 +1,8 @@
 
   * [[class LexcCompiler|LexcCompiler#class-lexccompiler]]
-    * [[init (self)|LexcCompiler#init-self]]
-    * [[init (self, impl)|LexcCompiler#init-self-impl]]
-    * [[init (self, impl, withFlags)|LexcCompiler#init-self-impl-withflags]]
+    * [[__init__ (self)|LexcCompiler#__init__-self]]
+    * [[__init__ (self, impl)|LexcCompiler#__init__-self-impl]]
+    * [[__init__ (self, impl, withFlags)|LexcCompiler#__init__-self-impl-withflags]]
     * [[parse (infile)|LexcCompiler#parse-infile]]
     * [[parse (filename)|LexcCompiler#parse-filename]]
     * [[setVerbosity (verbose)|LexcCompiler#setverbosity-verbose]]
@@ -28,21 +28,21 @@ A compiler holding information contained in lexc style lexicons.
 
 ---
 
-### __init__ (self)
+### \_\_init\_\_ (self)
 
 Create a lexc compiler for unspecified transducer format.
 
 
 ---
 
-### __init__ (self, impl)
+### \_\_init\_\_ (self, impl)
 
 Create a lexc compiler with `impl` as transducer format.
 
 
 ---
 
-### __init__ (self, impl, withFlags)
+### \_\_init\_\_ (self, impl, withFlags)
 
 Create a lexc compiler with `impl` as transducer format.
 
