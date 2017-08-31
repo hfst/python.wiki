@@ -83,14 +83,15 @@ when printing them in AT&T format to standard output:
     
 </nowiki>
 
-[comment] #    TODO?:
-[comment] #    static HfstBasicTransducer intersect(HfstBasicTransducer & graph1, HfstBasicTransducer & graph2);
-[comment] #    HfstBasicTransducer &complete();
-[comment] #    std::vector<std::set<HfstState> > topsort(SortDistance dist) const;
-[comment] #    std::vector<unsigned int> path_sizes();
-[comment] #    bool is_lookup_infinitely_ambiguous(const HfstOneLevelPath & s);
-[comment] #    bool is_lookup_infinitely_ambiguous(const StringVector & s);
-[comment] #    void insert_transducer(HfstState state1, HfstState state2, const HfstBasicTransducer & graph);
+TODO: DOCUMENT:
+
+  * static HfstBasicTransducer intersect(HfstBasicTransducer & graph1, HfstBasicTransducer & graph2);
+  * HfstBasicTransducer &complete();
+  * std::vector<std::set<HfstState> > topsort(SortDistance dist) const;
+  * std::vector<unsigned int> path_sizes();
+  * bool is_lookup_infinitely_ambiguous(const HfstOneLevelPath & s);
+  * bool is_lookup_infinitely_ambiguous(const StringVector & s);
+  * void insert_transducer(HfstState state1, HfstState state2, const HfstBasicTransducer & graph);
 
 
 
