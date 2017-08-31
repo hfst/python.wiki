@@ -1,3 +1,10 @@
+  * [[class PrologReader|PrologReader#class-prologreader]]
+    * [[__init__ (self, f)|PrologReader#init-self-f]]
+    * [[read (self)|PrologReader#read-self]]
+    * [[iter (self)|PrologReader#iter-self]]
+    * [[next (self)|PrologReader#next-self]]
+    * [[__next__ (self)|PrologReader#__next__-self]]
+
 ---
 
 ### class PrologReader
@@ -23,7 +30,7 @@ invalid line in prolog input is printed and reading is stopped.
 
 ---
 
-### __init__(self, f)
+### __init__ (self, f)
 
 Create a PrologReader that reads input from file `f`.
 
@@ -32,7 +39,7 @@ Create a PrologReader that reads input from file `f`.
 
 ---
 
-### read(self)
+### read (self)
 
 Read next transducer.
 
@@ -43,7 +50,7 @@ Throws: hfst.exceptions.NotValidPrologFormatException, hfst.exceptions.EndOfStre
 
 ---
 
-### __iter__(self)
+### __iter__ (self)
 
 An iterator to the reader.
 
@@ -59,7 +66,7 @@ Needed for 'for ... in' statement.
 
 ---
 
-### next(self)
+### next (self)
 
 Return next element (for python version 2).
 
@@ -77,7 +84,7 @@ Throws: StopIteration
 
 ---
 
-### __next__(self)
+### \_\_next\_\_ (self)
 
 Return next element (for python version 3).
 
