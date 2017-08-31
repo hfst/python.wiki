@@ -45,7 +45,7 @@ Read next transducer.
 
 Read next transducer description in prolog format and return a corresponding transducer.
 
-Throws: hfst.exceptions.NotValidPrologFormatException, hfst.exceptions.EndOfStreamException
+Throws: [[hfst.exceptions.NotValidPrologFormatException|PackageHfstExceptions#class-notvalidprologformatexceptionhfstexception]], [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
 
 
 ---
