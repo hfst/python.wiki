@@ -3,13 +3,13 @@
     * [[Argument handling|HfstTransducer#argument-handling]]
     * [[Implementation types|HfstTransducer#implementation-types]]
     * [[Creating transducers|HfstTransducer#creating-transducers]]
-    * [[<strong>init</strong> (self)|HfstTransducer#init-self]]
-    * [[<strong>init</strong> (self, another)|HfstTransducer#init-self-another]]
-    * [[<strong>init</strong> (self, t, type)|HfstTransducer#init-self-t-type]]
+    * [[__init__ (self)|HfstTransducer#__init__-self]]
+    * [[__init__ (self, another)|HfstTransducer#__init__-self-another]]
+    * [[__init__ (self, t, type)|HfstTransducer#__init__-self-t-type]]
     * [[copy (self)|HfstTransducer#copy-self]]
     * [[set_name (self, name)|HfstTransducer#set_name-self-name]]
     * [[get_name (self)|HfstTransducer#get_name-self]]
-    * [[<strong>str</strong> (self)|HfstTransducer#str-self]]
+    * [[str (self)|HfstTransducer#str-self]]
     * [[prune (self)|HfstTransducer#prune-self]]
     * [[set_property (self, property, value)|HfstTransducer#set_property-self-property-value]]
     * [[get_property (self, property)|HfstTransducer#get_property-self-property]]
@@ -140,7 +140,7 @@ is_implementation_type_available(type):
 
 ---
 
-### __init__ (self)
+### \_\_init\_\_ (self)
 
 Create an empty transducer.
 
@@ -154,7 +154,7 @@ Create an empty transducer.
 
 ---
 
-### __init__ (self, another)
+### \_\_init\_\_ (self, another)
 
 Create a deep copy of HfstTransducer `another` or a transducer equivalent to HfstBasicTransducer `another`.
   * `another` An HfstTransducer or HfstBasicTransducer.
@@ -173,7 +173,7 @@ An example:
 
 ---
 
-### __init__ (self, t, type)
+### \_\_init\_\_ (self, t, type)
 
 Create an HFST transducer equivalent to HfstBasicTransducer `t.` The type of the created transducer is defined by `type`.
 
