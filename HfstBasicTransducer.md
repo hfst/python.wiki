@@ -17,8 +17,8 @@
     * [[get_final_weight (self, state)|HfstBasicTransducer#get_final_weight-self-state]]
     * [[get_max_state (self)|HfstBasicTransducer#get_max_state-self]]
     * [[harmonize (self, another)|HfstBasicTransducer#harmonize-self-another]]
-    * [[<strong>init</strong> (self)|HfstBasicTransducer#init-self]]
-    * [[<strong>init</strong> (self, transducer)|HfstBasicTransducer#init-self-transducer]]
+    * [[__init__ (self)|HfstBasicTransducer#init-self]]
+    * [[__init__ (self, transducer)|HfstBasicTransducer#init-self-transducer]]
     * [[read_prolog(f, linecount)|HfstBasicTransducer#read_prologf-linecount]]
     * [[write_prolog (self, f, name, write_weights=True)|HfstBasicTransducer#write_prolog-self-f-name-write_weightstrue]]
     * [[write_xfst (self, f, write_weights=True)|HfstBasicTransducer#write_xfst-self-f-write_weightstrue]]
@@ -398,7 +398,7 @@ Note: This function is always called for all transducer arguments of functions t
 
 ---
 
-### __init__ (self)
+### \_\_init\_\_ (self)
 
 Create a transducer with one initial state that has state number zero and is not a final state, i.e. create an empty transducer.
 
@@ -411,7 +411,7 @@ Create a transducer with one initial state that has state number zero and is not
 
 ---
 
-### __init__ (self, transducer)
+### \_\_init\_\_ (self, transducer)
 
 Create a transducer equivalent to `transducer`.
 
