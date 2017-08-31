@@ -1,4 +1,4 @@
-  * [[class HfstBasicTransducer|HfstBasicTransducer]]
+  * [[class HfstBasicTransducer|HfstBasicTransducer#class-hfstbasictransducer]]
     * [[longest_path_size (self)|HfstBasicTransducer#longest_path_size-self]]
     * [[is_infinitely_ambiguous (self)|HfstBasicTransducer#is_infinitely_ambiguous-self]]
     * [[is_lookup_infinitely_ambiguous (self, str)|HfstBasicTransducer#is_lookup_infinitely_ambiguous-self-str]]
