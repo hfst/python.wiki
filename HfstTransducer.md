@@ -1,5 +1,5 @@
 
-  * [[class HfstTransducer|HfstTransducer-classhfsttransducer]]
+  * [[class HfstTransducer|HfstTransducer#classhfsttransducer]]
     * [[Argument handling|HfstTransducer#argument-handling]]
     * [[Implementation types|HfstTransducer#implementation-types]]
     * [[Creating transducers|HfstTransducer#creating-transducers]]
