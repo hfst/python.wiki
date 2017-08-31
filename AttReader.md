@@ -1,3 +1,11 @@
+  * [[class AttReader|AttReader#class_AttReader]]
+    * [[__init__ (self, f, epsilonstr=EPSILON)|AttReader#__init__-self-f-epsilonstrepsilon]]
+    * [[__init__ (self)|AttReader#__init__-self]]
+    * [[read (self)|AttReader#read-self]]
+    * [[next (self)|AttReader#next-self]]
+    * [[iter (self)|AttReader#iter-self]]
+    * [[__next__ (self)|AttReader#__next__-self]]
+    * [[read_prolog_transducer (f)|AttReader#read_prolog_transducer-f]]
 ---
 
 ### class AttReader
@@ -19,8 +27,6 @@ invalid line in AT&T input is printed and reading is stopped.
             print(e.what())
     
 </nowiki>
-
----
 
 ---
 
@@ -73,7 +79,7 @@ Throws: StopIteration
 
 ---
 
-### __next__ (self)
+### \_\_next\_\_ (self)
 
 Return next element (for python version 3).
 Needed for 'for ... in' statement.
