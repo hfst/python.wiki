@@ -4,7 +4,7 @@
 
 A class for reading input in AT&T text format and converting it into transducer(s).
 
-An example that reads AT&T input from file 'testfile.att' where epsilon is represented as "<eps>"
+An example that reads AT&T input from file 'testfile.att' where epsilon is represented as `<eps>`
 and creates the corresponding transducers and prints them. If the input cannot be parsed, a message showing the
 invalid line in AT&T input is printed and reading is stopped.
 
@@ -29,9 +29,7 @@ invalid line in AT&T input is printed and reading is stopped.
 Create an AttReader that reads input from file _f_ where the epsilon is represented as _epsilonstr_.
 
   * _f_ A python file.
-  * _epsilonstr_ How epsilon is represented in the file. By default, "@_EPSILON_SYMBOL_@" and "@0@" are both recognized.
-
----
+  * _epsilonstr_ How epsilon is represented in the file. By default, `@_EPSILON_SYMBOL_@` and `@0@` are both recognized.
 
 ---
 
@@ -42,8 +40,6 @@ Read next transducer.
 Read next transducer description in AT&T format and return a corresponding transducer.
 
 Throws: hfst.exceptions.NotValidAttFormatException, hfst.exceptions.EndOfStreamException
-
----
 
 ---
 
@@ -62,8 +58,6 @@ Needed for 'for ... in' statement:
 
 ---
 
----
-
 ### \_\_iter\_\_ (self)
 
 Return next element (for python version 2).
@@ -79,8 +73,6 @@ Throws: StopIteration
 
 ---
 
----
-
 ### __next__ (self)
 
 Return next element (for python version 3).
@@ -93,8 +85,6 @@ Needed for 'for ... in' statement.
 </nowiki>
 
 Throws: StopIteration
-
----
 
 ---
 
