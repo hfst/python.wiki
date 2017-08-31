@@ -1,6 +1,6 @@
 
   * [[class HfstBasicTransition|HfstBasicTransition#class-hfstbasictransition]]
-    * [[init (self, state, input, output, weight)|HfstBasicTransition#init-self-state-input-output-weight]]
+    * [[__init__ (self, state, input, output, weight)|HfstBasicTransition#__init__-self-state-input-output-weight]]
     * [[get_input_symbol (self)|HfstBasicTransition#get_input_symbol-self]]
     * [[get_output_symbol (self)|HfstBasicTransition#get_output_symbol-self]]
     * [[get_target_state (self)|HfstBasicTransition#get_target_state-self]]
@@ -16,7 +16,7 @@ A transition class that consists of a target state, input and output symbols and
 
 ---
 
-### __init__ (self, state, input, output, weight)
+### \_\_init\_\_ (self, state, input, output, weight)
 
 Create an HfstBasicTransition leading to target state `state` with input symbol `input,` output symbol `output` and weight `weight`.
   * `state` Number of the target state.
