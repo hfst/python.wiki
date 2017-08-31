@@ -60,10 +60,10 @@ Add a symbol to be skipped to this tokenizer.
 
  <nowiki>
     
- >>> tok = hfst.HfstTokenizer()
- >>> tok.add_skip_symbol('foo')
- >>> tok.tokenize_one_level('foofofoobar')
- ('f', 'o', 'b', 'a', 'r')
+    >>> tok = hfst.HfstTokenizer()
+    >>> tok.add_skip_symbol('foo')
+    >>> tok.tokenize_one_level('foofofoobar')
+    ('f', 'o', 'b', 'a', 'r')
         
 </nowiki>
 
