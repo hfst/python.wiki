@@ -44,7 +44,7 @@ Read next transducer.
 
 Read next transducer description in AT&T format and return a corresponding transducer.
 
-Throws: hfst.exceptions.NotValidAttFormatException, hfst.exceptions.EndOfStreamException
+Throws: [[hfst.exceptions.NotValidAttFormatException|PackageHfstExceptions#class-notvalidattformatexception]], [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexception]]
 
 ---
 
