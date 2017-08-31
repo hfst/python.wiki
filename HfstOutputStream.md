@@ -1,3 +1,12 @@
+
+  * [[|HfstOutputStream#class-hfstoutputstream]]
+    * [[init (self, **kwargs)|HfstOutputStream#init-self-kwargs]]
+    * [[flush (self)|HfstOutputStream#flush-self]]
+    * [[write (self, transducer)|HfstOutputStream#write-self-transducer]]
+    * [[close (self)|HfstOutputStream#close-self]]
+
+---
+
 ## class HfstOutputStream
 
 A stream for writing binary transducers.
@@ -74,5 +83,4 @@ Throws: hfst.exceptions.TransducerTypeMismatchException
 
  Close the stream.
  If the stream points to standard output, nothing is done.
-
 

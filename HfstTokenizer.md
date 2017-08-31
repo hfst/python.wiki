@@ -1,3 +1,16 @@
+
+  * [[class HfstTokenizer|HfstTokenizer#class-hfsttokenizer]]
+    * [[init (self)|HfstTokenizer#init-self]]
+    * [[add_skip_symbol (self, symbol):|HfstTokenizer#add_skip_symbol-self-symbol]]
+    * [[add_multichar_symbol (self, symbol)|HfstTokenizer#add_multichar_symbol-self-symbol]]
+    * [[tokenize (self, input_string)|HfstTokenizer#tokenize-self-input_string]]
+    * [[tokenize_one_level (self, input_string)|HfstTokenizer#tokenize_one_level-self-input_string]]
+    * [[tokenize (self, input_string, output_string)|HfstTokenizer#tokenize-self-input_string-output_string]]
+    * [[tokenize_space_separated (self, str)|HfstTokenizer#tokenize_space_separated-self-str]]
+    * [[check_utf8_correctness (input_string)|HfstTokenizer#check_utf8_correctness-input_string]]
+
+---
+
 ## class HfstTokenizer
 
 A tokenizer for creating transducers from UTF-8 strings.
@@ -37,8 +50,6 @@ Create a tokenizer that recognizes utf-8 symbols.
     tok = hfst.HfstTokenizer()
         
 </nowiki>
-
-
 
 
 ---
@@ -223,5 +234,4 @@ If `input_string` is not valid utf-8, throw an IncorrectUtf8CodingException.
 </nowiki>
 
  This function is a static one.
-
 

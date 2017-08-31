@@ -1,3 +1,15 @@
+
+  * [[class HfstInputStream|HfstInputStream#class-hfstinputstream]]
+    * [[init (self, filename=None)|HfstInputStream#init-self-filenamenone]]
+    * [[close (self)|HfstInputStream#close-self]]
+    * [[is_eof (self)|HfstInputStream#is_eof-self]]
+    * [[is_bad (self)|HfstInputStream#is_bad-self]]
+    * [[is_good (self)|HfstInputStream#is_good-self]]
+    * [[get_type (self)|HfstInputStream#get_type-self]]
+    * [[read (self)|HfstInputStream#read-self]]
+
+---
+
 ## class HfstInputStream
 
 A stream for reading HFST binary transducers.
@@ -87,3 +99,4 @@ The type of the first transducer in the stream.
 Return next transducer.
 
 Throws: EndOfStreamException
+

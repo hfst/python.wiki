@@ -1,3 +1,15 @@
+
+  * [[class PmatchContainer|PmatchContainer#class-pmatchcontainer]]
+    * [[init (self)|PmatchContainer#init-self]]
+    * [[init (self, defs)|PmatchContainer#init-self-defs]]
+    * [[match (self, input, time_cutoff = 0)|PmatchContainer#match-self-input-time_cutoff--0]]
+    * [[get_profiling_info (self)|PmatchContainer#get_profiling_info-self]]
+    * [[set_verbose (self, b)|PmatchContainer#set_verbose-self-b]]
+    * [[set_extract_tags_mode (self, b)|PmatchContainer#set_extract_tags_mode-self-b]]
+    * [[set_profile (self, b)|PmatchContainer#set_profile-self-b]]
+
+---
+
 ## class PmatchContainer
 
 A class for performing pattern matching.
@@ -51,4 +63,4 @@ todo
 
 ### set_profile (self, b)
 
-todo
+

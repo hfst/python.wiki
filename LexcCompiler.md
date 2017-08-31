@@ -1,3 +1,24 @@
+
+  * [[class LexcCompiler|LexcCompiler#class-lexccompiler]]
+    * [[init (self)|LexcCompiler#init-self]]
+    * [[init (self, impl)|LexcCompiler#init-self-impl]]
+    * [[init (self, impl, withFlags)|LexcCompiler#init-self-impl-withflags]]
+    * [[parse (infile)|LexcCompiler#parse-infile]]
+    * [[parse (filename)|LexcCompiler#parse-filename]]
+    * [[setVerbosity (verbose)|LexcCompiler#setverbosity-verbose]]
+    * [[addAlphabet (alphabet)|LexcCompiler#addalphabet-alphabet]]
+    * [[addNoFlag (lexname)|LexcCompiler#addnoflag-lexname]]
+    * [[setCurrentLexiconName (lexicon_name)|LexcCompiler#setcurrentlexiconname-lexicon_name]]
+    * [[addStringEntry (entry, continuation, weight)|LexcCompiler#addstringentry-entry-continuation-weight]]
+    * [[addStringPairEntry (upper, lower, continuation, weight)|LexcCompiler#addstringpairentry-upper-lower-continuation-weight]]
+    * [[addXreEntry (xre, continuation, weight)|LexcCompiler#addxreentry-xre-continuation-weight]]
+    * [[addXreDefinition (name, xre)|LexcCompiler#addxredefinition-name-xre]]
+    * [[setInitialLexiconName (lexicon_name)|LexcCompiler#setinitiallexiconname-lexicon_name]]
+    * [[compileLexical ()|LexcCompiler#compilelexical-]]
+    * [[printConnectedness ()|LexcCompiler#printconnectedness-]]
+
+---
+
 ## class LexcCompiler
 
 A compiler holding information contained in lexc style lexicons.
@@ -143,5 +164,4 @@ Return: HfstTransducer pointer.
 
 Check that current morphotax is connected and print anomalies.
 Works like xerox lexc, for compatibility.
-
 

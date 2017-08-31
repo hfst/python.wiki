@@ -1,3 +1,22 @@
+
+  * [[class XreCompiler|XreCompiler#class-xrecompiler]]
+    * [[init (self)|XreCompiler#init-self]]
+    * [[init (self, impl)|XreCompiler#init-self-impl]]
+    * [[define_xre (self, name, xre)|XreCompiler#define_xre-self-name-xre]]
+    * [[define_transducer (self, name, transducer)|XreCompiler#define_transducer-self-name-transducer]]
+    * [[define_list (self, name, symbol_list)|XreCompiler#define_list-self-name-symbol_list]]
+    * [[define_function (self, name, arguments, xre)|XreCompiler#define_function-self-name-arguments-xre]]
+    * [[undefine (self, name)|XreCompiler#undefine-self-name]]
+    * [[compile (self, xre)|XreCompiler#compile-self-xre]]
+    * [[is_definition (self, name)|XreCompiler#is_definition-self-name]]
+    * [[is_function_definition (self, name)|XreCompiler#is_function_definition-self-name]]
+    * [[set_verbosity (self, v)|XreCompiler#set_verbosity-self-v]]
+    * [[setOutputToConsole (self, v)|XreCompiler#setoutputtoconsole-self-v]]
+    * [[getOutputToConsole (self, )|XreCompiler#getoutputtoconsole-self-]]
+    * [[set_expand_definitions (self, v)|XreCompiler#set_expand_definitions-self-v]]
+
+---
+
 ## class XreCompiler
 
 A regular expression compiler.
