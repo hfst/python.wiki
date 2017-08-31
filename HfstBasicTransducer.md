@@ -1,3 +1,46 @@
+  * [[class HfstBasicTransducer|HfstBasicTransducer]]
+    * [[longest_path_size (self)|HfstBasicTransducer#longest_path_size-self]]
+    * [[is_infinitely_ambiguous (self)|HfstBasicTransducer#is_infinitely_ambiguous-self]]
+    * [[is_lookup_infinitely_ambiguous (self, str)|HfstBasicTransducer#is_lookup_infinitely_ambiguous-self-str]]
+    * [[lookup (self, input, **kwargs)|HfstBasicTransducer#lookup-self-input-kwargs]]
+    * [[add_state (self)|HfstBasicTransducer#add_state-self]]
+    * [[add_state (self, state)|HfstBasicTransducer#add_state-self-state]]
+    * [[states (self)|HfstBasicTransducer#states-self]]
+    * [[states_and_transitions (self)|HfstBasicTransducer#states_and_transitions-self]]
+    * [[add_symbol_to_alphabet (self, symbol)|HfstBasicTransducer#add_symbol_to_alphabet-self-symbol]]
+    * [[add_symbols_to_alphabet (self, symbols)|HfstBasicTransducer#add_symbols_to_alphabet-self-symbols]]
+    * [[add_transition (self, state, transition, add_symbols_to_alphabet=True)|HfstBasicTransducer#add_transition-self-state-transition-add_symbols_to_alphabettrue]]
+    * [[add_transition (self, source, target, input, output, weight=0)|HfstBasicTransducer#add_transition-self-source-target-input-output-weight0]]
+    * [[remove_transition (self, s, transition, remove_symbols_from_alphabet=False)|HfstBasicTransducer#remove_transition-self-s-transition-remove_symbols_from_alphabetfalse]]
+    * [[disjunct (self, stringpairpath, weight)|HfstBasicTransducer#disjunct-self-stringpairpath-weight]]
+    * [[get_alphabet (self)|HfstBasicTransducer#get_alphabet-self]]
+    * [[get_final_weight (self, state)|HfstBasicTransducer#get_final_weight-self-state]]
+    * [[get_max_state (self)|HfstBasicTransducer#get_max_state-self]]
+    * [[harmonize (self, another)|HfstBasicTransducer#harmonize-self-another]]
+    * [[<strong>init</strong> (self)|HfstBasicTransducer#init-self]]
+    * [[<strong>init</strong> (self, transducer)|HfstBasicTransducer#init-self-transducer]]
+    * [[read_prolog(f, linecount)|HfstBasicTransducer#read_prologf-linecount]]
+    * [[write_prolog (self, f, name, write_weights=True)|HfstBasicTransducer#write_prolog-self-f-name-write_weightstrue]]
+    * [[write_xfst (self, f, write_weights=True)|HfstBasicTransducer#write_xfst-self-f-write_weightstrue]]
+    * [[read_att(f, epsilon_symbol, linecount)|HfstBasicTransducer#read_attf-epsilon_symbol-linecount]]
+    * [[write_att (self, f, bool write_weights=True)|HfstBasicTransducer#write_att-self-f-bool-write_weightstrue]]
+    * [[insert_freely (self, symbol_pair, weight)|HfstBasicTransducer#insert_freely-self-symbol_pair-weight]]
+    * [[insert_freely (self, transducer)|HfstBasicTransducer#insert_freely-self-transducer]]
+    * [[is_final_state (self, state)|HfstBasicTransducer#is_final_state-self-state]]
+    * [[transitions (self, state)|HfstBasicTransducer#transitions-self-state]]
+    * [[prune_alphabet (self)|HfstBasicTransducer#prune_alphabet-self]]
+    * [[symbols_used (self)|HfstBasicTransducer#symbols_used-self]]
+    * [[get_transition_pairs (self)|HfstBasicTransducer#get_transition_pairs-self]]
+    * [[remove_symbol_from_alphabet (self, symbol)|HfstBasicTransducer#remove_symbol_from_alphabet-self-symbol]]
+    * [[remove_symbols_from_alphabet (self, symbols)|HfstBasicTransducer#remove_symbols_from_alphabet-self-symbols]]
+    * [[set_final_weight (self, state, weight)|HfstBasicTransducer#set_final_weight-self-state-weight]]
+    * [[remove_final_weight (self, state)|HfstBasicTransducer#remove_final_weight-self-state]]
+    * [[sort_arcs (self)|HfstBasicTransducer#sort_arcs-self]]
+    * [[substitute (self, s, S=None, **kwargs)|HfstBasicTransducer#substitute-self-s-snone-kwargs]]
+    * [[enumerate (self)|HfstBasicTransducer#enumerate-self]]
+    * [[str (self)|HfstBasicTransducer#str-self]]
+
+
 ## class HfstBasicTransducer
 
 A simple transducer class with tropical weights.
@@ -606,6 +649,3 @@ Return a string representation of the transducer.
     print(fsm)
         
 </nowiki>
-
-
-
