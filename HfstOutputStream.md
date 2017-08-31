@@ -74,7 +74,7 @@ Flush the stream.
 
  All transducers must have the same type as the stream, else a TransducerTypeMismatchException is thrown.
 
-Throws: hfst.exceptions.TransducerTypeMismatchException
+Throws: [[hfst.exceptions.TransducerTypeMismatchException|PackageHfstExceptions#class-transducertypemismatchexceptionhfstexception]]
 
 
 ---

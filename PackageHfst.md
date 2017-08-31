@@ -600,10 +600,10 @@ Known bugs: Empty transducers are in theory represented as empty strings in AT&T
       However, this sometimes results in them getting interpreted as end-of-file.
       To avoid this, use an empty line instead, i.e. a single newline character.
 
-Throws: NotValidAttFormatException
-Throws: StreamNotReadableException
-Throws: StreamIsClosedException
-Throws: EndOfStreamException
+Throws: [[hfst.exceptions.NotValidAttFormatException|PackageHfstExceptions#class-notvalidattformatexceptionhfstexception]]
+Throws: [[hfst.exceptions.StreamNotReadableException|PackageHfstExceptions#class-streamnotreadableexceptionhfstexception]]
+Throws: [[hfst.exceptions.StreamIsClosedException|PackageHfstExceptions#class-streamisclosedexceptionhfstexception]]
+Throws: [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
 See also: #write_att
 
 

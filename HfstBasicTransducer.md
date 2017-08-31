@@ -349,7 +349,7 @@ Get the final weight of state `state` in this transducer.
 
   * `state` The number of the state. If it does not exist, a StateIsNotFinalException is thrown.
 
-Throws: hfst.exceptions.StateIsNotFinalException.
+Throws: [[hfst.exceptions.StateIsNotFinalException|PackageHfstExceptions#class-stateisnotfinalexceptionhfstexception]].
 
 
 ---

@@ -23,7 +23,7 @@ Create an HfstBasicTransition leading to target state `state` with input symbol 
   * `input` The input string.
   * `output` The output string.
   * `weight` The weight.
-Throws: EmptyStringException
+Throws: [[hfst.exceptions.EmptyStringException|PackageHfstExceptions#class-emptystringexceptionhfstexception]]
 
  <nowiki>
     

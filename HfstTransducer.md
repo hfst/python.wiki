@@ -703,8 +703,8 @@ An example:
         
 </nowiki>
 
-Throws: StreamCannotBeWrittenException
-Throws: StreamIsClosedException
+Throws: [[hfst.exceptions.StreamCannotBeWrittenException|PackageHfstExceptions#class-streamcannotbewrittenexceptionhfstexception]]
+Throws: [[hfst.exceptions.StreamIsClosedException|PackageHfstExceptions#class-streamisclosedexceptionhfstexception]]
 
 See also: #hfst.HfstOutputStream.write
 See also: #hfst.HfstTransducer.__init__
@@ -962,7 +962,7 @@ An example:
         
 </nowiki>
 
-Throws: TransducerIsCyclicException
+Throws: [[hfst.exceptions.TransducerIsCyclicException|PackageHfstExceptions#class-transduceriscyclicexceptionhfstexception]]
 See also: #hfst.HfstTransducer.n_best
 Note: <a href="Symbols.html">Special symbols</a> are printed as such.
 Todo: a link to flag diacritics

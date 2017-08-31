@@ -38,10 +38,10 @@ class HfstInputStream:
  Create a stream for reading binary transducers.
   * `filename` The name of the transducer file. If not given, standard input is used.
 
-Throws: StreamNotReadableException
-Throws: NotTransducerStreamException
-Throws: EndOfStreamException
-Throws: TransducerHeaderException
+Throws: [[hfst.exceptions.StreamNotReadableException|PackageHfstExceptions#class-streamnotreadableexceptionhfstexception]]
+Throws: [[hfst.exceptions.NotTransducerStreamException|PackageHfstExceptions#class-nottransducerstreamexceptionhfstexception]]
+Throws: [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
+Throws: [[hfst.exceptions.TransducerHeaderException|PackageHfstExceptions#class-transducerheaderexceptionhfstexception]]
 
  <nowiki>
     
@@ -98,5 +98,5 @@ The type of the first transducer in the stream.
 
 Return next transducer.
 
-Throws: EndOfStreamException
+Throws: [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
 
