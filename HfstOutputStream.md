@@ -18,7 +18,7 @@ A stream for writing binary transducers.
 
 ---
 
-### __init__(self, **kwargs)
+### __init__ (self, **kwargs)
 
 Open a stream for writing binary transducers.
   * `kwargs` Arguments recognized are filename, hfst_format, type.
@@ -52,14 +52,14 @@ Open a stream for writing binary transducers.
 
 ---
 
-### flush(self)
+### flush (self)
 
 Flush the stream.
 
 
 ---
 
-### write(self, transducer)
+### write (self, transducer)
 
  Write the transducer `transducer` in binary format to the stream.
 
@@ -70,7 +70,7 @@ Throws: hfst.exceptions.TransducerTypeMismatchException
 
 ---
 
-### close(self)
+### close (self)
 
  Close the stream.
  If the stream points to standard output, nothing is done.

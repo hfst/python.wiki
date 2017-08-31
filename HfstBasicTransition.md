@@ -1,10 +1,15 @@
+
+
+
+---
+
 ## class HfstBasicTransition
 
 A transition class that consists of a target state, input and output symbols and a a tropical weight.
 
 ---
 
-### __init__(self, state, input, output, weight)
+### __init__ (self, state, input, output, weight)
 
 Create an HfstBasicTransition leading to target state `state` with input symbol `input,` output symbol `output` and weight `weight`.
   * `state` Number of the target state.
@@ -22,35 +27,35 @@ Throws: EmptyStringException
 
 ---
 
-### get_input_symbol(self)
+### get_input_symbol (self)
 
 Get the input symbol of the transition.
 
 
 ---
 
-### get_output_symbol(self)
+### get_output_symbol (self)
 
 Get the output symbol of the transition.
 
 
 ---
 
-### get_target_state(self)
+### get_target_state (self)
 
 Get number of the target state of the transition.
 
 
 ---
 
-### get_weight(self)
+### get_weight (self)
 
 Get the weight of the transition.
 
 
 ---
 
-### set_weight(self, weight)
+### set_weight (self, weight)
 
 Set the weight of the transition to `weight`.
   * `weight` The weight.
@@ -58,7 +63,7 @@ Set the weight of the transition to `weight`.
 
 ---
 
-### __str__(self)
+### __str__ (self)
 
 A string representation of the transition.
 

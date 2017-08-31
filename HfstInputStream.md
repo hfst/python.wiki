@@ -21,7 +21,7 @@ class HfstInputStream:
 
 ---
 
-### __init__(self, filename=None)
+### __init__ (self, filename=None)
 
  Create a stream for reading binary transducers.
   * `filename` The name of the transducer file. If not given, standard input is used.
@@ -41,7 +41,7 @@ Throws: TransducerHeaderException
 
 ---
 
-### close(self)
+### close (self)
 
  Close the stream.
 
@@ -50,28 +50,28 @@ Throws: TransducerHeaderException
 
 ---
 
-### is_eof(self)
+### is_eof (self)
 
  Whether the stream is at end.
 
 
 ---
 
-### is_bad(self)
+### is_bad (self)
 
  Whether badbit is set.
 
 
 ---
 
-### is_good(self)
+### is_good (self)
 
  Whether the state of the stream is good for input operations.
 
 
 ---
 
-### get_type(self)
+### get_type (self)
 
 The type of the first transducer in the stream.
 
@@ -82,7 +82,7 @@ The type of the first transducer in the stream.
 
 ---
 
-### read(self)
+### read (self)
 
 Return next transducer.
 

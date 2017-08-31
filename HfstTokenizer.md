@@ -28,7 +28,7 @@ Note: The tokenizer only tokenizes utf-8 strings.
 
 ---
 
-### __init__(self)
+### __init__ (self)
 
 Create a tokenizer that recognizes utf-8 symbols.
 
@@ -43,7 +43,7 @@ Create a tokenizer that recognizes utf-8 symbols.
 
 ---
 
-### add_skip_symbol(self, symbol):
+### add_skip_symbol (self, symbol):
 
 Add a symbol to be skipped to this tokenizer.
 
@@ -83,7 +83,7 @@ Add a symbol to be skipped to this tokenizer.
 
 ---
 
-### add_multichar_symbol(self, symbol)
+### add_multichar_symbol (self, symbol)
 
 Add a multicharacter symbol `symbol` to this tokenizer.
 
@@ -104,7 +104,7 @@ Add a multicharacter symbol `symbol` to this tokenizer.
 
 ---
 
-### tokenize(self, input_string)
+### tokenize (self, input_string)
 
 Tokenize the string `input_string`.
 
@@ -123,7 +123,7 @@ Return: A tuple of string pairs.
 
 ---
 
-### tokenize_one_level(self, input_string)
+### tokenize_one_level (self, input_string)
 
 Tokenize the string `input_string`.
 
@@ -142,7 +142,7 @@ Return: A tuple of strings.
 
 ---
 
-### tokenize(self, input_string, output_string)
+### tokenize (self, input_string, output_string)
 
 Tokenize the string pair `input_string` : `output_string`.
 
@@ -166,7 +166,7 @@ Return: A tuple of string pairs.
 
 ---
 
-### tokenize_space_separated(self, str)
+### tokenize_space_separated (self, str)
 
 Tokenize `str` and skip all spaces.
 
@@ -194,7 +194,7 @@ Return: A tuple of strings.
 
 ---
 
-### check_utf8_correctness(input_string)
+### check_utf8_correctness (input_string)
 
 If `input_string` is not valid utf-8, throw an IncorrectUtf8CodingException.
 

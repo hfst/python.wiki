@@ -7,42 +7,42 @@ A compiler holding information contained in lexc style lexicons.
 
 ---
 
-### __init__(self)
+### __init__ (self)
 
 Create a lexc compiler for unspecified transducer format.
 
 
 ---
 
-### __init__(self, impl)
+### __init__ (self, impl)
 
 Create a lexc compiler with `impl` as transducer format.
 
 
 ---
 
-### __init__(self, impl, withFlags)
+### __init__ (self, impl, withFlags)
 
 Create a lexc compiler with `impl` as transducer format.
 
 
 ---
 
-### parse(infile)
+### parse (infile)
 
 Compile lexc description from `infile` into current compiler.
 
 
 ---
 
-### parse(filename)
+### parse (filename)
 
 Compile lexc description from file @a filename into current compiler.
 
 
 ---
 
-### setVerbosity(verbose)
+### setVerbosity (verbose)
 
 Set verbosity options. When `verbose` is true, LexcCompiler will output the messages that Xerox lexc compiler does.
 
@@ -73,7 +73,7 @@ Set verbosity options. When `verbose` is true, LexcCompiler will output the mess
 
 ---
 
-### addAlphabet(alphabet)
+### addAlphabet (alphabet)
 
 Add @a alphabet to multicharacter symbol set.
 These symbols may be used for regular expression ? for backends that do
@@ -82,56 +82,56 @@ not support open alphabets.
 
 ---
 
-### addNoFlag(lexname)
+### addNoFlag (lexname)
 
 todo
 
 
 ---
 
-### setCurrentLexiconName(lexicon_name)
+### setCurrentLexiconName (lexicon_name)
 
 Set current processing lexicon name to @a lexicon_name.
 
 
 ---
 
-### addStringEntry(entry, continuation, weight)
+### addStringEntry (entry, continuation, weight)
 
 Add entry defined by a @a entry to current lexicon, pointing to @a continuation weighing @a weight to current lexicon.
 
 
 ---
 
-### addStringPairEntry(upper, lower, continuation, weight)
+### addStringPairEntry (upper, lower, continuation, weight)
 
 Add entry defined by @a upper:@a lower, pointing to @a continuation weighing @a weight to current lexicon.
 
 
 ---
 
-### addXreEntry(xre, continuation, weight)
+### addXreEntry (xre, continuation, weight)
 
 Add entry defined by regular expression @a xre, pointing to @a continuation weighing @a weight to current lexicon.
 
 
 ---
 
-### addXreDefinition(name, xre)
+### addXreDefinition (name, xre)
 
 Add macro definition named @a name matching regular expression @a xre to known xerox regular expressions.
 
 
 ---
 
-### setInitialLexiconName(lexicon_name)
+### setInitialLexiconName (lexicon_name)
 
 Set start lexicon's name to @a lexicon_name.
 
 
 ---
 
-### compileLexical()
+### compileLexical ()
 
 Create final usable version of current lexicons and entries.
 Return: HfstTransducer pointer.
@@ -139,7 +139,7 @@ Return: HfstTransducer pointer.
 
 ---
 
-### printConnectedness()
+### printConnectedness ()
 
 Check that current morphotax is connected and print anomalies.
 Works like xerox lexc, for compatibility.
