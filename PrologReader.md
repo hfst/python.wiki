@@ -11,6 +11,10 @@
 
 A class for reading input in prolog text format and converting it into transducer(s).
 
+The easiest way to create transducers from prolog files are probably the functions
+[[hfst.read_prolog_transducer(f, linecount)|PackageHfst#read_prolog_transducer-f-linecount0]] and
+[[hfst.read_prolog_transducer(f)|PackageHfst#read_prolog_transducer-f]].
+
 An example that reads prolog input from file 'testfile.prolog'
 and creates the corresponding transducers and prints them. If the input cannot be parsed, a message showing the
 invalid line in prolog input is printed and reading is stopped.
