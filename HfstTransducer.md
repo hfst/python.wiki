@@ -873,10 +873,9 @@ Substitute symbols or transitions in the transducer.
   * `input` Whether substitution is performed on input side, defaults to True. Valid only if `s` and `S` are strings.
   * `output` Whether substitution is performed on output side, defaults to True. Valid only if `s` and \ S are strings.
 
- For more information, see hfst.HfstBasicTransducer.substitute. The function works similarly, with the exception
- of argument `S,` which must be hfst.HfstTransducer instead of hfst.HfstBasicTransducer.
+ For more information, see [[HfstBasicTransducer.substitute|HfstBasicTransducer#substitute-self-s-snone-kwargs]]. The function works similarly, with the exception of argument `S,` which must be an [[HfstTransducer]] instead of [[HfstBasicTransducer]].
 
-See also: hfst.HfstBasicTransducer.substitute
+See also: [[HfstBasicTransducer.substitute|HfstBasicTransducer#substitute-self-s-snone-kwargs]]
 
 
 ---
