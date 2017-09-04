@@ -25,6 +25,8 @@ A compiler holding information contained in lexc style lexicons.
  A single LexcCompiler can be extended by adding entries to it, but little
  else can be done with it. It is sufficient to implement clone of lexc.
 
+The easiest way to create transducers from lexc files is probably the function
+[[hfst.compile_lexc_file|PackageHfst#compile_lexc_file-filename-kwargs]].
 
 ---
 
