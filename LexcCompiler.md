@@ -67,30 +67,15 @@ Compile lexc description from file @a filename into current compiler.
 
 Set verbosity options. When `verbose` is true, LexcCompiler will output the messages that Xerox lexc compiler does.
 
+TODO: document
 
-
-[comment]  # todo
-[comment]  # isQuiet():
-[comment]  #
-[comment]  # todo
-[comment]  # setTreatWarningsAsErrors(value):
-[comment]  #
-[comment]  # todo
-[comment]  # areWarningsTreatedAsErrors():
-[comment]  #
-[comment]  # todo
-[comment]  # setAllowMultipleSublexiconDefinitions(value):
-[comment]  #
-[comment]  # todo
-[comment]  # setWithFlags(value):
-[comment]  #
-[comment]  # todo
-[comment]  # setMinimizeFlags(value):
-[comment]  #
-[comment]  # todo
-[comment]  # setRenameFlags(value):
-[comment]  #
-
+  * isQuiet()
+  * setTreatWarningsAsErrors(value)
+  * areWarningsTreatedAsErrors()
+  * setAllowMultipleSublexiconDefinitions(value)
+  * setWithFlags(value)
+  * setMinimizeFlags(value)
+  * setRenameFlags(value)
 
 ---
 
