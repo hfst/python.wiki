@@ -21,6 +21,9 @@
 
 A regular expression compiler.
 
+The easiest way to create transducers from regular expressions is probably the function
+[[hfst.regex|PackageHfst#regex-regexp-kwargs]].
+
 
 ---
 
