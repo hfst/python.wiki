@@ -42,7 +42,8 @@ List of contents of package hfst
 | [[read_att_input|PackageHfst#read_att_input-]] | Read AT&T input from the user and return a transducer. |
 | [[read_att_string|PackageHfst#read_att_string-att]] | Read a multiline AT&T string and return a transducer. |
 | [[read_att_transducer|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilons]] | Read next transducer from file in AT&T format. |
-| [[read_prolog_transducer|PackageHfst#read_prolog_transducer-f-linecount0]] | Read next transducer from file in prolog format. | 
+| [[read_prolog_transducer|PackageHfst#read_prolog_transducer-f]] | Read next transducer from file in prolog format. | 
+| [[read_prolog_transducer|PackageHfst#read_prolog_transducer-f-linecount0]] | Read next transducer from file in prolog format keeping track of lines. | 
 | [[concatenate|PackageHfst#concatenate-transducers]] | Return a concatenation of transducers. |
 | [[disjunct|PackageHfst#disjunct-transducers]] | Return a union of transducers. |
 | [[intersect|PackageHfst#intersect-transducers]] | Return an intersection of transducers. |
@@ -607,6 +608,15 @@ Throws: [[hfst.exceptions.StreamIsClosedException|PackageHfstExceptions#class-st
 Throws: [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
 See also: #write_att
 
+---
+
+### read_prolog_transducer (f)
+
+Read next transducer from prolog file pointed by _f_.
+ 
+  * _f_ A python file.
+
+If the file contains several transducers, they must be separated by empty lines.
 
 ---
 
@@ -614,7 +624,6 @@ See also: #write_att
 
 Create a transducer as defined in prolog format in file `f`. `linecount`
 keeps track of the current line in the file.
-
 
 ---
 
