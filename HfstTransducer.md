@@ -1102,3 +1102,4 @@ Whether the transducer is infinitely ambiguous.
 
 ### has_flag_diacritics (self)
 
+Whether the transducer has flag diacritics in its transitions.
