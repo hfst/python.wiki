@@ -58,7 +58,7 @@ Compile lexc description from `infile` into current compiler.
 
 ### parse (filename)
 
-Compile lexc description from file @a filename into current compiler.
+Compile lexc description from file `filename` into current compiler.
 
 
 ---
@@ -81,7 +81,7 @@ TODO: document
 
 ### addAlphabet (alphabet)
 
-Add @a alphabet to multicharacter symbol set.
+Add `alphabet` to multicharacter symbol set.
 These symbols may be used for regular expression ? for backends that do
 not support open alphabets.
 
@@ -97,42 +97,42 @@ todo
 
 ### setCurrentLexiconName (lexicon_name)
 
-Set current processing lexicon name to @a lexicon_name.
+Set current processing lexicon name to `lexicon_name`.
 
 
 ---
 
 ### addStringEntry (entry, continuation, weight)
 
-Add entry defined by a @a entry to current lexicon, pointing to @a continuation weighing @a weight to current lexicon.
+Add entry defined by a `entry` to current lexicon, pointing to `continuation` weighing `weight` to current lexicon.
 
 
 ---
 
 ### addStringPairEntry (upper, lower, continuation, weight)
 
-Add entry defined by @a upper:@a lower, pointing to @a continuation weighing @a weight to current lexicon.
+Add entry defined by `upper:lower`, pointing to `continuation` weighing `weight` to current lexicon.
 
 
 ---
 
 ### addXreEntry (xre, continuation, weight)
 
-Add entry defined by regular expression @a xre, pointing to @a continuation weighing @a weight to current lexicon.
+Add entry defined by regular expression `xre`, pointing to `continuation` weighing `weight` to current lexicon.
 
 
 ---
 
 ### addXreDefinition (name, xre)
 
-Add macro definition named @a name matching regular expression @a xre to known xerox regular expressions.
+Add macro definition named `name` matching regular expression `xre` to known xerox regular expressions.
 
 
 ---
 
 ### setInitialLexiconName (lexicon_name)
 
-Set start lexicon's name to @a lexicon_name.
+Set start lexicon's name to `lexicon_name`.
 
 
 ---
