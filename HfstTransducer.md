@@ -363,7 +363,7 @@ Whether the transducer is cyclic.
 ### get_type (self)
 
 The implementation type of the transducer.
-Return: hfst.ImplementationType
+Return: [[hfst.ImplementationType|ImplementationType]]
 
 
 ---
@@ -457,17 +457,17 @@ Known bugs: OpenFst's minimization algorithm seems to add epsilon transitions to
 
 Extract `n` best paths of the transducer.
 
- In the case of a weighted transducer ([[ImplementationType.TROPICAL_OPENFST_TYPE|ImplementationType]] or
- [[hfst.ImplementationType.LOG_OPENFST_TYPE|ImplementationType]], best paths are defined as paths with
+ In the case of a weighted transducer ([[TROPICAL_OPENFST_TYPE|ImplementationType]] or
+ [[LOG_OPENFST_TYPE|ImplementationType]], best paths are defined as paths with
  the lowest weight.
- In the case of an unweighted transducer ([[ImplementationType.SFST_TYPE|ImplementationType]] or [[ImplementationType.FOMA_TYPE|ImplementationType]]),
+ In the case of an unweighted transducer ([[SFST_TYPE|ImplementationType]] or [[FOMA_TYPE|ImplementationType]]),
  the function returns random paths.
 
-This function is not implemented for [[ImplementationType.FOMA_TYPE|ImplementationType]] or [[ImplementationType.SFST_TYPE|ImplementationType]].
- If this function is called by an HfstTransducer of type [[ImplementationType.FOMA_TYPE|ImplementationType]]
- or [[ImplementationType.SFST_TYPE|ImplementationType]], it is converted to [[ImplementationType.TROPICAL_OPENFST_TYPE|ImplementationType]],
- paths are extracted and it is converted back to [[ImplementationType.FOMA_TYPE|ImplementationType]] or
- [[ImplementationType.SFST_TYPE|ImplementationType]]. If HFST is not linked to OpenFst library, an
+This function is not implemented for [[FOMA_TYPE|ImplementationType]] or [[SFST_TYPE|ImplementationType]].
+ If this function is called by an HfstTransducer of type [[FOMA_TYPE|ImplementationType]]
+ or [[SFST_TYPE|ImplementationType]], it is converted to [[TROPICAL_OPENFST_TYPE|ImplementationType]],
+ paths are extracted and it is converted back to [[FOMA_TYPE|ImplementationType]] or
+ [[SFST_TYPE|ImplementationType]]. If HFST is not linked to OpenFst library, an
  [[hfst.exceptions.ImplementationTypeNotAvailableException|PackageHfstExceptions#class-implementationtypenotavailableexceptionhfstexception]] is thrown.
 
 
@@ -645,13 +645,13 @@ Convert the transducer into an equivalent transducer in format `type`.
  all weights are lost. In the reverse case, all weights are initialized to the
  semiring's one.
 
- A transducer of type [[ImplementationType.SFST_TYPE|ImplementationType]], [[ImplementationType.TROPICAL_OPENFST_TYPE|ImplementationType]],
- [[ImplementationType.LOG_OPENFST_TYPE|ImplementationType]] or [[ImplementationType.FOMA_TYPE|ImplementationType]] can be converted into an
- [[ImplementationType.HFST_OL_TYPE|ImplementationType]] or [[ImplementationType.HFST_OLW_TYPE|ImplementationType]] transducer, but an [[ImplementationType.HFST_OL_TYPE|ImplementationType]]
- or [[ImplementationType.HFST_OLW_TYPE|ImplementationType]] transducer cannot be converted to any other type.
+ A transducer of type [[SFST_TYPE|ImplementationType]], [[TROPICAL_OPENFST_TYPE|ImplementationType]],
+ [[LOG_OPENFST_TYPE|ImplementationType]] or [[FOMA_TYPE|ImplementationType]] can be converted into an
+ [[HFST_OL_TYPE|ImplementationType]] or [[HFST_OLW_TYPE|ImplementationType]] transducer, but an [[HFST_OL_TYPE|ImplementationType]]
+ or [[HFST_OLW_TYPE|ImplementationType]] transducer cannot be converted to any other type.
 
 Note: For conversion between HfstBasicTransducer and HfstTransducer,
- see [[HfstTransducer.__init__|#]] and [[HfstBasicTransducer.__init__|]].
+ see [[HfstTransducer.__init__|HfstTransducer#__init__-self-another]] and [[HfstBasicTransducer.__init__|HfstBasicTransducer#__init__-transducer]].
 
 
 ---
@@ -802,7 +802,7 @@ Freely insert a transition or a transducer into the transducer.
 ### set_final_weights (self, weight)
 
 Set the weights of all final states to `weight`.
- If the HfstTransducer is of unweighted type ([[ImplementationType.SFST_TYPE|ImplementationType]] or [[ImplementationType.FOMA_TYPE|ImplementationType]]), nothing is done.
+ If the HfstTransducer is of unweighted type ([[SFST_TYPE|ImplementationType]] or [[FOMA_TYPE|ImplementationType]]), nothing is done.
 
 
 ---
@@ -811,7 +811,7 @@ Set the weights of all final states to `weight`.
 
 Push weights towards initial state.
 
- If the HfstTransducer is of unweighted type ([[ImplementationType.SFST_TYPE|ImplementationType]] or [[ImplementationType.FOMA_TYPE|ImplementationType]]), nothing is done.
+ If the HfstTransducer is of unweighted type ([[SFST_TYPE|ImplementationType]] or [[FOMA_TYPE|ImplementationType]]), nothing is done.
 
 An example:
  <nowiki>
@@ -838,7 +838,7 @@ See also: hfst.HfstTransducer.push_weights_to_end
 
 Push weights towards final state(s).
 
- If the HfstTransducer is of unweighted type ([[ImplementationType.SFST_TYPE|ImplementationType]] or [[ImplementationType.FOMA_TYPE|ImplementationType]]), nothing is done.
+ If the HfstTransducer is of unweighted type ([[SFST_TYPE|ImplementationType]] or [[FOMA_TYPE|ImplementationType]]), nothing is done.
 
 An example:
  <nowiki>
@@ -892,13 +892,13 @@ Lookup string `input`.
   * `output` Possible values are 'tuple', 'text' and 'raw', 'tuple' being the default.
 
 Note: This function has an efficient implementation only for optimized lookup format
-       [[ImplementationType.HFST_OL_TYPE|ImplementationType]] or [[ImplementationType.HFST_OLW_TYPE|ImplementationType]]). Other formats perform the
+       [[HFST_OL_TYPE|ImplementationType]] or [[HFST_OLW_TYPE|ImplementationType]]). Other formats perform the
        lookup via composition. Consider converting the transducer to optimized lookup format
        or to a HfstBasicTransducer. Conversion to HFST_OL(W)_TYPE might take a while but the
        lookup is fast. Conversion to HfstBasicTransducer is quick but lookup is slower.
 
 Optimize the transducer for lookup.
- This effectively converts the transducer into [[ImplementationType.HFST_OL_TYPE|ImplementationType]].
+ This effectively converts the transducer into [[HFST_OL_TYPE|ImplementationType]].
 
 
 ---
@@ -1044,7 +1044,7 @@ Lookup or apply a single string `tok_input` minding flag diacritics properly and
  Epsilons on the second level are represented by empty strings
  in the results.
 
-Precondition: The transducer must be of type [[ImplementationType.HFST_OL_TYPE|ImplementationType]] or [[ImplementationType.HFST_OLW_TYPE|ImplementationType]]. This function is not implemented for other transducer types.
+Precondition: The transducer must be of type [[HFST_OL_TYPE|ImplementationType]] or [[HFST_OLW_TYPE|ImplementationType]]. This function is not implemented for other transducer types.
 
   * `tok_input`  A tuple of consecutive symbols (strings) to look up.
   * `limit`  (Currently ignored.) Number of strings to look up. -1 tries to look up all and may get stuck if infinitely ambiguous.
