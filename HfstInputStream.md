@@ -26,9 +26,8 @@ An example:
     
 </nowiki>
 
- For documentation on the HFST binary transducer format, see
- <a href="HeaderFormatAndConversions.html">here</a>.
-class HfstInputStream:
+ For documentation on the HFST binary transducer format, see [[here|UsingHfstWithOpenfstFomaAndSfst]].
+
 
 
 ---
