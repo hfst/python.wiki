@@ -33,7 +33,7 @@ Open a stream for writing binary transducers.
   * `kwargs` Arguments recognized are filename, hfst_format, type.
   * `filename` The name of the file where transducers are written. If the file exists, it is overwritten. If `filename` is not given, transducers are written to standard output.
   * `hfst_format` Whether transducers are written in hfst format (default is True) or as such in their backend format.
-  * `type` The type of the transducers that will be written to the stream. Default is #hfst.get_default_fst_type().
+  * `type` The type of the transducers that will be written to the stream. Default is [[hfst.get_default_fst_type()|PackageHfst#get_default_fst_type-]].
 
  <nowiki>
     

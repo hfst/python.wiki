@@ -79,13 +79,13 @@ Stream cannot be read.
 ### class StreamCannotBeWrittenException(HfstException)
 
 Stream cannot be written.
-Thrown by #hfst.HfstOutputStream.write and hfst.HfstTransducer.write_att
+Thrown by [[hfst.HfstOutputStream.write]] and [[hfst.HfstTransducer.write_att]].
 
 ---
 
 ### class StreamIsClosedException(HfstException)
 
-Stream is closed. Thrown by #hfst.HfstTransducer.write_att and hfst.HfstOutputStream.write
+Stream is closed. Thrown by [[hfst.HfstTransducer.write_att]] and [[hfst.HfstOutputStream.write]]
 
 An example:
 
