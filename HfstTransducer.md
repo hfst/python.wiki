@@ -706,8 +706,8 @@ An example:
 Throws: [[hfst.exceptions.StreamCannotBeWrittenException|PackageHfstExceptions#class-streamcannotbewrittenexceptionhfstexception]]
 Throws: [[hfst.exceptions.StreamIsClosedException|PackageHfstExceptions#class-streamisclosedexceptionhfstexception]]
 
-See also: [[hfst.HfstOutputStream.write|]]
-See also: [[hfst.HfstTransducer.__init__|]]
+See also: [[HfstOutputStream.write|HfstOutputStream#write-self-transducer]]
+
 
 
 ---
