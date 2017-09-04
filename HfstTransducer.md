@@ -1,4 +1,3 @@
-
   * [[class HfstTransducer|HfstTransducer#class-hfsttransducer]]
     * [[Argument handling|HfstTransducer#argument-handling]]
     * [[Implementation types|HfstTransducer#implementation-types]]
@@ -207,7 +206,7 @@ Rename the transducer `name`.
 
   * `name` The name of the transducer.
 
-See also: #get_name
+See also: [[get_name|HfstTransducer#get_name-self]]
 
 
 ---
@@ -216,7 +215,7 @@ See also: #get_name
 
 Get the name of the transducer.
 
-See also: #set_name
+See also: [[set_name|HfstTransducer#set_name-self-name]]
 
 
 ---
@@ -624,7 +623,7 @@ Subtract transducer `another` from this transducer.
 ### minus (self, another)
 
 Alias for subtract.
-See also: hfst.HfstTransducer.subtract
+See also: [[subtract|HfstTransducer#subtract-self-another]]
 
 
 ---
@@ -632,7 +631,7 @@ See also: hfst.HfstTransducer.subtract
 ### conjunct (self, another)
 
 Alias for intersect.
-See also: hfst.HfstTransducer.intersect
+See also: [[intersect|HfstTransducer#intersect-self-another]]
 
 
 ---
@@ -828,7 +827,7 @@ An example:
         
 </nowiki>
 #
-See also: hfst.HfstTransducer.push_weights_to_end
+See also: [[push_weights_to_end|HfstTransducer#push_weights_to_end-self]]
 
 
 
@@ -856,7 +855,7 @@ An example:
         
 </nowiki>
 
-See also: hfst.HfstTransducer.push_weights_to_start
+See also: [[push_weights_to_start|HfstTransducer#push_weights_to_start-self]]
 
 
 
@@ -995,7 +994,7 @@ Get length of longest path of the transducer.
 
 ---
 
-### lookup(input, limit=-1)
+### lookup (self, input, limit=-1)
 
  Lookup or apply a single tokenized string `tok_input` and return a maximum of `limit` results.
 
@@ -1004,7 +1003,7 @@ Get length of longest path of the transducer.
 
 Todo: Handle flag diacritics as ordinary symbols instead of calling lookup_fd.
 
-See also: lookup_fd
+See also: [[lookup_fd|HfstTransducer#lookup_fd-self-input-limit---1]]
 
 Return: HfstOneLevelPaths pointer
 
@@ -1021,7 +1020,7 @@ Return: HfstOneLevelPaths pointer
 
 ---
 
-### lookup(tok, input, limit=-1)
+### lookup (self, tok, input, limit=-1)
  
  Lookup or apply a single string `input` and return a maximum of `limit` results. `tok` defined how `s` is tokenized.
 
@@ -1032,7 +1031,7 @@ Return: HfstOneLevelPaths pointer
     
 ---
 
-### lookup_fd(tok_input, limit = -1)
+### lookup_fd (self, tok_input, limit = -1)
  
 Lookup or apply a single string `tok_input` minding flag diacritics properly and return a maximum of `limit` results.
 
@@ -1051,7 +1050,7 @@ Precondition: The transducer must be of type [[HFST_OL_TYPE|ImplementationType]]
   * `tok_input`  A tuple of consecutive symbols (strings) to look up.
   * `limit`  (Currently ignored.) Number of strings to look up. -1 tries to look up all and may get stuck if infinitely ambiguous.
 
-See also: #is_lookup_infinitely_ambiguous
+See also: [[is_lookup_infinitely_ambiguous|HfstTransducer#is_lookup_infinitely_ambiguous-self]]
 Return: HfstOneLevelPaths pointer
 
 Todo: Do not ignore argument `limit`.
@@ -1059,7 +1058,7 @@ Todo: Do not ignore argument `limit`.
 
 ---
 
-### lookup_fd(input, limit = -1)
+### lookup_fd (self, input, limit = -1)
 
  Lookup or apply a single string `s` minding flag diacritics properly and return a maximum of `limit` results.
 
