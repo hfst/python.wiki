@@ -23,7 +23,7 @@ A stream for writing binary transducers.
     
 </nowiki>
 
- For more information on HFST transducer structure, see <a href="HeaderFormatAndConversions.html">this page</a>.
+ For more information on HFST transducer structure, see [[here|UsingHfstWithOpenfstFomaAndSfst]].
 
 ---
 
