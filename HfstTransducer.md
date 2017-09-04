@@ -962,7 +962,7 @@ An example:
 </nowiki>
 
 Throws: [[hfst.exceptions.TransducerIsCyclicException|PackageHfstExceptions#class-transduceriscyclicexceptionhfstexception]]
-See also: [[HfstTransducer.n_best]]
+See also: [[HfstTransducer.n_best|HfstTransducer#n_best-self-n]]
 Note: <a href="Symbols.html">Special symbols</a> are printed as such.
 Todo: a link to flag diacritics
 
