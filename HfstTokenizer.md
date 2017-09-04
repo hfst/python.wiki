@@ -38,6 +38,7 @@ Note: The tokenizer only tokenizes utf-8 strings.
  Special symbols are not included in the tokenizer
  unless added to it. TODO: should they ???
 
+See also: [[hfst.fst()|PackageHfst#fst-arg]]
 
 ---
 
