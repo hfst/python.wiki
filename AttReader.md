@@ -95,13 +95,3 @@ Needed for 'for ... in' statement.
 </nowiki>
 
 Throws: StopIteration
-
----
-
-### read_prolog_transducer (f)
-
-Read next transducer from prolog file pointed by _f_.
- 
-  * _f_ A python file.
-
-If the file contains several transducers, they must be separated by empty lines.
