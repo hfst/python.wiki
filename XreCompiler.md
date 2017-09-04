@@ -78,7 +78,7 @@ todo
 Compile a transducer defined by `xre`.
  May return a pointer to `empty` transducer on non-fatal error.
  A None pointer is returned on fatal error, if abort is not called.
-Return: An HfstTransducer pointer.
+Return: An [[HfstTransducer]] pointer.
 
 
 ---
@@ -125,5 +125,6 @@ Set the verbosity of the compiler.
 ### set_expand_definitions (self, v)
 
 Whether definitions are expanded.
-@arg v True or False
+
+  * `v` True or False
 
