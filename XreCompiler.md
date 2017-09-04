@@ -75,8 +75,8 @@ todo
 
 ### compile (self, xre)
 
-Compile a transducer defined by @a xre.
- May return a pointer to @e empty transducer on non-fatal error.
+Compile a transducer defined by `xre`.
+ May return a pointer to `empty` transducer on non-fatal error.
  A None pointer is returned on fatal error, if abort is not called.
 Return: An HfstTransducer pointer.
 
@@ -100,7 +100,8 @@ Whether `name` is a function definition.
 ### set_verbosity (self, v)
 
 Set the verbosity of the compiler.
-@arg v True or False
+
+  * `v`: True or False
 
 
 ---
@@ -108,7 +109,8 @@ Set the verbosity of the compiler.
 ### setOutputToConsole (self, v)
 
 (Windows-specific) Whether output is printed to console instead of standard output.
-@arg v True or False
+
+  * `v` True or False
 
 
 ---
