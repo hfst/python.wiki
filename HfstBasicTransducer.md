@@ -416,7 +416,7 @@ Create a transducer with one initial state that has state number zero and is not
 
 Create a transducer equivalent to `transducer`.
 
-  * `transducer` The transducer to be copied, #hfst.HfstBasicTransducer or #hfst.HfstTransducer.
+  * `transducer` The transducer to be copied (an [[HfstBasicTransducer]] or [[HfstTransducer]]).
 
  <nowiki>
     
