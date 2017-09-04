@@ -14,7 +14,8 @@
 
 A class for performing pattern matching.
 
-Probably the easiest way to perform pattern matching is with function [[hfst.compile_pmatch_expression|PackageHfst#compile_pmatch_expression-expr]].
+Probably the easiest way to perform pattern matching is with functions [[hfst.compile_pmatch_expression|PackageHfst#compile_pmatch_expression-expr]] and
+[[hfst.compile_pmatch_file|PackageHfst#compile_pmatch_file-filename]]
 
 
 ---
