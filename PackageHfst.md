@@ -480,7 +480,7 @@ Compile a pmatch expression into a tuple of transducers.
 
   * `expr` A string defining how pmatch is done.
 
-See also: [[hfst.compile_pmatch_file|HfstTransducer#compile_pmatch_file-filename]]
+See also: [[hfst.compile_pmatch_file|PackageHfst#compile_pmatch_file-filename]]
 
 ---
 
