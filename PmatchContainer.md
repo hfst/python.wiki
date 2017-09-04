@@ -27,8 +27,10 @@ Initialize a PmatchContainer. Is this needed?
 ### \_\_init\_\_ (self, defs)
 
 Create a PmatchContainer based on definitions `defs`.
-@arg defs A tuple of transducers in hfst.HFST_OLW_FORMAT defining how pmatch is done.
-See also: hfst.compile_pmatch_file
+
+  * `defs`: A tuple of transducers in [[HFST_OLW_TYPE|ImplementationType]] defining how pmatch is done.
+
+See also: [[hfst.compile_pmatch_expression|PackageHfst#compile_pmatch_expression-expr]]
 
 
 ---
