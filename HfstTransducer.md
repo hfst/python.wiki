@@ -1050,7 +1050,7 @@ Precondition: The transducer must be of type [[HFST_OL_TYPE|ImplementationType]]
   * `tok_input`  A tuple of consecutive symbols (strings) to look up.
   * `limit`  (Currently ignored.) Number of strings to look up. -1 tries to look up all and may get stuck if infinitely ambiguous.
 
-See also: [[is_lookup_infinitely_ambiguous|HfstTransducer#is_lookup_infinitely_ambiguous-self]]
+See also: [[is_lookup_infinitely_ambiguous|HfstTransducer#is_lookup_infinitely_ambiguous-self-tok_input]]
 Return: HfstOneLevelPaths pointer
 
 Todo: Do not ignore argument `limit`.
