@@ -479,7 +479,8 @@ Return: On success zero, else an integer other than zero.
 Compile a pmatch expression into a tuple of transducers.
 
   * `expr` A string defining how pmatch is done.
-See also: hfst.compile_pmatch_file
+
+See also: [[hfst.compile_pmatch_file|HfstTransducer#compile_pmatch_file-filename]]
 
 ---
 
