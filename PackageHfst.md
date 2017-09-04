@@ -493,6 +493,8 @@ Start interactive xfst compiler.
   * `quit_on_fail` Whether the compiler exits on any error, defaults to False.
   * `type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
 
+See also: command line tool (hfst-xfst)[https://github.com/hfst/hfst/wiki/HfstXfst]
+
 ---
 
 ### read_att_input ()
