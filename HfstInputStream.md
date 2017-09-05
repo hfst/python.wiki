@@ -35,6 +35,9 @@ An example:
 ### \_\_init\_\_ (self, filename=None)
 
  Create a stream for reading binary transducers.
+
+Parameters:
+
   * `filename` The name of the transducer file. If not given, standard input is used.
 
 Throws:
