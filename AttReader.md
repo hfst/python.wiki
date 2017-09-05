@@ -11,10 +11,11 @@
 
 A class for reading input in AT&T text format and converting it into transducer(s).
 
-The easiest way to create transducers from At&T files are probably functions
-[[hfst.read_att_input|PackageHfst#read_att_input-]]
-[[hfst.read_att_string|PackageHfst#read_att_string-att]] and
-[[hfst.read_att_transducer|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilon]].
+The easiest way to create transducers from At&T files are probably functions:
+
+  * [[hfst.read_att_input|PackageHfst#read_att_input-]]
+  * [[hfst.read_att_string|PackageHfst#read_att_string-att]] and
+  * [[hfst.read_att_transducer|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilon]].
 
 An example that reads AT&T input from file 'testfile.att' where epsilon is represented as `<eps>`
 and creates the corresponding transducers and prints them. If the input cannot be parsed, a message showing the
@@ -37,6 +38,8 @@ invalid line in AT&T input is printed and reading is stopped.
 ### \_\_init\_\_ (self, f, epsilonstr=EPSILON)
 
 Create an AttReader that reads input from file _f_ where the epsilon is represented as _epsilonstr_.
+
+Parameters:
 
   * _f_ A python file.
   * _epsilonstr_ How epsilon is represented in the file. By default, `@_EPSILON_SYMBOL_@` and `@0@` are both recognized.

@@ -120,6 +120,8 @@ i.e. there are input epsilon loops that are traversed with that input.
 
 Whether the transducer is infinitely ambiguous with input `str`.
 
+Parameters:
+
   * `str` The input.
 
 A transducer is infinitely ambiguous with a given input if the input yields infinitely many results, i.e. there are
@@ -129,6 +131,8 @@ input epsilon loops that are traversed with the input.
 ---
 
 ### lookup (self, input, **kwargs)
+
+Parameters:
 
   * `str` A list/tuple of strings to look up.
   * `kwargs` max_epsilon_loops=-1, max_weight=None, obey_flags=False
@@ -142,7 +146,8 @@ input epsilon loops that are traversed with the input.
 ### add_state (self)
 
 Add a new state to this transducer and return its number.
-  Return: The next (smallest) free state number.
+
+Return: The next (smallest) free state number.
 
 
 ---
@@ -151,10 +156,12 @@ Add a new state to this transducer and return its number.
 
 Add a state `s` to this graph.
 
+Parameters:
+
   * `state` The number of the state to be added.
 
-Return: `state
-`
+Return: `state`
+
  If the state already exists, it is not added again.
  All states with state number smaller than `s` are also
  added to the transducer if they did not exist before.
@@ -200,6 +207,8 @@ Explicitly add `symbol` to the alphabet of the graph.
 
 Note: Usually the user does not have to take care of the alphabet of a graph. This function can be useful in some special cases.
 
+Parameters:
+
   * `symbol` The string to be added.
 
 
@@ -211,6 +220,8 @@ Explicitly add `symbols` to the alphabet of the graph.
 
 Note: Usually the user does not have to take care of the alphabet of a graph. This function can be useful in some special cases.
 
+Parameters:
+
   * `symbols` A tuple of strings to be added.
 
 
@@ -219,6 +230,8 @@ Note: Usually the user does not have to take care of the alphabet of a graph. Th
 ### add_transition (self, state, transition, add_symbols_to_alphabet=True)
 
 Add a transition `transition` to state `state,` `add_symbols_to_alphabet` defines whether the transition symbols are added to the alphabet.
+
+Parameters:
 
   * `state` The number of the state where the transition is added. If it does not exist, it is created.
   * `transition` A hfst.HfstBasicTransition that is added to `state`.
@@ -234,6 +247,8 @@ See also: #remove_transition
 ### add_transition (self, source, target, input, output, weight=0)
 
 Add a transition from state `source` to state `target` with input symbol `input,` output symbol `output` and weight `weight`.
+
+Parameters:
 
   * `source` The number of the state where the transition is added. If it does not exist, it is created.
   * `target` The number of the state where the transition leads. If it does not exist, it is created. (?)
@@ -251,6 +266,8 @@ See also: #remove_transition
 ### remove_transition (self, s, transition, remove_symbols_from_alphabet=False)
 
 Remove all transitions equivalent to `transition` from state `s`.
+
+Parameters:
 
   * `s` The state which `transition` belongs to.
   * `transition` A transition which is compared with all transitions of state `state,` ignoring the weights. It a transition is equivalent to `transition,` it is removed from the transducer.
@@ -315,6 +332,11 @@ Disjunct this transducer with a one-path transducer defined by consecutive strin
 
 Precondition: This graph must be a trie where all weights are in final states, i.e. all transitions have a zero weight.
 
+Parameters:
+
+  * `stringpairpath`: The path to be added (a tuple of 2-tuples of strings)
+  * `weight`: The weight of the path to be added
+
  There is no way to test whether a graph is a trie, so the use
  of this function is probably limited to fast construction of a lexicon.
  Here is an example:
@@ -347,6 +369,8 @@ Return: A tuple of strings.
 ### get_final_weight (self, state)
 
 Get the final weight of state `state` in this transducer.
+
+Parameters:
 
   * `state` The number of the state. If it does not exist, a StateIsNotFinalException is thrown.
 
@@ -418,6 +442,8 @@ Create a transducer with one initial state that has state number zero and is not
 
 Create a transducer equivalent to `transducer`.
 
+Parameters:
+
   * `transducer` The transducer to be copied (an [[HfstBasicTransducer]] or [[HfstTransducer]]).
 
  <nowiki>
@@ -435,6 +461,11 @@ Create a transducer equivalent to `transducer`.
 
 Read a transducer from prolog file `f`. `linecount` is incremented as lines are read (is it in python?).
 
+Parameters:
+
+  * `file`: A Python file where transducers are read from.
+  * `linecount`: Is incremented as lines are read from file `f`.
+
 Return: A transducer constructed by reading from file `file`.
 
 This function is a static one.
@@ -446,6 +477,11 @@ This function is a static one.
 
 Write the transducer in prolog format to file `f.` Name the transducer `name`.
 
+Parameters:
+
+  * `f`: A python file where the transducer is written.
+  * `name`: The name of the transducer to be written.
+  * `write_weights`: Whether weights are written, defaults to True. 
 
 ---
 
