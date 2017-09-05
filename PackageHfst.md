@@ -61,7 +61,7 @@ Set the implementation type (SFST_TYPE, TROPICAL_OPENFST_TYPE, FOMA_TYPE) that i
 used by default by all operations that create transducers. The default value is
 TROPICAL_OPENFST_TYPE
 
-  * `impl` An hfst.ImplementationType.
+  * `impl` An [[hfst.ImplementationType|ImplementationType]].
 
 ---
 
@@ -69,7 +69,7 @@ TROPICAL_OPENFST_TYPE
 
 Get default transducer implementation type.
 
-If the default type is not set, it defaults to hfst.ImplementationType.TROPICAL_OPENFST_TYPE
+If the default type is not set, it defaults to [[TROPICAL_OPENFST_TYPE|ImplementationType]].
 
 ---
 
@@ -77,7 +77,7 @@ If the default type is not set, it defaults to hfst.ImplementationType.TROPICAL_
 
 Get a string representation of transducer implementation type `type`.
 
-  * `type` An hfst.ImplementationType.
+  * `type` An [[hfst.ImplementationType|ImplementationType]].
 
 ---
 
