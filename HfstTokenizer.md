@@ -131,9 +131,6 @@ Tokenize the string `input_string`.
         
 </nowiki>
 
-See also: 
-
-  * [[tokenize_one_level|HfstTransducer#tokenize_one_level-self-input_string]]
 
 Return: A tuple of string pairs.
 
@@ -153,9 +150,6 @@ Tokenize the string `input_string`.
         
 </nowiki>
 
-See also: 
-
-  * [[tokenize|HfstTransducer#tokenize-self-input_string-output_string]]
 
 Return: A tuple of strings.
 
