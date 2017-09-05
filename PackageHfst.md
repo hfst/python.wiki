@@ -20,7 +20,7 @@ List of contents of package hfst
 | [[class PmatchContainer|PmatchContainer]] | A class for performing pattern matching. |
 | [[class ImplementationType|ImplementationType]] | Back-end implementations. |
 | [[set_default_fst_type|PackageHfst#set_default_fst_type-impl]] | Set default transducer implementation type. |
-| [[get_default_fst_type|PackageHfst#get_default_fst_type]] | Get default transducer implementation type. |
+| [[get_default_fst_type|PackageHfst#get_default_fst_type-]] | Get default transducer implementation type. |
 | [[fst_type_to_string|PackageHfst#fst_type_to_string-type]] | Get a string representation of transducer implementation type. |
 | [[EPSILON|PackageHfst#epsilon_epsilon_symbol_]] | The string for epsilon symbol. |
 | [[UNKNOWN|PackageHfst#unknown_unknown_symbol_]] | The string for unknown symbol. |
