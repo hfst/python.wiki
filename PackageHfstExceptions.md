@@ -68,6 +68,8 @@ Flag diacritics encountered on one but not the other side of a transition.
 
 The input is not in valid prolog format.
 
+Thrown by: [[PrologReader.read(self)|PrologReader#read-self]]
+
 ---
 
 ### class StreamNotReadableException(HfstException)
@@ -108,9 +110,8 @@ An example:
 ### class EndOfStreamException(HfstException)
 The stream is at end.
 
-    Thrown by
-    hfst.HfstTransducer
-    hfst.HfstInputStream.__init__
+    Thrown by:
+
 
 
 
