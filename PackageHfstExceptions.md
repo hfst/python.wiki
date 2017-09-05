@@ -68,7 +68,9 @@ Flag diacritics encountered on one but not the other side of a transition.
 
 The input is not in valid prolog format.
 
-Thrown by: [[PrologReader.read(self)|PrologReader#read-self]]
+Thrown by: 
+
+  * [[PrologReader.read(self)|PrologReader#read-self]]
 
 ---
 
@@ -81,7 +83,10 @@ Stream cannot be read.
 ### class StreamCannotBeWrittenException(HfstException)
 
 Stream cannot be written.
-Thrown by [[HfstOutputStream.write(self, transducer)|HfstOutputStream#write-self-transducer]] and [[HfstTransducer.write_att(self, f, write_weights=True)|HfstTransducer#write_att-self-f-write_weightstrue]].
+Thrown by 
+
+  * [[HfstOutputStream.write(self, transducer)|HfstOutputStream#write-self-transducer]]
+  * [[HfstTransducer.write_att(self, f, write_weights=True)|HfstTransducer#write_att-self-f-write_weightstrue]].
 
 ---
 
@@ -89,7 +94,10 @@ Thrown by [[HfstOutputStream.write(self, transducer)|HfstOutputStream#write-self
 
 Stream is closed. 
 
-Thrown by [[HfstOutputStream.write(self, transducer)|HfstOutputStream#write-self-transducer]] and [[HfstTransducer.write_att(self, f, write_weights=True)|HfstTransducer#write_att-self-f-write_weightstrue]].
+Thrown by 
+
+  * [[HfstOutputStream.write(self, transducer)|HfstOutputStream#write-self-transducer]]
+  * [[HfstTransducer.write_att(self, f, write_weights=True)|HfstTransducer#write_att-self-f-write_weightstrue]].
 
 An example:
 
@@ -114,15 +122,17 @@ The stream is at end.
 
     Thrown by:
 
-
-
-
 ---
 
 ### class TransducerIsCyclicException(HfstException)
 Transducer is cyclic.
 
-    Thrown by hfst.HfstTransducer.extract_paths. An example
+  Thrown by 
+
+  * [[HfstTransducer.extract_paths(self, **kwargs)|HfstTransducer#extract_paths-self-kwargs]]
+
+An example
+
  <nowiki>
 
     transducer = hfst.regex('[a:b]*')
@@ -144,9 +154,9 @@ Transducer is cyclic.
 ### class NotTransducerStreamException(HfstException)
 The stream does not contain transducers.
 
-    Thrown by
-    hfst.HfstTransducer
-    hfst.HfstInputStream.__init__
+    Thrown by:
+
+  * [[HfstInputStream.__init__(self, filename=None)|HfstInputStream#__init__-self-filenamenone]]
 
     An example.
  <nowiki>
@@ -187,10 +197,6 @@ The stream is not in valid AT&T format.
     f.close()
 
 </nowiki>
-    thrown by
-    hfst.HfstTransducer.__init__
-
-
 
 
 ---
@@ -221,7 +227,9 @@ State is not final (and cannot have a final weight).
 You should use function hfst.HfstBasicTransducer.is_final_state if you are not sure whether a
 state is final.
 
-Thrown by hfst.HfstBasicTransducer get_final_weight.
+Thrown by:
+
+  * [[HfstBasicTransducer.get_final_weight(self, state)|HfstBasicTransducer#get_final_weight-self-state]].
 
 
 
@@ -249,8 +257,9 @@ Example:
         print('Transducers must be automata in cross product.')
 
 </nowiki>
+
     This exception is thrown by
-    hfst.HfstTransducer.cross_product
+    [[HfstTransducer.cross_product(self, another)|HfstTransducer#cross_product-self-another]]
     when either input transducer does not have equivalent input and
     output symbols in all its transitions.
 
@@ -281,8 +290,10 @@ The state number argument is not valid.
 ### class TransducerHeaderException(HfstException)
 Transducer has a malformed HFST header.
 
-Thrown by hfst.HfstTransducer.__init__ hfst.HfstInputStream
+Thrown by:
 
+  * [[HfstInputStream.__init__(self, filename=None)|HfstInputStream#__init__-self-filenamenone]]
+  * [[HfstInputStream.read(self)|HfstInputStream#read-self]]
 
 
 ---
@@ -293,8 +304,6 @@ An OpenFst transducer does not have an input symbol table.
     When converting from OpenFst to tropical or log HFST, the OpenFst transducer
     must have at least an input symbol table. If the output symbol table
     is missing, it is assumed to be equivalent to the input symbol table.
-
-    Thrown by hfst.HfstTransducer.__init__
 
 
 
