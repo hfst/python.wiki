@@ -38,7 +38,9 @@ Note: The tokenizer only tokenizes utf-8 strings.
  Special symbols are not included in the tokenizer
  unless added to it. TODO: should they ???
 
-See also: [[hfst.fst()|PackageHfst#fst-arg]]
+See also: 
+
+  * [[hfst.fst()|PackageHfst#fst-arg]]
 
 ---
 
@@ -129,7 +131,10 @@ Tokenize the string `input_string`.
         
 </nowiki>
 
-See also: [[tokenize_one_level|HfstTransducer#tokenize_one_level-self-input_string]]
+See also: 
+
+  * [[tokenize_one_level|HfstTransducer#tokenize_one_level-self-input_string]]
+
 Return: A tuple of string pairs.
 
 
@@ -148,7 +153,10 @@ Tokenize the string `input_string`.
         
 </nowiki>
 
-See also: [[tokenize|HfstTransducer#tokenize-self-input_string-output_string]]
+See also: 
+
+  * [[tokenize|HfstTransducer#tokenize-self-input_string-output_string]]
+
 Return: A tuple of strings.
 
 
@@ -234,5 +242,4 @@ If `input_string` is not valid utf-8, throw an IncorrectUtf8CodingException.
         
 </nowiki>
 
- This function is a static one.
 
