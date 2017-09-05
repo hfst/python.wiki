@@ -37,10 +37,12 @@ An example:
  Create a stream for reading binary transducers.
   * `filename` The name of the transducer file. If not given, standard input is used.
 
-Throws: [[hfst.exceptions.StreamNotReadableException|PackageHfstExceptions#class-streamnotreadableexceptionhfstexception]]
-Throws: [[hfst.exceptions.NotTransducerStreamException|PackageHfstExceptions#class-nottransducerstreamexceptionhfstexception]]
-Throws: [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
-Throws: [[hfst.exceptions.TransducerHeaderException|PackageHfstExceptions#class-transducerheaderexceptionhfstexception]]
+Throws:
+
+  * [[hfst.exceptions.StreamNotReadableException|PackageHfstExceptions#class-streamnotreadableexceptionhfstexception]]
+  * [[hfst.exceptions.NotTransducerStreamException|PackageHfstExceptions#class-nottransducerstreamexceptionhfstexception]]
+  * [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
+  * [[hfst.exceptions.TransducerHeaderException|PackageHfstExceptions#class-transducerheaderexceptionhfstexception]]
 
  <nowiki>
     
@@ -97,5 +99,7 @@ The type of the first transducer in the stream.
 
 Return next transducer.
 
-Throws: [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
+Throws: 
+
+  * [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
 
