@@ -49,7 +49,10 @@ Read next transducer.
 
 Read next transducer description in prolog format and return a corresponding transducer.
 
-Throws: [[hfst.exceptions.NotValidPrologFormatException|PackageHfstExceptions#class-notvalidprologformatexceptionhfstexception]], [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
+Throws:
+
+  * [[hfst.exceptions.NotValidPrologFormatException|PackageHfstExceptions#class-notvalidprologformatexceptionhfstexception]]
+  * [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
 
 
 ---
@@ -83,7 +86,9 @@ Needed for 'for ... in' statement.
         
 </nowiki>
 
-Throws: StopIteration
+Throws:
+
+  * StopIteration
 
 
 ---
@@ -101,4 +106,6 @@ Needed for 'for ... in' statement.
         
 </nowiki>
 
-Throws: StopIteration
+Throws:
+
+  * StopIteration

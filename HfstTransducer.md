@@ -702,8 +702,10 @@ An example:
         
 </nowiki>
 
-Throws: [[hfst.exceptions.StreamCannotBeWrittenException|PackageHfstExceptions#class-streamcannotbewrittenexceptionhfstexception]]
-Throws: [[hfst.exceptions.StreamIsClosedException|PackageHfstExceptions#class-streamisclosedexceptionhfstexception]]
+Throws:
+
+  * [[hfst.exceptions.StreamCannotBeWrittenException|PackageHfstExceptions#class-streamcannotbewrittenexceptionhfstexception]]
+  * [[hfst.exceptions.StreamIsClosedException|PackageHfstExceptions#class-streamisclosedexceptionhfstexception]]
 
 See also: [[HfstOutputStream.write|HfstOutputStream#write-self-transducer]]
 
@@ -960,7 +962,9 @@ An example:
         
 </nowiki>
 
-Throws: [[hfst.exceptions.TransducerIsCyclicException|PackageHfstExceptions#class-transduceriscyclicexceptionhfstexception]]
+Throws:
+
+  * [[hfst.exceptions.TransducerIsCyclicException|PackageHfstExceptions#class-transduceriscyclicexceptionhfstexception]]
 
 See also: [[HfstTransducer.n_best|HfstTransducer#n_best-self-n]]
 

@@ -95,7 +95,9 @@ a:b (unless this replacement is to be allowed everywhere in the context).
 Note that replace operations (unlike the two-level rules) have to be combined by composition
 rather than intersection.
 
-Throws: [[hfst.exceptions.ContextTransducersAreNotAutomataException|PackageHfstExceptions#class-contexttransducersarenotautomataexceptionhfstexceptions]]
+Throws:
+
+  * [[hfst.exceptions.ContextTransducersAreNotAutomataException|PackageHfstExceptions#class-contexttransducersarenotautomataexceptionhfstexceptions]]
 
 See also: <a href="ftp://ftp.ims.uni-stuttgart.de/pub/corpora/SFST/SFST-Manual.pdf">SFST manual</a>
 
@@ -195,7 +197,9 @@ restriction(contexts, mapping, alphabet)
 
  A transducer that allows any (substring) mapping defined by `mapping` only if it occurs in any of the contexts in `contexts.` Symbols outside of the matching substrings are mapped to any symbol allowed by `alphabet`.
 
-Throws: [[hfst.exceptions.EmptySetOfContextsException|PackageHfstExceptions#class-emptysetofcontextsexceptionhfstexceptions]]
+Throws:
+
+  * [[hfst.exceptions.EmptySetOfContextsException|PackageHfstExceptions#class-emptysetofcontextsexceptionhfstexceptions]]
 
 See also: <a href="ftp://ftp.ims.uni-stuttgart.de/pub/corpora/SFST/SFST-Manual.pdf">SFST manual</a>.
   * `contexts` A tuple of HfstTransducer pairs.
