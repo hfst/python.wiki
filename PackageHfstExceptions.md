@@ -87,7 +87,9 @@ Thrown by [[HfstOutputStream.write(self, transducer)|HfstOutputStream#write-self
 
 ### class StreamIsClosedException(HfstException)
 
-Stream is closed. Thrown by [[hfst.HfstTransducer.write_att]] and [[hfst.HfstOutputStream.write]]
+Stream is closed. 
+
+Thrown by [[HfstOutputStream.write(self, transducer)|HfstOutputStream#write-self-transducer]] and [[HfstTransducer.write_att(self, f, write_weights=True)|HfstTransducer#write_att-self-f-write_weightstrue]].
 
 An example:
 
