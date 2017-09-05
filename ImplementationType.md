@@ -2,7 +2,7 @@
 
 A class for back-end implementation types.
 
-Class members:
+### Class members:
 
 | Member | Explanation |
 | ---- | ----------- |
@@ -16,7 +16,7 @@ Class members:
 | `UNSPECIFIED_TYPE` | Type left unspecified. |
 | `ERROR_TYPE` | Type not recognised. This type might be returned by a function if an error occurs. |
 
-See also:
+### See also:
 
   * [[hfst.set_default_fst_type(impl)|PackageHfst#set_default_fst_type-impl]]
   * [[hfst.get_default_fst_type()|PackageHfst#get_default_fst_type-]]
