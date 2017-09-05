@@ -83,6 +83,7 @@ Stream cannot be read.
 ### class StreamCannotBeWrittenException(HfstException)
 
 Stream cannot be written.
+
 Thrown by 
 
   * [[HfstOutputStream.write(self, transducer)|HfstOutputStream#write-self-transducer]]
@@ -118,9 +119,10 @@ An example:
 ---
 
 ### class EndOfStreamException(HfstException)
+
 The stream is at end.
 
-    Thrown by:
+  Thrown by:
 
   * [[HfstInputStream.read(self)|HfstInputStream#read-self]]
 
@@ -156,7 +158,7 @@ An example
 ### class NotTransducerStreamException(HfstException)
 The stream does not contain transducers.
 
-    Thrown by:
+  Thrown by:
 
   * [[HfstInputStream.__init__(self, filename=None)|HfstInputStream#__init__-self-filenamenone]]
 
@@ -339,9 +341,10 @@ An example:
 ---
 
 ### class EmptySetOfContextsException(HfstException)
+
 The set of transducer pairs is empty.
 
-    Thrown by rule functions.
+  Thrown by rule functions.
 
 
 
