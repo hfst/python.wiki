@@ -470,7 +470,7 @@ Compile twolc file `inputfilename` and store the result to file `outputfilename`
   * `verbose` Whether compilation is performed in verbose mode, defaults to False.
   * `resolve_right_conflicts` Whether right arrow conflicts are resolved, defaults to True.
   * `resolve_left_conflicts` Whether left arrow conflicts are resolved, defaults to False.
-  * `type`` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
+  * `type` Implementation type of the compiler, defaults to hfst.get_default_fst_type().
 Return: On success zero, else an integer other than zero.
 
 ---
