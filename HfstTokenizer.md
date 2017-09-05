@@ -200,7 +200,7 @@ Tokenize `str` and skip all spaces.
         
 </nowiki>
 
- Note that skip symbols and multicharacter symbols defined with #add_skip_symbol and #add_multichar_symbol
+ Note that skip symbols and multicharacter symbols defined with [[add_skip_symbol|HfstTokenizer#add_skip_symbol-self-symbol]] and [[add_multichar_symbol|HfstTokenizer#add_multichar_symbol-self-symbol]]
  have no effect when #tokenize_space_separated is called.
 
 Return: A tuple of strings.
