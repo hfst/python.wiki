@@ -122,6 +122,8 @@ The stream is at end.
 
     Thrown by:
 
+  * [[HfstInputStream.read(self)|HfstInputStream#read-self]]
+
 ---
 
 ### class TransducerIsCyclicException(HfstException)
