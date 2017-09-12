@@ -70,7 +70,7 @@ Flag diacritics encountered on one but not the other side of a transition.
 
 Thrown by:
 
-  * [[HfstTransducer.compose(self, another, harmonize=True)|HfstTransducer#compose-self-another-harmonizetrue]]
+  * [[HfstTransducer.compose(self, another)|HfstTransducer#compose-self-another]]
 
 ---
 
