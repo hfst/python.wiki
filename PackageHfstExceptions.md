@@ -81,8 +81,8 @@ The input is not in valid prolog format.
 Thrown by: 
 
   * [[PrologReader.read(self)|PrologReader#read-self]]
-  * [[hfst.read_prolog_transducer|PackageHfst#read_prolog_transducer-f]]
-  * [[hfst.read_prolog_transducer|PackageHfst#read_prolog_transducer-f-linecount0]]
+  * [[hfst.read_prolog_transducer(f)|PackageHfst#read_prolog_transducer-f]]
+  * [[hfst.read_prolog_transducer(f, linecount=0)|PackageHfst#read_prolog_transducer-f-linecount0]]
 
 ---
 
