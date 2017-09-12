@@ -42,13 +42,19 @@ Base class for HfstExceptions. Holds its own name and the file and line number w
 
 ### class HfstTransducerTypeMismatchException(HfstException)
 
-Two or more HfstTransducers are not of the same type. Same as HfstTransducerTypeMismatchException ???
+Two or more HfstTransducers are not of the same type.
+
+Thrown by:
+
+  * E.g. [[HfstTransducer.concatenate(self, another)|HfstTransducer#concatenate-self-another]] and other binary operator functions
 
 ---
 
 ### class ImplementationTypeNotAvailableException(HfstException)
 
 The library required by the implementation type requested is not linked to HFST.
+
+Thrown by all functions that require an [[ImplementationType|ImplementationType]] parameter, if the implementation is not available (for the function in question).
 
 ---
 
@@ -62,6 +68,10 @@ Function has not been implemented (yet).
 
 Flag diacritics encountered on one but not the other side of a transition.
 
+Thrown by:
+
+  * [[HfstTransducer.compose(self, another, harmonize=True)|HfstTransducer#compose-self-another-harmonizetrue]]
+
 ---
 
 ### class NotValidPrologFormatException(HfstException)
@@ -71,12 +81,16 @@ The input is not in valid prolog format.
 Thrown by: 
 
   * [[PrologReader.read(self)|PrologReader#read-self]]
+  * [[hfst.read_prolog_transducer|PackageHfst#read_prolog_transducer-f]]
+  * [[hfst.read_prolog_transducer|PackageHfst#read_prolog_transducer-f-linecount0]]
 
 ---
 
 ### class StreamNotReadableException(HfstException)
 
 Stream cannot be read.
+
+Thrown by: ...
 
 ---
 
@@ -208,6 +222,7 @@ The stream is not in valid AT&T format.
 ### class NotValidLexcFormatException(HfstException)
 The input is not in valid LexC format.
 
+Thrown by: ...
 
 ---
 
@@ -241,9 +256,11 @@ Thrown by:
 
 ### class ContextTransducersAreNotAutomataException(HfstException)
 Transducers given as rule context are not automata.
-See also: hfst.HfstTransducer.is_automaton()
+See also: [[HfstTransducer.is_automaton(self)|HfstTransducer#is_automaton-self]]
 
+Thrown by:
 
+  * two_level_if_and_only_if(context, mappings, alphabet)
 
 ---
 
@@ -268,7 +285,6 @@ Example:
     output symbols in all its transitions.
 
 
-
 ---
 
 ### class StateIndexOutOfBoundsException(HfstException)
@@ -287,7 +303,14 @@ The state number argument is not valid.
 
 </nowiki>
 
+See also: [[HfstBasicTransducer.is_final_state(self, state)|HfstBasicTransducer#is_final_state-self-state]]
 
+Thrown by:
+
+  * [[HfstBasicTransducer.get_final_weight(self, state)|HfstBasicTransducer#get_final_weight-self-state]]
+  * [[HfstBasicTransducer.set_final_weight(self, state)|HfstBasicTransducer#set_final_weight-self-state]]
+
+Todo: Return None instead of throwing an error?
 
 ---
 
