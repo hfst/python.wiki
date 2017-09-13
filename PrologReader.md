@@ -38,6 +38,8 @@ invalid line in prolog input is printed and reading is stopped.
 
 Create a PrologReader that reads input from file `f`.
 
+#### Parameters:
+
   * `f` A python file.
 
 
@@ -49,7 +51,7 @@ Read next transducer.
 
 Read next transducer description in prolog format and return a corresponding transducer.
 
-Throws:
+#### Throws:
 
   * [[hfst.exceptions.NotValidPrologFormatException|PackageHfstExceptions#class-notvalidprologformatexceptionhfstexception]]
   * [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
@@ -86,7 +88,7 @@ Needed for 'for ... in' statement.
         
 </nowiki>
 
-Throws:
+#### Throws:
 
   * StopIteration
 
@@ -106,6 +108,6 @@ Needed for 'for ... in' statement.
         
 </nowiki>
 
-Throws:
+#### Throws:
 
   * StopIteration
