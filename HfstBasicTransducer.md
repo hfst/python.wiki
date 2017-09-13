@@ -120,7 +120,7 @@ i.e. there are input epsilon loops that are traversed with that input.
 
 Whether the transducer is infinitely ambiguous with input `str`.
 
-Parameters:
+#### Parameters:
 
   * `str` The input.
 
@@ -132,7 +132,7 @@ input epsilon loops that are traversed with the input.
 
 ### lookup (self, input, **kwargs)
 
-Parameters:
+#### Parameters:
 
   * `str` A list/tuple of strings to look up.
   * `kwargs` max_epsilon_loops=-1, max_weight=None, obey_flags=False
@@ -147,7 +147,9 @@ Parameters:
 
 Add a new state to this transducer and return its number.
 
-Return: The next (smallest) free state number.
+#### Returns: 
+
+The next (smallest) free state number.
 
 
 ---
@@ -156,11 +158,13 @@ Return: The next (smallest) free state number.
 
 Add a state `s` to this graph.
 
-Parameters:
+#### Parameters:
 
   * `state` The number of the state to be added.
 
-Return: `state`
+#### Returns: 
+
+The state `state`.
 
  If the state already exists, it is not added again.
  All states with state number smaller than `s` are also
@@ -172,9 +176,12 @@ Return: `state`
 ### states (self)
 
 The states of the transducer
-Return: A tuple of state numbers.
 
-An example:
+#### Returns: 
+
+A tuple of state numbers.
+
+#### Examples:
 
  <nowiki>
     
@@ -194,9 +201,13 @@ An example:
 
 The states and transitions of the transducer.
 
-Return: A tuple of tuples of HfstBasicTransitions.
+#### Returns: 
 
-See also: hfst.HfstBasicTransducer.__enumerate__
+A tuple of tuples of HfstBasicTransitions.
+
+#### See also: 
+
+  * hfst.HfstBasicTransducer.__enumerate__
 
 
 ---
