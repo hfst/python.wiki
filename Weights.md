@@ -117,11 +117,7 @@ If weights are encoded, the algorithm produces the result
 
 where weights have effectively been ignored during determinization and determinization has only been applied to the parts of the transducer that do not have weights.
 
-You can set weight encoding on in [[hfst-xfst|HfstXfst]] with
-
-`set encode-weights ON`
-
-and in [[hfst-regexp2fst|HfstRegexp2Fst]], [[hfst-determinize|HfstDeterminize]] and [[hfst-minimize|HfstMinimize]] with option `--encode-weights`.
+You can set weight encoding on with (TODO).
 
 ### Projection
 
@@ -178,12 +174,11 @@ transducer will minimize in a couple of seconds, but adding more states will con
 Epsilon cycles with negative weights are relatively rare, but can e.g. occur when creating rules and taking projection
 on the false side.
 
-### Nbest
+### N best paths
 
-[[hfst-fst2strings|HfstFst2Strings]] has the option `--n-best=N` which does not work
-if the transducer has loops with negative weights.
+[[HfstTransducer.n_best(self, n)|HfstTransducer#n_best-self-n]] does not work if the transducer has loops with negative weights.
 
 ### Equivalence
 
-[[hfst-compare|HfstCompare]] works poorly with weighted transducers due to precision issues.
+[[HfstTransducer.compare(self, another)|HfstTransducer#compare-self-another]] works poorly with weighted transducers due to precision issues.
 
