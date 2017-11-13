@@ -6,50 +6,50 @@ List of contents of package hfst
 
 | Item | Description |
 | ------------- | ----------- |
-| [[class AttReader|AttReader]] | A class for reading input in AT&T text format and converting it into transducer(s). |
-| [[class PrologReader|Prologreader]] | A class for reading input in prolog text format and converting it into transducer(s). |
-| [[class HfstBasicTransducer|HfstBasicTransducer]] | A simple transducer class with tropical weights. |
-| [[class HfstBasicTransition|HfstBasicTransition]] | A transition class that consists of a target state, input and output symbols and a a tropical weight. |
-| [[class HfstTransducer|HfstTransducer]] | A synchronous finite-state transducer. |
-| [[class HfstInputStream|HfstInputStream]] | A stream for reading HFST binary transducers. |
-| [[class HfstOutputStream|HfstOutputStream]] | A stream for writing HFST binary transducers. |
-| [[class MultiCharSymbolTrie|MultiCharSymboltrie]] | ??? |
-| [[class HfstTokenizer|HfstTokenizer]] | A tokenizer for creating transducers from UTF-8 strings. |
-| [[class LexcCompiler|LexcCompiler]] | A compiler holding information contained in lexc style lexicons. |
-| [[class XreCompiler|XreCompiler]] | A regular expression compiler. |
-| [[class PmatchContainer|PmatchContainer]] | A class for performing pattern matching. |
-| [[class ImplementationType|ImplementationType]] | Back-end implementations. |
-| [[set_default_fst_type|PackageHfst#set_default_fst_type-impl]] | Set default transducer implementation type. |
-| [[get_default_fst_type|PackageHfst#get_default_fst_type-]] | Get default transducer implementation type. |
-| [[fst_type_to_string|PackageHfst#fst_type_to_string-type]] | Get a string representation of transducer implementation type. |
-| [[EPSILON|PackageHfst#epsilon_epsilon_symbol_]] | The string for epsilon symbol. |
-| [[UNKNOWN|PackageHfst#unknown_unknown_symbol_]] | The string for unknown symbol. |
-| [[IDENTITY|PackageHfst#identity_identity_symbol_]] | The string for identity symbol. |
-| [[fst|PackageHfst#fst-arg]] | Get a transducer that recognizes one or more paths. |
-| [[fst_to_fsa|PackageHfst#fst_to_fsa-fst-separator]] | Get an automaton representation of a tranducer. | 
-| [[fsa_to_fst|PackageHfst#fst_to_fst-fsa-separator]] | Get a transducer representation of an automaton. |
-| [[tokenized_fst|PackageHfst#tokenized_fst-arg-weight0]] | Get a transducer that recognizes the concatenation of symbols or symbol pairs. |
-| [[empty_fst|PackageHfst#empty_fst]] | Get an empty transducer. |
+| [[class AttReader\|AttReader]] | A class for reading input in AT&T text format and converting it into transducer(s). |
+| [[class PrologReader\|Prologreader]] | A class for reading input in prolog text format and converting it into transducer(s). |
+| [[class HfstBasicTransducer\|HfstBasicTransducer]] | A simple transducer class with tropical weights. |
+| [[class HfstBasicTransition\|HfstBasicTransition]] | A transition class that consists of a target state, input and output symbols and a a tropical weight. |
+| [[class HfstTransducer\|HfstTransducer]] | A synchronous finite-state transducer. |
+| [[class HfstInputStream\|HfstInputStream]] | A stream for reading HFST binary transducers. |
+| [[class HfstOutputStream\|HfstOutputStream]] | A stream for writing HFST binary transducers. |
+| [[class MultiCharSymbolTrie\|MultiCharSymboltrie]] | ??? |
+| [[class HfstTokenizer\|HfstTokenizer]] | A tokenizer for creating transducers from UTF-8 strings. |
+| [[class LexcCompiler\|LexcCompiler]] | A compiler holding information contained in lexc style lexicons. |
+| [[class XreCompiler\|XreCompiler]] | A regular expression compiler. |
+| [[class PmatchContainer\|PmatchContainer]] | A class for performing pattern matching. |
+| [[class ImplementationType\|ImplementationType]] | Back-end implementations. |
+| [[set_default_fst_type\|PackageHfst#set_default_fst_type-impl]] | Set default transducer implementation type. |
+| [[get_default_fst_type\|PackageHfst#get_default_fst_type-]] | Get default transducer implementation type. |
+| [[fst_type_to_string\|PackageHfst#fst_type_to_string-type]] | Get a string representation of transducer implementation type. |
+| [[EPSILON\|PackageHfst#epsilon_epsilon_symbol_]] | The string for epsilon symbol. |
+| [[UNKNOWN\|PackageHfst#unknown_unknown_symbol_]] | The string for unknown symbol. |
+| [[IDENTITY\|PackageHfst#identity_identity_symbol_]] | The string for identity symbol. |
+| [[fst\|PackageHfst#fst-arg]] | Get a transducer that recognizes one or more paths. |
+| [[fst_to_fsa\|PackageHfst#fst_to_fsa-fst-separator]] | Get an automaton representation of a tranducer. | 
+| [[fsa_to_fst\|PackageHfst#fst_to_fst-fsa-separator]] | Get a transducer representation of an automaton. |
+| [[tokenized_fst\|PackageHfst#tokenized_fst-arg-weight0]] | Get a transducer that recognizes the concatenation of symbols or symbol pairs. |
+| [[empty_fst\|PackageHfst#empty_fst]] | Get an empty transducer. |
 | [[epsilon_fst|PackageHfst#epsilon_fst-weight0]] | Get an epsilon transducer. |
-| [[regex|PackageHfst#regex-regexp-kwargs]] | Get a transducer as defined by regular expression. |
-| [[compile_sfst_file|PackageHfst#compile_sfst_file-filename-kwargs]] | Compile sfst file into a transducer. |
-| [[compile_lexc_file|PackageHfst#compile_lexc_file-filename-kwargs]] | Compile lexc file into a transducer. |
-| [[compile_xfst_file|PackageHfst#compile_xfst_file-filename-kwargs]] | Compile (is 'run' a better term?) xfst file. |
-| [[compile_pmatch_file|PackageHfst#compile_pmatch_file-filename]] | Compile pmatch expressions as defined in `file` and return a tuple of transducers. |
-| [[compile_twolc_file|PackageHfst#compile_twolc_file-inputfilename-outputfilename-kwargs]] | Compile twolc file and store the result to file. |
-| [[compile_pmatch_expression|PackageHfst#compile_pmatch_expression-expr]] | Compile a pmatch expression into a tuple of transducers. |
-| [[start_xfst|PackageHfst#start_xfst-kwargs]] | Start interactive xfst compiler. |
-| [[read_att_input|PackageHfst#read_att_input-]] | Read AT&T input from the user and return a transducer. |
-| [[read_att_string|PackageHfst#read_att_string-att]] | Read a multiline AT&T string and return a transducer. |
-| [[read_att_transducer|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilons]] | Read next transducer from file in AT&T format. |
-| [[read_prolog_transducer|PackageHfst#read_prolog_transducer-f]] | Read next transducer from file in prolog format. | 
-| [[read_prolog_transducer|PackageHfst#read_prolog_transducer-f-linecount0]] | Read next transducer from file in prolog format keeping track of lines. | 
-| [[concatenate|PackageHfst#concatenate-transducers]] | Return a concatenation of transducers. |
-| [[disjunct|PackageHfst#disjunct-transducers]] | Return a union of transducers. |
-| [[intersect|PackageHfst#intersect-transducers]] | Return an intersection of transducers. |
-| [[compose|PackageHfst#compose-transducers]] | Return a composition of transducers. |
-| [[cross_product|PackageHfst#cross_product-transducers]] | Return a cross product of transducers. |
-| [[is_diacritic|PackageHfst#is_diacritic-symbol]] | Whether a symbol is flag diacritic. |
+| [[regex\|PackageHfst#regex-regexp-kwargs]] | Get a transducer as defined by regular expression. |
+| [[compile_sfst_file\|PackageHfst#compile_sfst_file-filename-kwargs]] | Compile sfst file into a transducer. |
+| [[compile_lexc_file\|PackageHfst#compile_lexc_file-filename-kwargs]] | Compile lexc file into a transducer. |
+| [[compile_xfst_file\|PackageHfst#compile_xfst_file-filename-kwargs]] | Compile (is 'run' a better term?) xfst file. |
+| [[compile_pmatch_file\|PackageHfst#compile_pmatch_file-filename]] | Compile pmatch expressions as defined in `file` and return a tuple of transducers. |
+| [[compile_twolc_file\|PackageHfst#compile_twolc_file-inputfilename-outputfilename-kwargs]] | Compile twolc file and store the result to file. |
+| [[compile_pmatch_expression\|PackageHfst#compile_pmatch_expression-expr]] | Compile a pmatch expression into a tuple of transducers. |
+| [[start_xfst\|PackageHfst#start_xfst-kwargs]] | Start interactive xfst compiler. |
+| [[read_att_input\|PackageHfst#read_att_input-]] | Read AT&T input from the user and return a transducer. |
+| [[read_att_string\|PackageHfst#read_att_string-att]] | Read a multiline AT&T string and return a transducer. |
+| [[read_att_transducer\|PackageHfst#read_att_transducer-f-epsilonstrhfstepsilons]] | Read next transducer from file in AT&T format. |
+| [[read_prolog_transducer\|PackageHfst#read_prolog_transducer-f]] | Read next transducer from file in prolog format. | 
+| [[read_prolog_transducer\|PackageHfst#read_prolog_transducer-f-linecount0]] | Read next transducer from file in prolog format keeping track of lines. | 
+| [[concatenate\|PackageHfst#concatenate-transducers]] | Return a concatenation of transducers. |
+| [[disjunct\|PackageHfst#disjunct-transducers]] | Return a union of transducers. |
+| [[intersect\|PackageHfst#intersect-transducers]] | Return an intersection of transducers. |
+| [[compose\|PackageHfst#compose-transducers]] | Return a composition of transducers. |
+| [[cross_product\|PackageHfst#cross_product-transducers]] | Return a cross product of transducers. |
+| [[is_diacritic\|PackageHfst#is_diacritic-symbol]] | Whether a symbol is flag diacritic. |
 
 ---
 
