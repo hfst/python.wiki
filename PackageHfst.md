@@ -30,7 +30,7 @@ List of contents of package hfst
 | [[fsa_to_fst\|PackageHfst#fst_to_fst-fsa-separator]] | Get a transducer representation of an automaton. |
 | [[tokenized_fst\|PackageHfst#tokenized_fst-arg-weight0]] | Get a transducer that recognizes the concatenation of symbols or symbol pairs. |
 | [[empty_fst\|PackageHfst#empty_fst]] | Get an empty transducer. |
-| [[epsilon_fst|PackageHfst#epsilon_fst-weight0]] | Get an epsilon transducer. |
+| [[epsilon_fst\|PackageHfst#epsilon_fst-weight0]] | Get an epsilon transducer. |
 | [[regex\|PackageHfst#regex-regexp-kwargs]] | Get a transducer as defined by regular expression. |
 | [[compile_sfst_file\|PackageHfst#compile_sfst_file-filename-kwargs]] | Compile sfst file into a transducer. |
 | [[compile_lexc_file\|PackageHfst#compile_lexc_file-filename-kwargs]] | Compile lexc file into a transducer. |
