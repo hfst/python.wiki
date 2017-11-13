@@ -56,7 +56,7 @@ yields a transducer equivalent to `a:b::0`, not `a:b::2.5`.
 
 ### Rules
 
-Weights are not yet fully defined for all rule types. See [[hfst-xfst|HfstXfst]] for examples of using weights in rules.
+Weights are not yet fully defined for all rule types. See command line tool [[hfst-xfst|https://github.com/hfst/hfst/wiki/HfstXfst]] for examples of using weights in rules.
 
 ### Containment
 
