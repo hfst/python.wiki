@@ -33,7 +33,7 @@ These strings are used when referring to those symbols in individual transitions
     
 </nowiki>
 
-or reading and printing transitions in AT&T format:
+or [[reading|PackageHfst#read_att_input-]] and [[printing|HfstTransducer#write_att-self-f-write_weightstrue]] transitions in AT&T format:
 
  <nowiki>
     
