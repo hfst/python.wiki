@@ -73,7 +73,7 @@ Note that unknowns and identities are expanded with the symbols that the express
     
 </nowiki>
 
-In lookup, the epsilon is printed as empty string and unknowns and identities as those symbols that they are matched with:
+In [[lookup|HfstTransducer#lookup-self-input-kwargs]], the epsilon is printed as empty string and unknowns and identities as those symbols that they are matched with:
 
  <nowiki>
     
@@ -83,7 +83,7 @@ In lookup, the epsilon is printed as empty string and unknowns and identities as
     
 </nowiki>
 
-In extract_paths, epsilon, unknown and identity are printed as such:
+In [[extract_paths|HfstTransducer#extract_paths-self-kwargs]], epsilon, unknown and identity are printed as such:
 
  <nowiki>
     
