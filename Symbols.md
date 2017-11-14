@@ -18,8 +18,8 @@ There is also a class of special symbols, called flag diacritics. They are of fo
     
 </nowiki>
 
-The internal string representation for epsilon is `@_EPSILON_SYMBOL_@` (hfst.EPSILON),
-for unknown `@_UNKNOWN_SYMBOL_@` (hfst.UNKNOWN) and for identity `@_IDENTITY_SYMBOL_@` (hfst.IDENTITY).
+The internal string representation for epsilon is `@_EPSILON_SYMBOL_@` ([[hfst.EPSILON|PackageHfst#epsilon_epsilon_symbol_]]),
+for unknown `@_UNKNOWN_SYMBOL_@` ([[hfst.UNKNOWN|PackageHfst#unknown_unknown_symbol_]]) and for identity `@_IDENTITY_SYMBOL_@` ([[hfst.IDENTITY|PackageHfst#identity_identity_symbol_]]).
 These strings are used when referring to those symbols in individual transitions, e.g.
 
  <nowiki>
