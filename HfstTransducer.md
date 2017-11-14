@@ -63,7 +63,7 @@
     * [[push_weights_to_end (self)|HfstTransducer#push_weights_to_end-self]]
     * [[substitute (self, s, S=None, **kwargs)|HfstTransducer#substitute-self-s-snone-kwargs]]
     * [[lookup_optimize (self)|HfstTransducer#lookup_optimize-self]]
-    * [[lookup(self, input, **kwargs)|HfstTransducer#lookupself-input-kwargs]]
+    * [[lookup(self, input, **kwargs)|HfstTransducer#lookup-self-input-kwargs]]
     * [[remove_optimization (self)|HfstTransducer#remove_optimization-self]]
     * [[extract_paths (self, **kwargs)|HfstTransducer#extract_paths-self-kwargs]]
     * [[extract_shortest_paths (self)|HfstTransducer#extract_shortest_paths-self]]
@@ -889,7 +889,7 @@ Optimize the transducer for lookup.
 
 ---
 
-### lookup(self, input, kwargs)
+### lookup (self, input, kwargs)
 
 Lookup string `input`.
   * `input` The input. A string or a pre-tokenized tuple of symbols (i.e. a tuple of strings).
