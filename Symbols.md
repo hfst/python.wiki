@@ -67,9 +67,9 @@ Note that unknowns and identities are expanded with the symbols that the express
 
  <nowiki>
     
-    hfst.regex('?')          # equal to [?]
-    hfst.regex('? foo')      # equal to [[?|foo] foo]
-    hfst.regex('? foo bar:?')# equal to [[?|foo|bar] foo [bar:?|bar:bar|bar:foo]]
+    hfst.regex('?')           # equal to [?]
+    hfst.regex('? foo')       # equal to [[?|foo] foo]
+    hfst.regex('? foo bar:?') # equal to [[?|foo|bar] foo [bar:?|bar:bar|bar:foo]]
     
 </nowiki>
 
