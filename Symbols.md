@@ -1,6 +1,6 @@
 # Symbols in HFST
 
-A transducer maps strings into strings.Strings are tokenized (i.e. divided) into symbols. Each transition
+A transducer maps strings into strings. Strings are tokenized (i.e. divided) into symbols. Each transition
 in a transducer has an input and output symbol. If the input symbol of a transition
 matches a symbol of an input string, it is consumed and an output symbol equal to the output symbol
 of the transition is produced.
