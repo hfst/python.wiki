@@ -33,7 +33,7 @@ These strings are used when referring to those symbols in individual transitions
     
 </nowiki>
 
-or [[reading|PackageHfst#read_att_input-]] and [[printing|HfstTransducer#write_att-self-f-write_weightstrue]] transitions in AT&T format:
+or [[reading|PackageHfst#read_att_input-]] and [[printing|HfstTransducer#write_att-self-f-write_weightstrue]] transitions in AT&T format (also for prolog format):
 
  <nowiki>
     
@@ -44,6 +44,8 @@ or [[reading|PackageHfst#read_att_input-]] and [[printing|HfstTransducer#write_a
 </nowiki>
 
 There is also a shorter string for epsilon in AT&T format, `@0@`.
+
+For hfst.regex, hfst.xfst, hfst.lexc:
 
 The syntax of regular expressions follows the Xerox formalism,
 where the following symbols are used instead: `0` for epsilon, and `?` for unknown and identity.
@@ -73,7 +75,7 @@ Note that unknowns and identities are expanded with the symbols that the express
     
 </nowiki>
 
-In [[lookup|HfstTransducer#lookup-self-input-kwargs]], the epsilon is printed as empty string and unknowns and identities as those symbols that they are matched with:
+In [[lookup|HfstTransducer#lookup-self-input-kwargs]], the epsilon is printed as empty string and unknowns and identities as those symbols that they are matched with (todo: for OL format, unknowns on output side are not expanded):
 
  <nowiki>
     
@@ -95,3 +97,6 @@ In [[extract_paths|HfstTransducer#extract_paths-self-kwargs]], epsilon, unknown 
     
 </nowiki>
 
+In hfst.fst() and hfst.fsa(), unknowns and identities possible, but not expanded and must be pre-tokenised (this is true for all special and multi character symbols?).
+
+In hfst.xfst no unknowns or identities, not part of SFST formalism.
