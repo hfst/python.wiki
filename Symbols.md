@@ -100,7 +100,7 @@ In [[extract_paths|HfstTransducer#extract_paths-self-kwargs]], epsilon, unknown 
     
 </nowiki>
 
-In lookup, flag diacritics
+In lookup, flag diacritics (TODO)
 
 <nowiki>
     
