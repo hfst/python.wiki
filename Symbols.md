@@ -124,7 +124,7 @@ When extracting paths, flag diacritics are by default _obeyed_ and _not_ _printe
 
 ## Converting strings into transducers
 
-Use [[hfst.tokenized_fst|PackageHfst#tokenized_fst-arg-weight0]]:
+Use [[hfst.tokenized_fst|PackageHfst#tokenized_fst-arg-weight0]] if you need special or other multicharacter symbols:
 
 <nowiki>
     
