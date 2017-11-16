@@ -76,7 +76,7 @@ Note that unknowns and identities are expanded with the symbols that the express
 
 Also note that flag diacritics contain @ so they must be escaped with quotes if used in regular expressions, e.g. `"@U.FOO.ON@"`.
 
-## 
+## Lookup and string extraction
 
 In [[lookup|HfstTransducer#lookup-self-input-kwargs]], the epsilon is printed as empty string and unknowns and identities as those symbols that they are matched with (todo: for OL format, unknowns on output side are not expanded):
 
@@ -100,6 +100,10 @@ In [[extract_paths|HfstTransducer#extract_paths-self-kwargs]], epsilon, unknown 
     
 </nowiki>
 
-In hfst.fst() and hfst.fsa(), unknowns and identities possible, but not expanded and must be pre-tokenised (this is true for all special and multi character symbols?).
+## Converting strings into transducers
 
-In hfst.xfst no unknowns or identities, not part of SFST formalism.
+In hfst.fst() and hfst.fsa(), unknowns and identities possible, but not expanded and must be pre-tokenised (this is true for all special and multi character symbols).
+
+## Other functions
+
+In [[hfst.compile_sfst_file|PackageHfst#compile_sfst_file-filename-kwargs]], unknowns and identities cannot be used as they are not part of the SFST formalism. Also, the symbol for epsilon is `<>` and agreement variables must be used instead of flag diacritics.
