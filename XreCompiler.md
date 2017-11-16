@@ -1,7 +1,7 @@
 
   * [[class XreCompiler|XreCompiler#class-xrecompiler]]
-    * [[__init__ (self)|XreCompiler#__init__-self]]
-    * [[__init__ (self, impl)|XreCompiler#__init__-self-impl]]
+    * [[\_\_init\_\_ (self)|XreCompiler#\_\_init\_\_-self]]
+    * [[\_\_init\_\_ (self, impl)|XreCompiler#\_\_init\_\_-self-impl]]
     * [[define_xre (self, name, xre)|XreCompiler#define_xre-self-name-xre]]
     * [[define_transducer (self, name, transducer)|XreCompiler#define_transducer-self-name-transducer]]
     * [[define_list (self, name, symbol_list)|XreCompiler#define_list-self-name-symbol_list]]
