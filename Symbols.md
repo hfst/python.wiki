@@ -124,7 +124,18 @@ When extracting paths, flag diacritics are by default _obeyed_ and _not_ _printe
 
 ## Converting strings into transducers
 
-In hfst.fst() and hfst.fsa(), unknowns and identities possible, but not expanded and must be pre-tokenised (this is true for all special and multi character symbols).
+Use [[hfst.tokenized_fst|PackageHfst#tokenized_fst-arg-weight0]]:
+
+<nowiki>
+    
+    >>> tr = hfst.tokenized_fst(('@U.FOO.ON@',('foo','bar'),'@U.FOO.ON@'))
+    >>> print(tr)
+    0       1       @U.FOO.ON@      @U.FOO.ON@      0
+    1       2       foo     bar     0
+    2       3       @U.FOO.ON@      @U.FOO.ON@      0
+    3       0
+    
+</nowiki>
 
 ## Other functions
 
