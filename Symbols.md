@@ -32,7 +32,7 @@ These strings are used when referring to those symbols in individual transitions
     
 </nowiki>
 
-or [[reading|PackageHfst#read_att_input-]] and [[printing|HfstTransducer#write_att-self-f-write_weightstrue]] transitions in AT&T format (also for prolog format):
+or [[reading|PackageHfst#read_att_input-]] and [[printing|HfstTransducer#write_att-self-f-write_weightstrue]] transitions in AT&T format (also in prolog format):
 
  <nowiki>
     
