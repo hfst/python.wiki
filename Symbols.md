@@ -74,7 +74,7 @@ Note that unknowns and identities are expanded with the symbols that the express
     
 </nowiki>
 
-Also note that flag diacritics contain @ so they must be escaped with quotes if used in regular expressions, e.g. `"@U.FOO.ON@"`.
+Also note that flag diacritics contain `@` so they must be escaped with quotes if used in regular expressions, e.g. `"@U.FOO.ON@"`.
 
 ## Lookup and string extraction
 
@@ -97,6 +97,28 @@ In [[extract_paths|HfstTransducer#extract_paths-self-kwargs]], epsilon, unknown 
     {'foobar@_IDENTITY_SYMBOL_@': [('@_EPSILON_SYMBOL_@@_UNKNOWN_SYMBOL_@@_IDENTITY_SYMBOL_@', 0.0), ('@_EPSILON_SYMBOL_@bar@_IDENTITY_SYMBOL_@', 0.0), ('@_EPSILON_SYMBOL_@foo@_IDENTITY_SYMBOL_@', 0.0)],
      'foobarfoo': [('@_EPSILON_SYMBOL_@@_UNKNOWN_SYMBOL_@foo', 0.0), ('@_EPSILON_SYMBOL_@barfoo', 0.0), ('@_EPSILON_SYMBOL_@foofoo', 0.0)],
      'foobarbar': [('@_EPSILON_SYMBOL_@@_UNKNOWN_SYMBOL_@bar', 0.0), ('@_EPSILON_SYMBOL_@barbar', 0.0), ('@_EPSILON_SYMBOL_@foobar', 0.0)]}
+    
+</nowiki>
+
+In lookup, flag diacritics
+
+<nowiki>
+    
+    >>> regexp_pass = hfst.regex('"@U.FOO.ON@" foo:bar "@U.FOO.ON@"')
+    >>> regexp_fail = hfst.regex('"@U.FOO.ON@" foo:bar "@U.FOO.OFF@"')
+    
+</nowiki>
+
+When extracting paths, flag diacritics are by default _obeyed_ and _not_ _printed_:
+
+<nowiki>
+    
+    >>> regexp_pass = hfst.regex('"@U.FOO.ON@" foo:bar "@U.FOO.ON@"')
+    >>> regexp_fail = hfst.regex('"@U.FOO.ON@" foo:bar "@U.FOO.OFF@"')
+    >>> print(regexp_pass.extract_paths())
+    {'foo': [('bar', 0.0)]}
+    >>> print(regexp_fail.extract_paths())
+    {}
     
 </nowiki>
 
