@@ -1,6 +1,6 @@
 
   * [[class HfstTokenizer|HfstTokenizer#class-hfsttokenizer]]
-    * [[__init__ (self)|HfstTokenizer#__init__-self]]
+    * [[\_\_init\_\_ (self)|HfstTokenizer#\_\_init\_\_-self]]
     * [[add_skip_symbol (self, symbol):|HfstTokenizer#add_skip_symbol-self-symbol]]
     * [[add_multichar_symbol (self, symbol)|HfstTokenizer#add_multichar_symbol-self-symbol]]
     * [[tokenize (self, input_string)|HfstTokenizer#tokenize-self-input_string]]
