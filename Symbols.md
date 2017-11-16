@@ -17,8 +17,8 @@ Various functions differ in the way they handle special symbols, both in semanti
 
 ## Creating transitions from scratch and converting between AT&T and binary formats
 
-The internal string representation for epsilon is `@_EPSILON_SYMBOL_@` ([[hfst.EPSILON|PackageHfst#epsilon_epsilon_symbol_]]),
-for unknown `@_UNKNOWN_SYMBOL_@` ([[hfst.UNKNOWN|PackageHfst#unknown_unknown_symbol_]]) and for identity `@_IDENTITY_SYMBOL_@` ([[hfst.IDENTITY|PackageHfst#identity_identity_symbol_]]).
+The internal string representation for epsilon is `@_EPSILON_SYMBOL_@` ,
+for unknown `@_UNKNOWN_SYMBOL_@`  and for identity `@_IDENTITY_SYMBOL_@`.
 These strings are used when referring to those symbols in individual transitions, e.g.
 
  <nowiki>
