@@ -5,18 +5,17 @@ in a transducer has an input and output symbol. If the input symbol of a transit
 matches a symbol of an input string, it is consumed and an output symbol equal to the output symbol
 of the transition is produced.
 
-There are some special symbols: the epsilon, unknown and identity.
+There are some special symbols: the _epsilon_, _unknown_ and _identity_.
 Epsilon on input side consumes no symbol, epsilon on output side produces no symbol.
 The unknown on input side matches any symbol, the unknown on output side produces any symbol.
 If unknown is on both sides of a transition, it matches any symbol and produces any symbol other than the one that was matched on the input side.
 The identity matches any symbol and produces the same symbol. It must always occur on both sides of a transition.
-There is also a class of special symbols, called flag diacritics. They are of form
+There is also a class of special symbols, called flag diacritics. They are of form `@[PNDRCU][.][A-Z]+([.][A-Z]+)?@`.
 
- <nowiki>
-    
-    @[PNDRCU][.][A-Z]+([.][A-Z]+)?@
-    
-</nowiki>
+Various functions differ in the way they handle special symbols, both in semantics and outward appearance.
+
+
+## Creating transitions from scratch and converting between AT&T and binary formats
 
 The internal string representation for epsilon is `@_EPSILON_SYMBOL_@` ([[hfst.EPSILON|PackageHfst#epsilon_epsilon_symbol_]]),
 for unknown `@_UNKNOWN_SYMBOL_@` ([[hfst.UNKNOWN|PackageHfst#unknown_unknown_symbol_]]) and for identity `@_IDENTITY_SYMBOL_@` ([[hfst.IDENTITY|PackageHfst#identity_identity_symbol_]]).
@@ -45,9 +44,9 @@ or [[reading|PackageHfst#read_att_input-]] and [[printing|HfstTransducer#write_a
 
 There is also a shorter string for epsilon in AT&T format, `@0@`.
 
-For hfst.regex, hfst.xfst, hfst.lexc:
+## Regular expressions
 
-The syntax of regular expressions follows the Xerox formalism,
+The syntax of regular expressions ([[hfst.regex|PackageHfst#regex-regexp-kwargs]], [[hfst.compile_lexc_file|PackageHfst#compile_lexc_file-filename-kwargs]], [[hfst.compile_xfst_file|PackageHfst#compile_xfst_file-filename-kwargs]]) follows the Xerox formalism,
 where the following symbols are used instead: `0` for epsilon, and `?` for unknown and identity.
 On either side of a transition, `?` means the unknown. As a single symbol, `?` means identity-to-identity transition.
 On both sides of a transition `?` means the combination of unknown-to-unknown AND identity-to-identity transitions.
@@ -74,6 +73,10 @@ Note that unknowns and identities are expanded with the symbols that the express
     hfst.regex('? foo bar:?') # equal to [[?|foo|bar] foo [bar:?|bar:bar|bar:foo]]
     
 </nowiki>
+
+Also note that flag diacritics contain @ so they must be escaped with quotes if used in regular expressions, e.g. `"@U.FOO.ON@"`.
+
+## 
 
 In [[lookup|HfstTransducer#lookup-self-input-kwargs]], the epsilon is printed as empty string and unknowns and identities as those symbols that they are matched with (todo: for OL format, unknowns on output side are not expanded):
 
