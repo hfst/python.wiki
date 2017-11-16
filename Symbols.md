@@ -15,7 +15,7 @@ There is also a class of special symbols, called flag diacritics. They are of fo
 Various functions differ in the way they handle special symbols, both in semantics and outward appearance.
 
 
-## Creating transitions from scratch and converting between AT&T and binary formats
+## Creating transitions and converting between AT&T and binary formats
 
 The internal string representation for epsilon is `@_EPSILON_SYMBOL_@`,
 for unknown `@_UNKNOWN_SYMBOL_@`  and for identity `@_IDENTITY_SYMBOL_@`.
