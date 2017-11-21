@@ -1,3 +1,3 @@
 # Developer pages
 
-(TODO)
+See https://github.com/hfst/test-hfstpy/wiki/DeveloperPages
