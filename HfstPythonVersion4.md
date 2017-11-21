@@ -16,6 +16,10 @@ A more coherent way of handling and special characters (epsilon, unknown, ident
 
 Also, default for handling flag diacritics varies among the python API functions as well as between python API and command line tools.
 
+## Keyword argument names and default values
+
+They currently differ between HFST command line tools (options) and python API. Should they be the same?
+
 ## Version numbering scheme
 
 
