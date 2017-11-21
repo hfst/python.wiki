@@ -1,3 +1,3 @@
 # Developer pages
 
-See https://github.com/hfst/test-hfstpy/wiki/DeveloperPages
+See [HFST command line tools developer pages](https://github.com/hfst/hfst/wiki/DeveloperPages)
