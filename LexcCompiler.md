@@ -1,8 +1,8 @@
 
   * [[class LexcCompiler|LexcCompiler#class-lexccompiler]]
-    * [[__init__ (self)|LexcCompiler#__init__-self]]
-    * [[__init__ (self, impl)|LexcCompiler#__init__-self-impl]]
-    * [[__init__ (self, impl, withFlags)|LexcCompiler#__init__-self-impl-withflags]]
+    * [[\_\_init\_\_ (self)|LexcCompiler#\_\_init\_\_-self]]
+    * [[\_\_init\_\_ (self, impl)|LexcCompiler#\_\_init\_\_-self-impl]]
+    * [[\_\_init\_\_ (self, impl, withFlags)|LexcCompiler#\_\_init\_\_-self-impl-withflags]]
     * [[parse (infile)|LexcCompiler#parse-infile]]
     * [[parse (filename)|LexcCompiler#parse-filename]]
     * [[setVerbosity (verbose)|LexcCompiler#setverbosity-verbose]]
