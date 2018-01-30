@@ -1,6 +1,3 @@
-This is a preliminary version of a wiki for documenting HFST python interface.
-Currently the documentation is hosted at our [Github web pages](https://hfst.github.io/python/index.html).
-
 # HFST python interface
 
 HFST - The Helsinki Finite-State Transducer technology is intended for creating and manipulating weighted or unweighted synchronic transducers implementing regular relations.
@@ -46,5 +43,5 @@ Download
 
 Links
 
-  * Documentation for releases [3.12.2](https://hfst.github.io/python/next_release/index.html) (upcoming)</a>, [3.12.1](https://hfst.github.io/python/3.12.1/index.html), [3.12.0](https://hfst.github.io/python/3.12.0/index.html) and [3.11.0](https://hfst.github.io/python/3.11.0/index.html)
+  * Documentation for old releases [3.12.1](https://hfst.github.io/python/3.12.1/index.html), [3.12.0](https://hfst.github.io/python/3.12.0/index.html) and [3.11.0](https://hfst.github.io/python/3.11.0/index.html)
   * Documentation for [HFST command line tools](https://github.com/hfst/hfst/wiki)
