@@ -452,7 +452,7 @@ we can run:
  <nowiki>
     
     defs = hfst.compile_pmatch_file('streets.txt')
-    const = hfst.PmatchContainer(defs)
+    cont = hfst.PmatchContainer(defs)
     assert cont.match("Je marche seul dans l'avenue des Ternes.") == "Je marche seul dans l'<FrenchStreetName>avenue des Ternes</FrenchStreetName>."
     
 </nowiki>
