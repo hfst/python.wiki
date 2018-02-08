@@ -33,7 +33,48 @@ Create a PmatchContainer based on definitions `defs`.
 
   * `defs`: A tuple of transducers in [[HFST_OLW_TYPE|ImplementationType]] defining how pmatch is done.
 
-See also: [[hfst.compile_pmatch_expression|PackageHfst#compile_pmatch_expression-expr]]
+An example:
+
+If we have a file named `streets.txt` that contains:
+
+ <nowiki>
+    
+    define CapWord UppercaseAlpha Alpha* ;
+    define StreetWordFr [{avenue} | {boulevard} | {rue}] ;
+    define DeFr [ [{de} | {du} | {des} | {de la}] Whitespace ] | [{d'} | {l'}] ;
+    define StreetFr StreetWordFr (Whitespace DeFr) CapWord+ ;
+    regex StreetFr EndTag(FrenchStreetName) ;
+    
+</nowiki>
+
+and which has been earlier compiled and stored in file `streets.pmatch.hfst.ol`:
+
+ <nowiki>
+    
+    defs = hfst.compile_pmatch_file('streets.txt')
+    ostr = hfst.HfstOutputStream(filename='streets.pmatch.hfst.ol', type=hfst.ImplementationType.HFST_OLW_TYPE)
+    for tr in defs:
+        ostr.write(tr)
+    ostr.close()
+    
+</nowiki>
+
+we can read the pmatch definitions from file and perform string matching with:
+
+ <nowiki>
+    
+    istr = hfst.HfstInputStream('streets.pmatch.hfst.ol')
+    defs = []
+    while(not istr.is_eof()):
+        defs.append(istr.read())
+    istr.close()
+    cont = hfst.PmatchContainer(defs)
+    assert cont.match("Je marche seul dans l'avenue des Ternes.") == "Je marche seul dans l'<FrenchStreetName>avenue des Ternes</FrenchStreetName>."
+    
+</nowiki>
+
+See also: [[hfst.compile_pmatch_file|PackageHfst#compile_pmatch_file-filename]],
+ [[hfst.compile_pmatch_expression|PackageHfst#compile_pmatch_expression-expr]]
 
 
 ---
