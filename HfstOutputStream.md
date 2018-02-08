@@ -1,6 +1,6 @@
 
   * [[class HfstOutputStream|HfstOutputStream#class-hfstoutputstream]]
-    * [[__init__ (self, **kwargs)|HfstOutputStream#__init__-self-kwargs]]
+    * [[\_\_init\_\_ (self, **kwargs)|HfstOutputStream#\_\_init\_\_-self-kwargs]]
     * [[flush (self)|HfstOutputStream#flush-self]]
     * [[write (self, transducer)|HfstOutputStream#write-self-transducer]]
     * [[close (self)|HfstOutputStream#close-self]]

@@ -5,7 +5,7 @@
     TODO: documentation ???
     class MultiCharSymbolTrie:
     TODO: documentation
-    __init__(self):
+    \_\_init\_\_(self):
     
     TODO: documentation
       * `string` const char *

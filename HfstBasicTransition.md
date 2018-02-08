@@ -1,6 +1,6 @@
 
   * [[class HfstBasicTransition|HfstBasicTransition#class-hfstbasictransition]]
-    * [[__init__ (self, state, input, output, weight)|HfstBasicTransition#__init__-self-state-input-output-weight]]
+    * [[\_\_init\_\_ (self, state, input, output, weight)|HfstBasicTransition#\_\_init\_\_-self-state-input-output-weight]]
     * [[get_input_symbol (self)|HfstBasicTransition#get_input_symbol-self]]
     * [[get_output_symbol (self)|HfstBasicTransition#get_output_symbol-self]]
     * [[get_target_state (self)|HfstBasicTransition#get_target_state-self]]

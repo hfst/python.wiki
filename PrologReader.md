@@ -1,5 +1,5 @@
   * [[class PrologReader|PrologReader#class-prologreader]]
-    * [[__init__ (self, f)|PrologReader#init-self-f]]
+    * [[\_\_init\_\_ (self, f)|PrologReader#init-self-f]]
     * [[read (self)|PrologReader#read-self]]
     * [[iter (self)|PrologReader#iter-self]]
     * [[next (self)|PrologReader#next-self]]
@@ -34,7 +34,7 @@ invalid line in prolog input is printed and reading is stopped.
 
 ---
 
-### __init__ (self, f)
+### \_\_init\_\_ (self, f)
 
 Create a PrologReader that reads input from file `f`.
 

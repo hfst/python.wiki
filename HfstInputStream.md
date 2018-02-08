@@ -1,6 +1,6 @@
 
   * [[class HfstInputStream|HfstInputStream#class-hfstinputstream]]
-    * [[__init__ (self, filename=None)|HfstInputStream#__init__-self-filenamenone]]
+    * [[\_\_init\_\_ (self, filename=None)|HfstInputStream#\_\_init\_\_-self-filenamenone]]
     * [[close (self)|HfstInputStream#close-self]]
     * [[is_eof (self)|HfstInputStream#is_eof-self]]
     * [[is_bad (self)|HfstInputStream#is_bad-self]]

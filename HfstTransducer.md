@@ -651,7 +651,7 @@ Convert the transducer into an equivalent transducer in format `type`.
  or [[HFST_OLW_TYPE|ImplementationType]] transducer cannot be converted to any other type.
 
 Note: For conversion between HfstBasicTransducer and HfstTransducer,
- see [[HfstTransducer.__init__|HfstTransducer#__init__-self-another]] and [[HfstBasicTransducer.__init__|HfstBasicTransducer#__init__-transducer]].
+ see [[HfstTransducer.\_\_init\_\_|HfstTransducer#\_\_init\_\_-self-another]] and [[HfstBasicTransducer.__init__|HfstBasicTransducer#__init__-transducer]].
 
 
 ---

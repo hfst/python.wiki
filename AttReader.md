@@ -1,5 +1,5 @@
   * [[class AttReader|AttReader#class-attreader]]
-    * [[__init__ (self, f, epsilonstr=EPSILON)|AttReader#__init__-self-f-epsilonstrepsilon]]
+    * [[\_\_init\_\_ (self, f, epsilonstr=EPSILON)|AttReader#\_\_init\_\_-self-f-epsilonstrepsilon]]
     * [[read (self)|AttReader#read-self]]
     * [[next (self)|AttReader#next-self]]
     * [[__iter__ (self)|AttReader#__iter__-self]]

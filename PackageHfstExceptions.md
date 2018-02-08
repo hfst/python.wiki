@@ -174,7 +174,7 @@ The stream does not contain transducers.
 
   Thrown by:
 
-  * [[HfstInputStream.__init__(self, filename=None)|HfstInputStream#__init__-self-filenamenone]]
+  * [[HfstInputStream.\_\_init\_\_(self, filename=None)|HfstInputStream#\_\_init\_\_-self-filenamenone]]
 
     An example.
  <nowiki>
@@ -319,7 +319,7 @@ Transducer has a malformed HFST header.
 
 Thrown by:
 
-  * [[HfstInputStream.__init__(self, filename=None)|HfstInputStream#__init__-self-filenamenone]]
+  * [[HfstInputStream.\_\_init\_\_(self, filename=None)|HfstInputStream#\_\_init\_\_-self-filenamenone]]
   * [[HfstInputStream.read(self)|HfstInputStream#read-self]]
 
 
@@ -397,7 +397,7 @@ Transducer has wrong type.
     initialized, probably due to a bug in the HFST library. Alternatively
     the default constructor of HfstTransducer has been called at some point.
 
-    See also: hfst.HfstTransducer.__init__
+    See also: hfst.HfstTransducer.\_\_init\_\_
 
 
 
