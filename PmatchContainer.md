@@ -1,7 +1,7 @@
 
   * [[class PmatchContainer|PmatchContainer#class-pmatchcontainer]]
-    * [[__init__ (self)|PmatchContainer#__init__-self]]
-    * [[__init__ (self, defs)|PmatchContainer#__init__-self-defs]]
+    * [[\_\_init\_\_ (self)|PmatchContainer#\_\_init\_\_-self]]
+    * [[\_\_init\_\_ (self, defs)|PmatchContainer#\_\_init\_\_-self-defs]]
     * [[match (self, input, time_cutoff = 0)|PmatchContainer#match-self-input-time_cutoff--0]]
     * [[get_profiling_info (self)|PmatchContainer#get_profiling_info-self]]
     * [[set_verbose (self, b)|PmatchContainer#set_verbose-self-b]]
