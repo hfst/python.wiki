@@ -70,7 +70,7 @@ Set the weight of the transition to `weight`.
 
 ---
 
-### __str__ (self)
+### \_\_str\_\_ (self)
 
 A string representation of the transition.
 

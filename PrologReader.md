@@ -3,7 +3,7 @@
     * [[read (self)|PrologReader#read-self]]
     * [[iter (self)|PrologReader#iter-self]]
     * [[next (self)|PrologReader#next-self]]
-    * [[__next__ (self)|PrologReader#__next__-self]]
+    * [[\_\_next\_\_ (self)|PrologReader#\_\_next\_\_-self]]
 
 ---
 
@@ -59,7 +59,7 @@ Read next transducer description in prolog format and return a corresponding tra
 
 ---
 
-### __iter__ (self)
+### \_\_iter\_\_ (self)
 
 An iterator to the reader.
 

@@ -207,7 +207,7 @@ A tuple of tuples of HfstBasicTransitions.
 
 #### See also: 
 
-  * hfst.HfstBasicTransducer.__enumerate__
+  * hfst.HfstBasicTransducer.\_\_enumerate\_\_
 
 
 ---
@@ -672,7 +672,7 @@ Examples:
 
 ---
 
-### __enumerate__ (self)
+### \_\_enumerate\_\_ (self)
 
 Return an enumeration of the states and transitions of the transducer.
 
@@ -690,7 +690,7 @@ Return an enumeration of the states and transitions of the transducer.
 
 ---
 
-### __str__ (self)
+### \_\_str\_\_ (self)
 
 Return a string representation of the transducer.
 

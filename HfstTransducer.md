@@ -221,7 +221,7 @@ See also: [[set_name|HfstTransducer#set_name-self-name]]
 
 ---
 
-### __str__ (self)
+### \_\_str\_\_ (self)
 
 An AT&T representation of the transducer.
 
@@ -651,7 +651,7 @@ Convert the transducer into an equivalent transducer in format `type`.
  or [[HFST_OLW_TYPE|ImplementationType]] transducer cannot be converted to any other type.
 
 Note: For conversion between HfstBasicTransducer and HfstTransducer,
- see [[HfstTransducer.\_\_init\_\_|HfstTransducer#\_\_init\_\_-self-another]] and [[HfstBasicTransducer.__init__|HfstBasicTransducer#__init__-transducer]].
+ see [[HfstTransducer.\_\_init\_\_|HfstTransducer#\_\_init\_\_-self-another]] and [[HfstBasicTransducer.\_\_init\_\_|HfstBasicTransducer#\_\_init\_\_-transducer]].
 
 
 ---

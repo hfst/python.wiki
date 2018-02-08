@@ -2,8 +2,8 @@
     * [[\_\_init\_\_ (self, f, epsilonstr=EPSILON)|AttReader#\_\_init\_\_-self-f-epsilonstrepsilon]]
     * [[read (self)|AttReader#read-self]]
     * [[next (self)|AttReader#next-self]]
-    * [[__iter__ (self)|AttReader#__iter__-self]]
-    * [[__next__ (self)|AttReader#__next__-self]]
+    * [[\_\_iter\_\_ (self)|AttReader#\_\_iter\_\_-self]]
+    * [[\_\_next\_\_ (self)|AttReader#\_\_next\_\_-self]]
     * [[read_prolog_transducer (f)|AttReader#read_prolog_transducer-f]]
 ---
 
