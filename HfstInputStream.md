@@ -106,3 +106,11 @@ Throws:
 
   * [[hfst.exceptions.EndOfStreamException|PackageHfstExceptions#class-endofstreamexceptionhfstexception]]
 
+---
+
+### read_all(self)
+
+Return all transducers in stream.
+
+Returns: A list of transducers.
+
