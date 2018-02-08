@@ -457,6 +457,8 @@ we can run:
     
 </nowiki>
 
+See also: [[hfst.PmatchContainer.match|PmatchContainer#match-self-input-time_cutoff--0]], [[hfst.PmatchContainer.\_\_init\_\_|PmatchContainer#\_\_init\_\_-self-defs]]
+
 ---
 
 ### compile_twolc_file (inputfilename, outputfilename, **kwargs)
