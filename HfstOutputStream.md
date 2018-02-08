@@ -68,11 +68,12 @@ Flush the stream.
 
 ---
 
-### write (self, transducer)
+### write (self, transducers)
 
- Write the transducer `transducer` in binary format to the stream.
+ Write one or more `transducers` in binary format to the stream.
+  * `transducers`: An HfstTransducer or an iterable object of several HfstTransducers.
 
- All transducers must have the same type as the stream, else a TransducerTypeMismatchException is thrown.
+ All transducers that are written to the stream must have the same type as the stream, else a TransducerTypeMismatchException is thrown.
 
 Throws:
 
