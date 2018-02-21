@@ -157,3 +157,24 @@ In [[hfst.compile_sfst_file|PackageHfst#compile_sfst_file-filename-kwargs]], unk
 
 In [[hfst.substitute|HfstBasicTransducer#substitute-self-s-snone-kwargs]], all special symbols are supported. For epsilon, unknown and identity, the internal representations (`@_EPSILON_SYMBOL_@` etc.) are recognized. The function just performs a simple symbol substitution without considering any semantics.
 
+## Tokenization
+
+In regular expressions:
+
+<nowiki>
+    
+    f o o  # three consecutive transitions with symbols 'f', 'o' and 'o' 
+    {foo}  # the same as above
+    foo    # one transition with symbol 'foo'
+    
+</nowiki>
+
+In lookup, the input is tokenized using longest matching but using only symbols that occur on the input side of the transducer.
+
+**Example 1:** we are looking up the string _foo_ in transducer `[foo:bar] | [?:B ?:A ?:R]`. The string is first tokenized as one symbol {'foo'} because such a multicharacter symbol is used on the input side of the transducer. The lookup itself will then match input side of expression `[foo:bar]` and produce the output _bar_. (If the input had been tokenized as {'f','o','o'}, the result would have been _BAR_. However, multicharacter symbols take a higher precedence - that is why they are used in the first place.) On the other hand, the input _foofoofoo_ will produce the output _BAR_ because it will be tokenized as {'foo','foo','foo'} and match input side of expression `[?:B ?:A ?:R]`.
+
+**Example 2:** we are looking up the string _foo_ in transducer `[f:0 o:0 o:foo]`. The string is first tokenized as {'f','o','o'} because they are the only symbols that occur on the *input* side of the transducer. The lookup itself will then match the whole expression and produce the output _foo_. (If the input had been tokenized as one symbol {'foo'}, it would not have matched the expression - both Xerox's xfst and hfst-xfst consider that this would not be the correct interpretation).
+
+**Example 3:** we are looking up the string _foo_ in transducer `[foo:bar]|[f:B o:A o:R]`. The string is first tokenized as one symbol {'foo'} which will match the input side of expression `[foo:bar]` and produce the output _bar_. The part `[f:B o:A o:R]` is basically redundant in this expression from the point of view of lookup.  
+
+
