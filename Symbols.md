@@ -58,13 +58,13 @@ If unknown-to-unknown transition is needed, it can be given as the subtraction `
 
  <nowiki>
     
-    hfst.regex('0:foo')   # epsilon to "foo"
-    hfst.regex('foo:0')   # "foo" to epsilon
-    hfst.regex('?:foo')   # any symbol (including "foo") to "foo"
-    hfst.regex('foo:?')   # "foo" to any symbol (including "foo")
-    hfst.regex('?:?')     # any symbol to any symbol
-    hfst.regex('?')       # any symbol to the same symbol
-    hfst.regex('?:? - ?') # any symbol to any other symbol
+    hfst.regex('0:foo')    # epsilon to "foo"
+    hfst.regex('foo:0')    # "foo" to epsilon
+    hfst.regex('?:foo')    # any symbol (including "foo") to "foo"
+    hfst.regex('foo:?')    # "foo" to any symbol (including "foo")
+    hfst.regex('?:?')      # any symbol to any symbol
+    hfst.regex('?')        # any symbol to the same symbol
+    hfst.regex('?:? - ?')  # any symbol to any other symbol
     
 </nowiki>
 
@@ -72,9 +72,9 @@ Note that unknowns and identities are expanded with the symbols that the express
 
  <nowiki>
     
-    hfst.regex('?')           # equal to [?]
-    hfst.regex('? foo')       # equal to [[?|foo] foo]
-    hfst.regex('? foo bar:?') # equal to [[?|foo|bar] foo [bar:?|bar:bar|bar:foo]]
+    hfst.regex('?')            # same as [?]
+    hfst.regex('? foo')        # same as [[?|foo] foo]
+    hfst.regex('? foo bar:?')  # same as [[?|foo|bar] foo [bar:?|bar:bar|bar:foo]]
     
 </nowiki>
 
@@ -82,9 +82,9 @@ However, remember that unknowns and identities are not expanded with epsilons an
 
  <nowiki>
     
-    hfst.regex('?')                # equal to [?]
-    hfst.regex('? "@U.FOO.ON@"')   # equal to [? "@U.FOO.ON@"]
-    hfst.regex('?:foo 0:bar')      # equal to [[?:foo|foo:foo|bar:foo] 0:bar]
+    hfst.regex('?')               # same as [?]
+    hfst.regex('? "@U.FOO.ON@"')  # same as [? "@U.FOO.ON@"]
+    hfst.regex('?:foo 0:bar')     # same as [[?:foo|foo:foo|bar:foo] 0:bar]
     
 </nowiki>
 
