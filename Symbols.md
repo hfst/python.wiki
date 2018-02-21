@@ -5,12 +5,14 @@ in a transducer has an input and output symbol. If the input symbol of a transit
 matches a symbol of an input string, it is consumed and an output symbol equal to the output symbol
 of the transition is produced.
 
-There are some special symbols: the _epsilon_, _unknown_ and _identity_.
-Epsilon on input side consumes no symbol, epsilon on output side produces no symbol.
-The unknown on input side matches any symbol, the unknown on output side produces any symbol.
-If unknown is on both sides of a transition, it matches any symbol and produces any symbol other than the one that was matched on the input side.
-The identity matches any symbol and produces the same symbol. It must always occur on both sides of a transition.
-There is also a class of special symbols, called flag diacritics. They are of form `@[PNDRCU][.][A-Z]+([.][A-Z]+)?@`.
+There are some special symbols, including the _epsilon_, _unknown_ and _identity_.
+There is also a class of special symbols, called _flag_ _diacritics_. They are of form
+`@[PNDRCU][.][A-Z]+([.][A-Z]+)?@`.
+
+The epsilon consumes or produces _no_ _symbol_. The unknown and the identity consume or produce _any_ _symbol_, excluding the epsilon and flag diacritics.
+
+An epsilon on input side consumes no symbol, an epsilon on output side produces no symbol.
+An unknown on input side matches any symbol, an unknown on output side produces any symbol. If an unknown is on both sides of a transition, it matches any symbol and produces any symbol _other_ _than_ the one that was matched on the input side. An identity matches any symbol and produces _the_ _same_ symbol. It must always occur on both sides of a transition.
 
 Various functions differ in the way they handle special symbols, both in semantics and outward appearance.
 
@@ -57,9 +59,9 @@ If unknown-to-unknown transition is needed, it can be given as the subtraction `
  <nowiki>
     
     hfst.regex('0:foo')   # epsilon to "foo"
-    hfst.regex('0:foo')   # "foo" to epsilon
-    hfst.regex('?:foo')   # any symbol to "foo"
-    hfst.regex('?:foo')   # "foo" to any symbol
+    hfst.regex('foo:0')   # "foo" to epsilon
+    hfst.regex('?:foo')   # any symbol (including "foo") to "foo"
+    hfst.regex('foo:?')   # "foo" to any symbol (including "foo")
     hfst.regex('?:?')     # any symbol to any symbol
     hfst.regex('?')       # any symbol to the same symbol
     hfst.regex('?:? - ?') # any symbol to any other symbol
@@ -73,6 +75,16 @@ Note that unknowns and identities are expanded with the symbols that the express
     hfst.regex('?')           # equal to [?]
     hfst.regex('? foo')       # equal to [[?|foo] foo]
     hfst.regex('? foo bar:?') # equal to [[?|foo|bar] foo [bar:?|bar:bar|bar:foo]]
+    
+</nowiki>
+
+However, remember that unknowns and identities are not expanded with epsilons and flag diacritics:
+
+ <nowiki>
+    
+    hfst.regex('?')                # equal to [?]
+    hfst.regex('? "@U.FOO.ON@"')   # equal to [? "@U.FOO.ON@"]
+    hfst.regex('?:foo 0:bar')      # equal to [[?:foo|foo:foo|bar:foo] 0:bar]
     
 </nowiki>
 
