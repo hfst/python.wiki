@@ -131,8 +131,8 @@ Tokenize `input` and get a string representation of the tokenization
 (essentially the same that command line tool hfst-tokenize would give).
 
   * `input`: The input string to be tokenized.
-  * `kwargs`: Possible parameters are: output_format, max_weight_classes, dedupe, print_weights, print_all, time_cutoff, verbose, beam, tokenize_multichar.
-  * `output_format`: The format of output; possible values are 'tokenize', 'xerox', 'cg', 'finnpos', 'giellacg', 'conllu' and 'visl'; 'tokenize' being the default.
+  * `kwargs`: Possible parameters are: `output_format`, `max_weight_classes`, `dedupe`, `print_weights`, `print_all`, `time_cutoff`, `verbose`, `beam`, `tokenize_multichar`.
+  * `output_format`: The format of output; possible values are *tokenize*, *xerox*, *cg*, *finnpos*, *giellacg*, *conllu* and *visl*; *tokenize* being the default.
   * `max_weight_classes`: Maximum number of best weight classes to output (where analyses with equal weight constitute a class), defaults to None i.e. no limit.
   * `dedupe`: Whether duplicate analyses are removed, defaults to False.
   * `print_weights`: Whether weights are printd, defaults to False.
