@@ -127,7 +127,7 @@ Tokenize `input` and return a list of tokens i.e. strings.
 
 ### get_tokenized_output(self, input, **kwargs)
 
-Tokenize *input* and get a string representation of the tokenization
+Tokenize `input` and get a string representation of the tokenization
 (essentially the same that command line tool hfst-tokenize would give).
 
   * `input`: The input string to be tokenized.
