@@ -7,6 +7,8 @@
     * [[set_verbose (self, b)|PmatchContainer#set_verbose-self-b]]
     * [[set_extract_tags_mode (self, b)|PmatchContainer#set_extract_tags_mode-self-b]]
     * [[set_profile (self, b)|PmatchContainer#set_profile-self-b]]
+    * [[tokenize (self, input)|PmatchContainer#tokenize-self-input]]
+    * [[get_tokenized_output (self, input, **kwargs)|PmatchContainer#get_tokenized_output-self-input-kwargs]]
 
 ---
 
