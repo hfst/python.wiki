@@ -109,4 +109,33 @@ todo
 
 ### set_profile (self, b)
 
+todo
 
+
+---
+
+### tokenize(self, input)
+
+Tokenize `input` and return a list of tokens i.e. strings.
+
+  * `input`: The string to be tokenized.
+
+
+---
+
+### get_tokenized_output(self, input, **kwargs)
+
+Tokenize *input* and get a string representation of the tokenization
+(essentially the same that command line tool hfst-tokenize would give).
+
+  * `input`: The input string to be tokenized.
+  * `kwargs`: Possible parameters are: output_format, max_weight_classes, dedupe, print_weights, print_all, time_cutoff, verbose, beam, tokenize_multichar.
+  * `output_format`: The format of output; possible values are 'tokenize', 'xerox', 'cg', 'finnpos', 'giellacg', 'conllu' and 'visl'; 'tokenize' being the default.
+  * `max_weight_classes`: Maximum number of best weight classes to output (where analyses with equal weight constitute a class), defaults to None i.e. no limit.
+  * `dedupe`: Whether duplicate analyses are removed, defaults to False.
+  * `print_weights`: Whether weights are printd, defaults to False.
+  * `print_all`: Whether nonmatching text is printed, defaults to False.
+  * `time_cutoff`: Maximum number of seconds used per input after limiting the search.
+  * `verbose`: Whether input is processed verbosely, defaults to True.
+  * `beam`: Beam within analyses must be to get printed.
+  * `tokenize_multichar`: Tokenize input into multicharacter symbols present in the transducer, defaults to false.
