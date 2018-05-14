@@ -7,6 +7,7 @@
     * [[set_verbose (self, b)|PmatchContainer#set_verbose-self-b]]
     * [[set_extract_tags_mode (self, b)|PmatchContainer#set_extract_tags_mode-self-b]]
     * [[set_profile (self, b)|PmatchContainer#set_profile-self-b]]
+    * [[locate (self, input, time_cutoff, weight_cutoff)|PmatchContainer#locate-self-input-time_cutoff-weight_cutoff]]
     * [[tokenize (self, input)|PmatchContainer#tokenize-self-input]]
     * [[get_tokenized_output (self, input, **kwargs)|PmatchContainer#get_tokenized_output-self-input-kwargs]]
 
@@ -113,6 +114,19 @@ todo
 
 todo
 
+
+---
+
+### locate(self, input, time_cutoff, weight_cutoff)
+
+The locations of pmatched strings for string *input* where the results are limited
+as defined by *time_cutoff* and *weight_cutoff*.
+
+  * `input` : The input string.
+  * `time_cutoff` : Time cutoff, defaults to zero, i.e. no cutoff.
+  * `weight_cutoff` : Weight cutoff, defaults to infinity, i.e. no cutoff.
+
+Returns: A tuple of tuples of Location.
 
 ---
 
